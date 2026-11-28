@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-11-28T21:40:24.943Z",
-  "actualizado": "2026-11-28T21:40:24.943Z",
+  "consultado": "2026-11-28T21:50:24.580Z",
+  "actualizado": "2026-11-28T21:50:24.580Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 33,
+  "totalBuquesAtracados": 32,
   "buques": [
     {
       "viaje": "261590",
@@ -56,7 +56,6 @@
   "cargas": {
     "AUTOMOVILES": 3,
     "ABANDERAMIENTO": 4,
-    "GRANEL AGRICOLA CONVENCIONAL": 2,
     "(sin descripción)": 4,
     "GRANEL AGRICOLA ESPECIALIZADO": 3,
     "REPARACION BUQUE": 4,
@@ -64,6 +63,7 @@
     "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
+    "GRANEL AGRICOLA CONVENCIONAL": 1,
     "CONTENEDORES ESPECIALIZADA": 2,
     "LIQUIDOS": 1,
     "GRANEL MINERAL": 2,
@@ -83,13 +83,6 @@
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
       "fecha": "13/11/2026 13:10"
-    },
-    {
-      "buque": "BULK BOLIVIA",
-      "muelle": "8 OESTE",
-      "carga": "1",
-      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
-      "fecha": "21/11/2026 2:46"
     },
     {
       "buque": "SEA POWER",
