@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-11-28T20:10:27.760Z",
-  "actualizado": "2026-11-28T20:10:27.760Z",
+  "consultado": "2026-11-28T20:20:28.252Z",
+  "actualizado": "2026-11-28T20:20:28.252Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 34,
+  "totalBuquesAtracados": 33,
   "buques": [
     {
       "viaje": "261590",
@@ -57,8 +57,8 @@
     "AUTOMOVILES": 3,
     "ABANDERAMIENTO": 4,
     "GRANEL AGRICOLA CONVENCIONAL": 2,
-    "GRANEL AGRICOLA ESPECIALIZADO": 4,
     "(sin descripción)": 4,
+    "GRANEL AGRICOLA ESPECIALIZADO": 3,
     "REPARACION BUQUE": 4,
     "TRAE A LA BARCAZA": 1,
     "COMBUSTIBLE (FLUIDO)": 2,
@@ -90,13 +90,6 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "21/11/2026 2:46"
-    },
-    {
-      "buque": "TRIDENT UNITY",
-      "muelle": "8 ESTE",
-      "carga": "5",
-      "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
-      "fecha": "18/11/2026 13:33"
     },
     {
       "buque": "SEA POWER",
