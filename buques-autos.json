@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-11-28T12:30:26.268Z",
-  "actualizado": "2026-11-28T12:30:26.268Z",
+  "consultado": "2026-11-28T12:40:26.437Z",
+  "actualizado": "2026-11-28T12:40:26.437Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 35,
+  "totalBuquesAtracados": 34,
   "buques": [
     {
       "viaje": "261590",
@@ -64,10 +64,10 @@
     "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES CONVENCIONAL": 2,
     "CONTENEDORES ESPECIALIZADA": 2,
     "LIQUIDOS": 1,
-    "GRANEL MINERAL": 2
+    "GRANEL MINERAL": 2,
+    "CONTENEDORES CONVENCIONAL": 1
   },
   "otros": [
     {
@@ -223,13 +223,6 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "27/11/2026 19:43"
-    },
-    {
-      "buque": "MSC CANBERRA II",
-      "muelle": "12 BAHIA NORTE",
-      "carga": "19",
-      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
-      "fecha": "27/11/2026 15:20"
     },
     {
       "buque": "LITTLE EMMA",
