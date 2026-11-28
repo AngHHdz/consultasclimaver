@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-11-28T13:40:24.827Z",
-  "actualizado": "2026-11-28T13:40:24.827Z",
+  "consultado": "2026-11-28T13:50:25.384Z",
+  "actualizado": "2026-11-28T13:50:25.384Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 33,
+  "totalBuquesAtracados": 32,
   "buques": [
     {
       "viaje": "261590",
@@ -49,7 +49,7 @@
     "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES ESPECIALIZADA": 2,
+    "CONTENEDORES ESPECIALIZADA": 1,
     "LIQUIDOS": 1,
     "GRANEL MINERAL": 2,
     "CONTENEDORES CONVENCIONAL": 1
@@ -236,13 +236,6 @@
       "carga": "13",
       "descripcionCarga": "LIQUIDOS",
       "fecha": "27/11/2026 16:21"
-    },
-    {
-      "buque": "MSC PARIS",
-      "muelle": "14 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "27/11/2026 13:23"
     },
     {
       "buque": "PACIFIC WEALTH",
