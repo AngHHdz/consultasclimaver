@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-11-28T15:40:24.335Z",
-  "actualizado": "2026-11-28T15:40:24.335Z",
+  "consultado": "2026-11-28T15:50:24.299Z",
+  "actualizado": "2026-11-28T15:50:24.299Z",
   "disponible": true,
-  "total": 2,
-  "totalBuquesAtracados": 32,
+  "total": 3,
+  "totalBuquesAtracados": 33,
   "buques": [
     {
       "viaje": "261590",
@@ -21,6 +21,21 @@
       "calado": "8.5",
       "imo": "9701140",
       "nidBuque": "9522"
+    },
+    {
+      "viaje": "261680",
+      "buque": "ALLIANCE NORFOL",
+      "muelle": "6 N",
+      "agencia": "TIERRAMARAIRE",
+      "fecha": "28/11/2026 8:27",
+      "maniobrista": "SSA/SSA",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "26/11/2026 12:00",
+      "etf": "27/11/2026 12:00",
+      "eslora": "199.9",
+      "calado": "7.9",
+      "imo": "9332547",
+      "nidBuque": "8958"
     },
     {
       "viaje": "261599",
@@ -39,7 +54,7 @@
     }
   ],
   "cargas": {
-    "AUTOMOVILES": 2,
+    "AUTOMOVILES": 3,
     "ABANDERAMIENTO": 4,
     "GRANEL AGRICOLA CONVENCIONAL": 2,
     "GRANEL AGRICOLA ESPECIALIZADO": 4,
