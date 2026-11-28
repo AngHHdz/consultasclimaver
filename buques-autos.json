@@ -1,8 +1,8 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-11-28T14:10:28.194Z",
-  "actualizado": "2026-11-28T14:10:28.194Z",
+  "consultado": "2026-11-28T14:20:24.874Z",
+  "actualizado": "2026-11-28T14:20:24.874Z",
   "disponible": true,
   "total": 2,
   "totalBuquesAtracados": 32,
