@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-11-29T19:10:24.531Z",
-  "actualizado": "2026-11-29T19:10:24.531Z",
+  "consultado": "2026-11-29T19:20:25.470Z",
+  "actualizado": "2026-11-29T19:20:25.470Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 29,
+  "totalBuquesAtracados": 30,
   "buques": [
     {
       "viaje": "261697",
@@ -42,7 +42,7 @@
     "AUTOMOVILES": 2,
     "ABANDERAMIENTO": 4,
     "(sin descripción)": 4,
-    "GRANEL AGRICOLA ESPECIALIZADO": 4,
+    "GRANEL AGRICOLA ESPECIALIZADO": 5,
     "REPARACION BUQUE": 4,
     "TRAE A LA BARCAZA": 1,
     "COMBUSTIBLE (FLUIDO)": 2,
@@ -213,6 +213,13 @@
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
       "fecha": "21/09/2026 9:55"
+    },
+    {
+      "buque": "SEALADY",
+      "muelle": "16 BAHIA NORTE",
+      "carga": "5",
+      "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
+      "fecha": "29/11/2026 12:01"
     },
     {
       "buque": "PACIFIC WEALTH",
