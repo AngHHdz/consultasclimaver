@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-11-29T17:20:22.065Z",
-  "actualizado": "2026-11-29T17:20:22.065Z",
+  "consultado": "2026-11-29T17:30:25.856Z",
+  "actualizado": "2026-11-29T17:30:25.856Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 30,
+  "totalBuquesAtracados": 29,
   "buques": [
     {
       "viaje": "261680",
@@ -50,7 +50,6 @@
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 1,
     "CONTENEDORES ESPECIALIZADA": 1,
-    "LIQUIDOS": 1,
     "GRANEL MINERAL": 2
   },
   "otros": [
@@ -214,13 +213,6 @@
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
       "fecha": "21/09/2026 9:55"
-    },
-    {
-      "buque": "BOW PERSISTENT",
-      "muelle": "16 BAHIA NORTE",
-      "carga": "13",
-      "descripcionCarga": "LIQUIDOS",
-      "fecha": "27/11/2026 16:21"
     },
     {
       "buque": "PACIFIC WEALTH",
