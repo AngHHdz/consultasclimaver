@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-11-29T15:40:25.794Z",
-  "actualizado": "2026-11-29T15:40:25.794Z",
+  "consultado": "2026-11-29T15:50:24.257Z",
+  "actualizado": "2026-11-29T15:50:24.257Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 31,
+  "totalBuquesAtracados": 30,
   "buques": [
     {
       "viaje": "261680",
@@ -49,7 +49,7 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 1,
-    "CONTENEDORES ESPECIALIZADA": 2,
+    "CONTENEDORES ESPECIALIZADA": 1,
     "LIQUIDOS": 1,
     "GRANEL MINERAL": 2
   },
@@ -221,13 +221,6 @@
       "carga": "13",
       "descripcionCarga": "LIQUIDOS",
       "fecha": "27/11/2026 16:21"
-    },
-    {
-      "buque": "SANTA VANESSA",
-      "muelle": "14 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "28/11/2026 8:56"
     },
     {
       "buque": "PACIFIC WEALTH",
