@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-11-29T18:30:22.539Z",
-  "actualizado": "2026-11-29T18:30:22.539Z",
+  "consultado": "2026-11-29T18:40:28.088Z",
+  "actualizado": "2026-11-29T18:40:28.088Z",
   "disponible": true,
-  "total": 3,
-  "totalBuquesAtracados": 30,
+  "total": 2,
+  "totalBuquesAtracados": 29,
   "buques": [
     {
       "viaje": "261697",
@@ -36,25 +36,10 @@
       "calado": "7.9",
       "imo": "9332547",
       "nidBuque": "8958"
-    },
-    {
-      "viaje": "261599",
-      "buque": "BROOKLANDS",
-      "muelle": "7 E",
-      "agencia": "ROVESA",
-      "fecha": "27/11/2026 15:50",
-      "maniobrista": "SSA/CICE,SSA",
-      "descripcionCarga": "AUTOMOVILES",
-      "eta": "27/11/2026 15:00",
-      "etf": "28/11/2026 18:00",
-      "eslora": "199.96",
-      "calado": "7.7",
-      "imo": "9748289",
-      "nidBuque": "11906"
     }
   ],
   "cargas": {
-    "AUTOMOVILES": 3,
+    "AUTOMOVILES": 2,
     "ABANDERAMIENTO": 4,
     "(sin descripción)": 4,
     "GRANEL AGRICOLA ESPECIALIZADO": 4,
