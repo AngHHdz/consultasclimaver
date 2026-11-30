@@ -1,11 +1,25 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/bitacoraBahiaPublica.aspx",
-  "actualizado": "2026-11-30T04:30:25.404Z",
-  "consultado": "2026-11-30T04:30:25.404Z",
+  "actualizado": "2026-11-30T04:40:25.056Z",
+  "consultado": "2026-11-30T04:40:25.056Z",
   "disponible": true,
   "obsoleta": false,
-  "totalRegistros": 76,
+  "totalRegistros": 80,
   "bahiaNorte": [
+    {
+      "folio": "3327",
+      "fecha": "29/11/2026",
+      "hora": "22:30",
+      "evento": "CIERRE DEL PUERTO A LA NAVEGACION MAYOR",
+      "motivo": "MAL TIEMPO"
+    },
+    {
+      "folio": "3326",
+      "fecha": "29/11/2026",
+      "hora": "22:30",
+      "evento": "CIERRE DEL PUERTO A LA NAVEGACION MENOR",
+      "motivo": "MAL TIEMPO"
+    },
     {
       "folio": "3323",
       "fecha": "27/11/2026",
@@ -61,23 +75,23 @@
       "hora": "14:30",
       "evento": "CIERRE DEL PUERTO A LA NAVEGACION MENOR",
       "motivo": "MAL TIEMPO"
-    },
-    {
-      "folio": "3303",
-      "fecha": "20/11/2026",
-      "hora": "07:00",
-      "evento": "APERTURA DEL PUERTO A LA NAVEGACION MENOR",
-      "motivo": "N/A"
-    },
-    {
-      "folio": "3302",
-      "fecha": "20/11/2026",
-      "hora": "07:00",
-      "evento": "APERTURA DEL PUERTO A LA NAVEGACION MAYOR",
-      "motivo": "N/A"
     }
   ],
   "bahiaSur": [
+    {
+      "folio": "3325",
+      "fecha": "29/11/2026",
+      "hora": "22:30",
+      "evento": "CIERRE DEL PUERTO A LA NAVEGACION MAYOR",
+      "motivo": "MAL TIEMPO"
+    },
+    {
+      "folio": "3324",
+      "fecha": "29/11/2026",
+      "hora": "22:30",
+      "evento": "CIERRE DEL PUERTO A LA NAVEGACION MENOR",
+      "motivo": "MAL TIEMPO"
+    },
     {
       "folio": "3321",
       "fecha": "27/11/2026",
@@ -133,58 +147,44 @@
       "hora": "11:00",
       "evento": "CIERRE DEL PUERTO A LA NAVEGACION MENOR",
       "motivo": "MAL TIEMPO"
-    },
-    {
-      "folio": "3310",
-      "fecha": "24/11/2026",
-      "hora": "05:00",
-      "evento": "APERTURA DEL PUERTO A LA NAVEGACION MENOR",
-      "motivo": "N/A"
-    },
-    {
-      "folio": "3308",
-      "fecha": "24/11/2026",
-      "hora": "05:00",
-      "evento": "APERTURA DEL PUERTO A LA NAVEGACION MAYOR",
-      "motivo": "N/A"
     }
   ],
   "calt": {
     "fuente": "https://calt.puertodeveracruz.com.mx/Calt/",
     "endpoint": "https://calt.puertodeveracruz.com.mx/Calt/Publico/EstadoTerminalesManiobras.aspx/obtieneEstadoApi",
-    "consultado": "2026-11-30T04:30:25.404Z",
+    "consultado": "2026-11-30T04:40:25.057Z",
     "disponible": true,
     "estados": {
       "north": {
         "minor": {
-          "estado": "Abierto",
-          "fecha": "27/11/2026 12:00:00 a. m.",
-          "hora": "08:00",
-          "actualizado": "2026-11-27T14:00:00.000Z"
+          "estado": "Cerrado",
+          "fecha": "29/11/2026 12:00:00 a. m.",
+          "hora": "22:30",
+          "actualizado": "2026-11-30T04:30:00.000Z"
         },
         "major": {
-          "estado": "Abierto",
-          "fecha": "27/11/2026 12:00:00 a. m.",
-          "hora": "08:00",
-          "actualizado": "2026-11-27T14:00:00.000Z"
+          "estado": "Cerrado",
+          "fecha": "29/11/2026 12:00:00 a. m.",
+          "hora": "22:30",
+          "actualizado": "2026-11-30T04:30:00.000Z"
         }
       },
       "south": {
         "minor": {
-          "estado": "Abierto",
-          "fecha": "27/11/2026 12:00:00 a. m.",
-          "hora": "05:00",
-          "actualizado": "2026-11-27T11:00:00.000Z"
+          "estado": "Cerrado",
+          "fecha": "29/11/2026 12:00:00 a. m.",
+          "hora": "22:30",
+          "actualizado": "2026-11-30T04:30:00.000Z"
         },
         "major": {
-          "estado": "Abierto",
-          "fecha": "27/11/2026 12:00:00 a. m.",
-          "hora": "05:00",
-          "actualizado": "2026-11-27T11:00:00.000Z"
+          "estado": "Cerrado",
+          "fecha": "29/11/2026 12:00:00 a. m.",
+          "hora": "22:30",
+          "actualizado": "2026-11-30T04:30:00.000Z"
         }
       }
     },
-    "actualizado": "2026-11-27T14:00:00.000Z",
+    "actualizado": "2026-11-30T04:30:00.000Z",
     "registros": 4
   },
   "fuenteEstado": "CALT"
