@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-11-30T03:20:31.022Z",
-  "actualizado": "2026-11-30T03:20:31.022Z",
+  "consultado": "2026-11-30T03:31:02.621Z",
+  "actualizado": "2026-11-30T03:31:02.621Z",
   "disponible": true,
-  "total": 2,
-  "totalBuquesAtracados": 30,
+  "total": 1,
+  "totalBuquesAtracados": 29,
   "buques": [
     {
       "viaje": "261697",
@@ -21,26 +21,11 @@
       "calado": "7.9",
       "imo": "9368895",
       "nidBuque": "8500"
-    },
-    {
-      "viaje": "261680",
-      "buque": "ALLIANCE NORFOL",
-      "muelle": "6 N",
-      "agencia": "TIERRAMARAIRE",
-      "fecha": "28/11/2026 8:27",
-      "maniobrista": "SSA/SSA",
-      "descripcionCarga": "AUTOMOVILES",
-      "eta": "26/11/2026 12:00",
-      "etf": "27/11/2026 12:00",
-      "eslora": "199.9",
-      "calado": "7.9",
-      "imo": "9332547",
-      "nidBuque": "8958"
     }
   ],
   "cargas": {
     "CARGA GENERAL": 1,
-    "AUTOMOVILES": 2,
+    "AUTOMOVILES": 1,
     "ABANDERAMIENTO": 4,
     "LIQUIDOS": 1,
     "(sin descripción)": 4,
