@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-11-30T00:10:34.469Z",
-  "actualizado": "2026-11-30T00:10:34.469Z",
+  "consultado": "2026-11-30T00:20:24.258Z",
+  "actualizado": "2026-11-30T00:20:24.258Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 29,
+  "totalBuquesAtracados": 30,
   "buques": [
     {
       "viaje": "261697",
@@ -39,6 +39,7 @@
     }
   ],
   "cargas": {
+    "CARGA GENERAL": 1,
     "AUTOMOVILES": 2,
     "ABANDERAMIENTO": 4,
     "LIQUIDOS": 1,
@@ -53,6 +54,13 @@
     "GRANEL MINERAL": 2
   },
   "otros": [
+    {
+      "buque": "SIDER MOMPOX",
+      "muelle": "1 S",
+      "carga": "14",
+      "descripcionCarga": "CARGA GENERAL",
+      "fecha": "29/11/2026 18:00"
+    },
     {
       "buque": "SAAM RARAMURI",
       "muelle": "4 E",
