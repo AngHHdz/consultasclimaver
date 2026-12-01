@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-01T21:20:33.940Z",
-  "actualizado": "2026-12-01T21:20:33.940Z",
+  "consultado": "2026-12-01T21:30:25.730Z",
+  "actualizado": "2026-12-01T21:30:25.730Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 34,
+  "totalBuquesAtracados": 33,
   "buques": [
     {
       "viaje": "261744",
@@ -43,11 +43,11 @@
     "ABANDERAMIENTO": 4,
     "GRANEL MINERAL": 3,
     "AUTOMOVILES": 2,
-    "(sin descripción)": 4,
     "GRANEL AGRICOLA ESPECIALIZADO": 4,
     "GRANEL AGRICOLA CONVENCIONAL": 2,
     "TRAE A LA BARCAZA": 1,
     "REPARACION BUQUE": 4,
+    "(sin descripción)": 3,
     "COMBUSTIBLE (FLUIDO)": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
@@ -81,13 +81,6 @@
       "carga": "9",
       "descripcionCarga": "GRANEL MINERAL",
       "fecha": "01/12/2026 4:53"
-    },
-    {
-      "buque": "SEA POWER",
-      "muelle": "TNG MARGINAL CENTRO",
-      "carga": "6",
-      "descripcionCarga": "",
-      "fecha": "28/11/2026 9:15"
     },
     {
       "buque": "CAPTAIN D",
