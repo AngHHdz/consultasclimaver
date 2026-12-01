@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-01T07:20:37.675Z",
-  "actualizado": "2026-12-01T07:20:37.675Z",
+  "consultado": "2026-12-01T07:30:30.970Z",
+  "actualizado": "2026-12-01T07:30:30.970Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 28,
+  "totalBuquesAtracados": 27,
   "buques": [
     {
       "viaje": "261697",
@@ -27,7 +27,6 @@
     "CARGA GENERAL": 1,
     "AUTOMOVILES": 1,
     "ABANDERAMIENTO": 4,
-    "LIQUIDOS": 1,
     "(sin descripción)": 4,
     "GRANEL AGRICOLA ESPECIALIZADO": 4,
     "REPARACION BUQUE": 4,
@@ -58,13 +57,6 @@
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
       "fecha": "13/11/2026 13:10"
-    },
-    {
-      "buque": "BOW PERSISTENT",
-      "muelle": "7 E",
-      "carga": "13",
-      "descripcionCarga": "LIQUIDOS",
-      "fecha": "29/11/2026 13:30"
     },
     {
       "buque": "SEA POWER",
