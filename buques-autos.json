@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-01T12:00:32.792Z",
-  "actualizado": "2026-12-01T12:00:32.792Z",
+  "consultado": "2026-12-01T12:10:26.189Z",
+  "actualizado": "2026-12-01T12:10:26.189Z",
   "disponible": true,
-  "total": 1,
-  "totalBuquesAtracados": 29,
+  "total": 2,
+  "totalBuquesAtracados": 30,
   "buques": [
     {
       "viaje": "261744",
@@ -21,13 +21,28 @@
       "calado": "10.35",
       "imo": "9302205",
       "nidBuque": "8151"
+    },
+    {
+      "viaje": "261797",
+      "buque": "SIEM ARISTOTLE",
+      "muelle": "7 E",
+      "agencia": "MERITUS",
+      "fecha": "01/12/2026 5:20",
+      "maniobrista": "SSA/SSA",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "30/11/2026 17:00",
+      "etf": "03/12/2026 23:00",
+      "eslora": "199.9",
+      "calado": "7.4",
+      "imo": "9841029",
+      "nidBuque": "12163"
     }
   ],
   "cargas": {
     "CARGA GENERAL": 1,
     "ABANDERAMIENTO": 4,
     "GRANEL MINERAL": 3,
-    "AUTOMOVILES": 1,
+    "AUTOMOVILES": 2,
     "(sin descripción)": 4,
     "GRANEL AGRICOLA ESPECIALIZADO": 3,
     "REPARACION BUQUE": 4,
