@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-01T08:40:33.123Z",
-  "actualizado": "2026-12-01T08:40:33.123Z",
+  "consultado": "2026-12-01T08:51:04.123Z",
+  "actualizado": "2026-12-01T08:51:04.123Z",
   "disponible": true,
   "total": 0,
-  "totalBuquesAtracados": 26,
+  "totalBuquesAtracados": 27,
   "buques": [],
   "cargas": {
     "CARGA GENERAL": 1,
@@ -17,6 +17,7 @@
     "TRAE A LA BARCAZA": 1,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
+    "CONTENEDORES ESPECIALIZADA": 1,
     "GRANEL MINERAL": 2
   },
   "otros": [
@@ -180,6 +181,13 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "29/11/2026 12:01"
+    },
+    {
+      "buque": "MAERSK RUBICON",
+      "muelle": "14 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "01/12/2026 1:53"
     },
     {
       "buque": "PACIFIC WEALTH",
