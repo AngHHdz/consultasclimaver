@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-01T09:30:28.827Z",
-  "actualizado": "2026-12-01T09:30:28.827Z",
+  "consultado": "2026-12-01T09:40:32.986Z",
+  "actualizado": "2026-12-01T09:40:32.986Z",
   "disponible": true,
   "total": 0,
-  "totalBuquesAtracados": 27,
+  "totalBuquesAtracados": 28,
   "buques": [],
   "cargas": {
     "CARGA GENERAL": 1,
@@ -17,7 +17,7 @@
     "TRAE A LA BARCAZA": 1,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES ESPECIALIZADA": 1,
+    "CONTENEDORES ESPECIALIZADA": 2,
     "GRANEL MINERAL": 2
   },
   "otros": [
@@ -160,6 +160,13 @@
       "carga": "6",
       "descripcionCarga": "",
       "fecha": "28/11/2026 13:56"
+    },
+    {
+      "buque": "SWANSEA",
+      "muelle": "13 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "01/12/2026 3:15"
     },
     {
       "buque": "SAAM HUASTECA",
