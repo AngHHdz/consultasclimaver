@@ -1,8 +1,8 @@
 {
   "fuente": "Open-Meteo",
   "fuenteUrl": "https://open-meteo.com/",
-  "actualizado": "2026-12-01T23:20:21.016Z",
-  "consultado": "2026-12-01T23:20:21.016Z",
+  "actualizado": "2026-12-01T23:50:22.166Z",
+  "consultado": "2026-12-01T23:50:22.166Z",
   "ubicacion": "Veracruz, Veracruz, México",
   "coordenadas": {
     "latitud": 19.2,
@@ -11,19 +11,19 @@
   "zonaHoraria": "America/Mexico_City",
   "unidades": "°C · km/h · mm",
   "actual": {
-    "hora": "17:15",
-    "observacion": "2026-12-01T17:15",
+    "hora": "17:45",
+    "observacion": "2026-12-01T17:45",
     "condicion": "Despejado",
-    "temp": 23.8,
-    "sensacion": 26.5,
-    "humedad": 76,
-    "presion": 1016.1,
+    "temp": 23.2,
+    "sensacion": 26.2,
+    "humedad": 81,
+    "presion": 1016.3,
     "viento": {
       "dir": "ENE",
-      "min": 5.9,
-      "max": 17.3
+      "min": 4.5,
+      "max": 15.1
     },
-    "rachas": 17.3,
+    "rachas": 15.1,
     "codigo": 0,
     "isDay": 1,
     "precipitacion": 0
@@ -51,7 +51,7 @@
       "dia": "miércoles",
       "fecha": "2026-12-02",
       "condicion": "Nublado",
-      "probLluvia": 0,
+      "probLluvia": 4,
       "lluviaMm": 0,
       "max": 27.2,
       "min": 19.4,
@@ -81,13 +81,13 @@
       "rachas": 33.1,
       "salida": "2026-12-03T06:43",
       "puesta": "2026-12-03T17:45",
-      "uvMax": 6.25
+      "uvMax": 6.05
     },
     {
       "dia": "viernes",
       "fecha": "2026-12-04",
       "condicion": "Niebla",
-      "probLluvia": 5,
+      "probLluvia": 3,
       "lluviaMm": 0,
       "max": 27.3,
       "min": 22.6,
@@ -105,7 +105,7 @@
       "dia": "sábado",
       "fecha": "2026-12-05",
       "condicion": "Niebla",
-      "probLluvia": 8,
+      "probLluvia": 4,
       "lluviaMm": 0,
       "max": 28.6,
       "min": 21.8,
@@ -117,7 +117,7 @@
       "rachas": 29.9,
       "salida": "2026-12-05T06:44",
       "puesta": "2026-12-05T17:46",
-      "uvMax": 6.2
+      "uvMax": 5.65
     },
     {
       "dia": "domingo",
@@ -141,7 +141,7 @@
       "dia": "lunes",
       "fecha": "2026-12-07",
       "condicion": "Niebla",
-      "probLluvia": 6,
+      "probLluvia": 2,
       "lluviaMm": 0,
       "max": 28.5,
       "min": 24.5,
@@ -548,7 +548,7 @@
       "rachas": 23.4,
       "presion": 1015.6,
       "uv": {
-        "indice": 4.45
+        "indice": 4.4
       },
       "isDay": 1,
       "viento": {
@@ -1013,7 +1013,7 @@
       "condicion": "Despejado",
       "temp": 25.8,
       "sensacion": 28.6,
-      "probLluvia": 0,
+      "probLluvia": 1,
       "lluviaMm": 0,
       "humedad": 67,
       "puntoRocio": 19.3,
@@ -1023,7 +1023,7 @@
       "rachas": 16.6,
       "presion": 1018.5,
       "uv": {
-        "indice": 3.7
+        "indice": 3.65
       },
       "isDay": 1,
       "viento": {
@@ -1038,7 +1038,7 @@
       "condicion": "Principalmente despejado",
       "temp": 26.8,
       "sensacion": 30.7,
-      "probLluvia": 0,
+      "probLluvia": 1,
       "lluviaMm": 0,
       "humedad": 68,
       "puntoRocio": 20.5,
@@ -1063,7 +1063,7 @@
       "condicion": "Nublado",
       "temp": 27.2,
       "sensacion": 31.9,
-      "probLluvia": 0,
+      "probLluvia": 2,
       "lluviaMm": 0,
       "humedad": 70,
       "puntoRocio": 21.2,
@@ -1088,7 +1088,7 @@
       "condicion": "Nublado",
       "temp": 26.9,
       "sensacion": 31.6,
-      "probLluvia": 0,
+      "probLluvia": 3,
       "lluviaMm": 0,
       "humedad": 75,
       "puntoRocio": 22,
@@ -1113,7 +1113,7 @@
       "condicion": "Nublado",
       "temp": 26.2,
       "sensacion": 29.9,
-      "probLluvia": 0,
+      "probLluvia": 4,
       "lluviaMm": 0,
       "humedad": 79,
       "puntoRocio": 22.2,
@@ -1138,7 +1138,7 @@
       "condicion": "Nublado",
       "temp": 26,
       "sensacion": 29.4,
-      "probLluvia": 0,
+      "probLluvia": 4,
       "lluviaMm": 0,
       "humedad": 79,
       "puntoRocio": 22,
@@ -1163,7 +1163,7 @@
       "condicion": "Nublado",
       "temp": 25.9,
       "sensacion": 29.6,
-      "probLluvia": 0,
+      "probLluvia": 3,
       "lluviaMm": 0,
       "humedad": 80,
       "puntoRocio": 22.3,
@@ -1188,7 +1188,7 @@
       "condicion": "Nubes y claros",
       "temp": 25.3,
       "sensacion": 29.4,
-      "probLluvia": 0,
+      "probLluvia": 1,
       "lluviaMm": 0,
       "humedad": 83,
       "puntoRocio": 22.3,
@@ -1573,7 +1573,7 @@
       "rachas": 16.9,
       "presion": 1014.4,
       "uv": {
-        "indice": 0.6
+        "indice": 0.55
       },
       "isDay": 1,
       "viento": {
@@ -1598,7 +1598,7 @@
       "rachas": 16.9,
       "presion": 1014.9,
       "uv": {
-        "indice": 2
+        "indice": 1.95
       },
       "isDay": 1,
       "viento": {
@@ -1648,7 +1648,7 @@
       "rachas": 18.7,
       "presion": 1014.3,
       "uv": {
-        "indice": 5.15
+        "indice": 5.1
       },
       "isDay": 1,
       "viento": {
@@ -1698,7 +1698,7 @@
       "rachas": 28.1,
       "presion": 1012.1,
       "uv": {
-        "indice": 6.25
+        "indice": 5.9
       },
       "isDay": 1,
       "viento": {
@@ -1723,7 +1723,7 @@
       "rachas": 32.8,
       "presion": 1010.9,
       "uv": {
-        "indice": 5.7
+        "indice": 5.55
       },
       "isDay": 1,
       "viento": {
@@ -1773,7 +1773,7 @@
       "rachas": 31.3,
       "presion": 1010.5,
       "uv": {
-        "indice": 2.7
+        "indice": 2.8
       },
       "isDay": 1,
       "viento": {
@@ -1798,7 +1798,7 @@
       "rachas": 27,
       "presion": 1010.8,
       "uv": {
-        "indice": 1.1
+        "indice": 1.2
       },
       "isDay": 1,
       "viento": {
@@ -2513,7 +2513,7 @@
       "condicion": "Principalmente despejado",
       "temp": 24.2,
       "sensacion": 29.6,
-      "probLluvia": 2,
+      "probLluvia": 1,
       "lluviaMm": 0,
       "humedad": 95,
       "puntoRocio": 23.3,
@@ -2538,7 +2538,7 @@
       "condicion": "Principalmente despejado",
       "temp": 23.5,
       "sensacion": 28.7,
-      "probLluvia": 5,
+      "probLluvia": 3,
       "lluviaMm": 0,
       "humedad": 97,
       "puntoRocio": 23,
@@ -2563,7 +2563,7 @@
       "condicion": "Principalmente despejado",
       "temp": 23.4,
       "sensacion": 28.3,
-      "probLluvia": 6,
+      "probLluvia": 4,
       "lluviaMm": 0,
       "humedad": 98,
       "puntoRocio": 23,
@@ -2588,7 +2588,7 @@
       "condicion": "Nubes y claros",
       "temp": 23.1,
       "sensacion": 27.5,
-      "probLluvia": 5,
+      "probLluvia": 4,
       "lluviaMm": 0,
       "humedad": 98,
       "puntoRocio": 22.7,
@@ -2613,7 +2613,7 @@
       "condicion": "Nubes y claros",
       "temp": 22.8,
       "sensacion": 26.7,
-      "probLluvia": 2,
+      "probLluvia": 3,
       "lluviaMm": 0,
       "humedad": 97,
       "puntoRocio": 22.3,
@@ -2638,7 +2638,7 @@
       "condicion": "Niebla",
       "temp": 22.5,
       "sensacion": 26.1,
-      "probLluvia": 0,
+      "probLluvia": 2,
       "lluviaMm": 0,
       "humedad": 97,
       "puntoRocio": 22,
@@ -2663,7 +2663,7 @@
       "condicion": "Niebla",
       "temp": 22.2,
       "sensacion": 25.7,
-      "probLluvia": 0,
+      "probLluvia": 1,
       "lluviaMm": 0,
       "humedad": 97,
       "puntoRocio": 21.7,
@@ -2688,7 +2688,7 @@
       "condicion": "Niebla",
       "temp": 22,
       "sensacion": 25.6,
-      "probLluvia": 0,
+      "probLluvia": 1,
       "lluviaMm": 0,
       "humedad": 97,
       "puntoRocio": 21.5,
@@ -2763,7 +2763,7 @@
       "condicion": "Despejado",
       "temp": 24.1,
       "sensacion": 28.1,
-      "probLluvia": 1,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 87,
       "puntoRocio": 21.9,
@@ -2788,7 +2788,7 @@
       "condicion": "Despejado",
       "temp": 25.3,
       "sensacion": 29.6,
-      "probLluvia": 2,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 82,
       "puntoRocio": 22.1,
@@ -2813,7 +2813,7 @@
       "condicion": "Despejado",
       "temp": 26.6,
       "sensacion": 31.3,
-      "probLluvia": 4,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 77,
       "puntoRocio": 22.1,
@@ -2823,7 +2823,7 @@
       "rachas": 14.4,
       "presion": 1015.2,
       "uv": {
-        "indice": 3.6
+        "indice": 3.55
       },
       "isDay": 1,
       "viento": {
@@ -2838,7 +2838,7 @@
       "condicion": "Despejado",
       "temp": 27.8,
       "sensacion": 33,
-      "probLluvia": 7,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 71,
       "puntoRocio": 22,
@@ -2848,7 +2848,7 @@
       "rachas": 16.2,
       "presion": 1014.3,
       "uv": {
-        "indice": 5.1
+        "indice": 4.8
       },
       "isDay": 1,
       "viento": {
@@ -2863,7 +2863,7 @@
       "condicion": "Despejado",
       "temp": 28.6,
       "sensacion": 33.7,
-      "probLluvia": 8,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 67,
       "puntoRocio": 21.9,
@@ -2873,7 +2873,7 @@
       "rachas": 18.7,
       "presion": 1013.4,
       "uv": {
-        "indice": 6
+        "indice": 5.4
       },
       "isDay": 1,
       "viento": {
@@ -2888,7 +2888,7 @@
       "condicion": "Despejado",
       "temp": 28.5,
       "sensacion": 33.3,
-      "probLluvia": 7,
+      "probLluvia": 1,
       "lluviaMm": 0,
       "humedad": 68,
       "puntoRocio": 22,
@@ -2898,7 +2898,7 @@
       "rachas": 22,
       "presion": 1012.3,
       "uv": {
-        "indice": 6.2
+        "indice": 5.65
       },
       "isDay": 1,
       "viento": {
@@ -2913,7 +2913,7 @@
       "condicion": "Despejado",
       "temp": 28,
       "sensacion": 32.2,
-      "probLluvia": 4,
+      "probLluvia": 2,
       "lluviaMm": 0,
       "humedad": 70,
       "puntoRocio": 22.1,
@@ -2923,7 +2923,7 @@
       "rachas": 25.6,
       "presion": 1011,
       "uv": {
-        "indice": 5.65
+        "indice": 5.3
       },
       "isDay": 1,
       "viento": {
@@ -2963,7 +2963,7 @@
       "condicion": "Despejado",
       "temp": 26.6,
       "sensacion": 30,
-      "probLluvia": 1,
+      "probLluvia": 2,
       "lluviaMm": 0,
       "humedad": 78,
       "puntoRocio": 22.4,
@@ -2988,7 +2988,7 @@
       "condicion": "Despejado",
       "temp": 25.7,
       "sensacion": 29.4,
-      "probLluvia": 0,
+      "probLluvia": 1,
       "lluviaMm": 0,
       "humedad": 83,
       "puntoRocio": 22.6,
@@ -2998,7 +2998,7 @@
       "rachas": 29.9,
       "presion": 1010,
       "uv": {
-        "indice": 1.15
+        "indice": 1.2
       },
       "isDay": 1,
       "viento": {
@@ -3373,7 +3373,7 @@
       "rachas": 19.1,
       "presion": 1010.3,
       "uv": {
-        "indice": 0.65
+        "indice": 0.55
       },
       "isDay": 1,
       "viento": {
@@ -3398,7 +3398,7 @@
       "rachas": 19.4,
       "presion": 1010.7,
       "uv": {
-        "indice": 2.15
+        "indice": 1.9
       },
       "isDay": 1,
       "viento": {
@@ -3423,7 +3423,7 @@
       "rachas": 20.5,
       "presion": 1010.4,
       "uv": {
-        "indice": 3.8
+        "indice": 3.6
       },
       "isDay": 1,
       "viento": {
@@ -3448,7 +3448,7 @@
       "rachas": 21.6,
       "presion": 1009.8,
       "uv": {
-        "indice": 5
+        "indice": 5.05
       },
       "isDay": 1,
       "viento": {
@@ -3473,7 +3473,7 @@
       "rachas": 23.4,
       "presion": 1009,
       "uv": {
-        "indice": 5.75
+        "indice": 6
       },
       "isDay": 1,
       "viento": {
@@ -3813,7 +3813,7 @@
       "condicion": "Niebla",
       "temp": 24.7,
       "sensacion": 30,
-      "probLluvia": 1,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 99,
       "puntoRocio": 24.5,
@@ -3838,7 +3838,7 @@
       "condicion": "Niebla",
       "temp": 24.9,
       "sensacion": 30.1,
-      "probLluvia": 1,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 97,
       "puntoRocio": 24.4,
@@ -3888,7 +3888,7 @@
       "condicion": "Despejado",
       "temp": 25.8,
       "sensacion": 27.9,
-      "probLluvia": 0,
+      "probLluvia": 1,
       "lluviaMm": 0,
       "humedad": 86,
       "puntoRocio": 23.3,
@@ -3913,7 +3913,7 @@
       "condicion": "Despejado",
       "temp": 26.1,
       "sensacion": 27.6,
-      "probLluvia": 0,
+      "probLluvia": 2,
       "lluviaMm": 0,
       "humedad": 84,
       "puntoRocio": 23.1,
@@ -3938,7 +3938,7 @@
       "condicion": "Despejado",
       "temp": 26.4,
       "sensacion": 27.6,
-      "probLluvia": 0,
+      "probLluvia": 2,
       "lluviaMm": 0,
       "humedad": 81,
       "puntoRocio": 22.9,
@@ -3963,7 +3963,7 @@
       "condicion": "Despejado",
       "temp": 26.9,
       "sensacion": 27.9,
-      "probLluvia": 0,
+      "probLluvia": 1,
       "lluviaMm": 0,
       "humedad": 78,
       "puntoRocio": 22.7,
@@ -3988,7 +3988,7 @@
       "condicion": "Principalmente despejado",
       "temp": 27.4,
       "sensacion": 28.2,
-      "probLluvia": 0,
+      "probLluvia": 1,
       "lluviaMm": 0,
       "humedad": 75,
       "puntoRocio": 22.5,
@@ -3998,7 +3998,7 @@
       "rachas": 55.8,
       "presion": 1012.6,
       "uv": {
-        "indice": 2.15
+        "indice": 2.1
       },
       "isDay": 1,
       "viento": {
@@ -4013,7 +4013,7 @@
       "condicion": "Principalmente despejado",
       "temp": 27.8,
       "sensacion": 28.6,
-      "probLluvia": 0,
+      "probLluvia": 1,
       "lluviaMm": 0,
       "humedad": 72,
       "puntoRocio": 22.4,
@@ -4023,7 +4023,7 @@
       "rachas": 56.5,
       "presion": 1013.1,
       "uv": {
-        "indice": 3.75
+        "indice": 3.8
       },
       "isDay": 1,
       "viento": {
@@ -4048,7 +4048,7 @@
       "rachas": 57.2,
       "presion": 1013.5,
       "uv": {
-        "indice": 4.95
+        "indice": 5
       },
       "isDay": 1,
       "viento": {
@@ -4073,7 +4073,7 @@
       "rachas": 58.3,
       "presion": 1013.8,
       "uv": {
-        "indice": 5.7
+        "indice": 5.75
       },
       "isDay": 1,
       "viento": {
@@ -4113,7 +4113,7 @@
       "condicion": "Principalmente despejado",
       "temp": 27.5,
       "sensacion": 28.3,
-      "probLluvia": 1,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 75,
       "puntoRocio": 22.6,
@@ -4138,7 +4138,7 @@
       "condicion": "Principalmente despejado",
       "temp": 26.9,
       "sensacion": 27.4,
-      "probLluvia": 1,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 78,
       "puntoRocio": 22.8,
@@ -4163,7 +4163,7 @@
       "condicion": "Principalmente despejado",
       "temp": 26.3,
       "sensacion": 26.8,
-      "probLluvia": 1,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 82,
       "puntoRocio": 23.1,
@@ -4188,7 +4188,7 @@
       "condicion": "Despejado",
       "temp": 25.8,
       "sensacion": 26.3,
-      "probLluvia": 2,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 86,
       "puntoRocio": 23.2,
@@ -4213,7 +4213,7 @@
       "condicion": "Despejado",
       "temp": 25.5,
       "sensacion": 26,
-      "probLluvia": 2,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 87,
       "puntoRocio": 23.2,
@@ -4238,7 +4238,7 @@
       "condicion": "Despejado",
       "temp": 25.5,
       "sensacion": 25.9,
-      "probLluvia": 3,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 86,
       "puntoRocio": 22.9,
@@ -4263,7 +4263,7 @@
       "condicion": "Despejado",
       "temp": 25.6,
       "sensacion": 26.1,
-      "probLluvia": 3,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 82,
       "puntoRocio": 22.3,
@@ -4288,7 +4288,7 @@
       "condicion": "Despejado",
       "temp": 25.8,
       "sensacion": 26.2,
-      "probLluvia": 4,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 78,
       "puntoRocio": 21.7,
@@ -4313,7 +4313,7 @@
       "condicion": "Despejado",
       "temp": 26.1,
       "sensacion": 26.5,
-      "probLluvia": 5,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 74,
       "puntoRocio": 21,
@@ -4338,7 +4338,7 @@
       "condicion": "Despejado",
       "temp": 26.2,
       "sensacion": 26.6,
-      "probLluvia": 6,
+      "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 70,
       "puntoRocio": 20.4,
@@ -4378,7 +4378,7 @@
   },
   "climaMes": null,
   "resumen": {
-    "hoy": "En Veracruz: despejado, 24°C; sensación térmica de 27°C. Viento ENE a 6 km/h, con rachas de 17 km/h."
+    "hoy": "En Veracruz: despejado, 23°C; sensación térmica de 26°C. Viento ENE a 5 km/h, con rachas de 15 km/h."
   },
   "luna": [],
   "ciudades": []
