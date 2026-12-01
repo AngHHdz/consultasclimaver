@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-01T10:51:06.346Z",
-  "actualizado": "2026-12-01T10:51:06.346Z",
+  "consultado": "2026-12-01T11:01:11.126Z",
+  "actualizado": "2026-12-01T11:01:11.126Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 29,
+  "totalBuquesAtracados": 28,
   "buques": [
     {
       "viaje": "261744",
@@ -28,7 +28,7 @@
     "ABANDERAMIENTO": 4,
     "AUTOMOVILES": 1,
     "(sin descripción)": 4,
-    "GRANEL AGRICOLA ESPECIALIZADO": 4,
+    "GRANEL AGRICOLA ESPECIALIZADO": 3,
     "REPARACION BUQUE": 4,
     "GRANEL AGRICOLA CONVENCIONAL": 2,
     "TRAE A LA BARCAZA": 1,
@@ -198,13 +198,6 @@
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
       "fecha": "21/09/2026 9:55"
-    },
-    {
-      "buque": "SEALADY",
-      "muelle": "16 BAHIA NORTE",
-      "carga": "5",
-      "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
-      "fecha": "29/11/2026 12:01"
     },
     {
       "buque": "MAERSK RUBICON",
