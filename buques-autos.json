@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-01T06:30:26.727Z",
-  "actualizado": "2026-12-01T06:30:26.727Z",
+  "consultado": "2026-12-01T06:41:04.609Z",
+  "actualizado": "2026-12-01T06:41:04.609Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 29,
+  "totalBuquesAtracados": 28,
   "buques": [
     {
       "viaje": "261697",
@@ -35,7 +35,6 @@
     "TRAE A LA BARCAZA": 1,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES ESPECIALIZADA": 1,
     "GRANEL MINERAL": 2
   },
   "otros": [
@@ -185,13 +184,6 @@
       "carga": "6",
       "descripcionCarga": "",
       "fecha": "28/11/2026 13:56"
-    },
-    {
-      "buque": "NICARAGUA EXPRE",
-      "muelle": "13 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "29/11/2026 16:03"
     },
     {
       "buque": "SAAM HUASTECA",
