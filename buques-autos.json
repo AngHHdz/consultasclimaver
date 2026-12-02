@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-02T16:01:11.658Z",
-  "actualizado": "2026-12-02T16:01:11.658Z",
+  "consultado": "2026-12-02T16:11:03.182Z",
+  "actualizado": "2026-12-02T16:11:03.182Z",
   "disponible": true,
-  "total": 2,
-  "totalBuquesAtracados": 35,
+  "total": 3,
+  "totalBuquesAtracados": 38,
   "buques": [
     {
       "viaje": "261611",
@@ -21,6 +21,21 @@
       "calado": "8.5",
       "imo": "9355252",
       "nidBuque": "14196"
+    },
+    {
+      "viaje": "261787",
+      "buque": "GRANDE MAROCCO",
+      "muelle": "6 N",
+      "agencia": "TIERRAMARAIRE",
+      "fecha": "02/12/2026 8:45",
+      "maniobrista": "CICE/CICE",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "30/11/2026 14:00",
+      "etf": "01/12/2026 18:00",
+      "eslora": "211.3",
+      "calado": "7.05",
+      "imo": "9437907",
+      "nidBuque": "13028"
     },
     {
       "viaje": "261797",
@@ -40,9 +55,10 @@
   ],
   "cargas": {
     "CARGA GENERAL": 2,
-    "AUTOMOVILES": 2,
+    "AUTOMOVILES": 3,
     "ABANDERAMIENTO": 4,
     "GRANEL MINERAL": 3,
+    "LIQUIDOS": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 4,
     "GRANEL AGRICOLA CONVENCIONAL": 2,
     "TRAE A LA BARCAZA": 1,
@@ -51,7 +67,8 @@
     "COMBUSTIBLE (FLUIDO)": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES ESPECIALIZADA": 2
+    "CONTENEDORES ESPECIALIZADA": 2,
+    "CONTENEDORES CONVENCIONAL": 1
   },
   "otros": [
     {
@@ -88,6 +105,13 @@
       "carga": "9",
       "descripcionCarga": "GRANEL MINERAL",
       "fecha": "01/12/2026 4:53"
+    },
+    {
+      "buque": "BONITA ANA",
+      "muelle": "CEM",
+      "carga": "13",
+      "descripcionCarga": "LIQUIDOS",
+      "fecha": "02/12/2026 9:30"
     },
     {
       "buque": "CAPTAIN D",
@@ -284,6 +308,13 @@
       "carga": "35",
       "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
       "fecha": "01/12/2026 11:26"
+    },
+    {
+      "buque": "X-PRESS MOY",
+      "muelle": "11 BAHIA NORTE",
+      "carga": "19",
+      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
+      "fecha": "02/12/2026 9:10"
     }
   ]
 }
