@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-02T05:20:30.760Z",
-  "actualizado": "2026-12-02T05:20:30.760Z",
+  "consultado": "2026-12-02T05:31:06.370Z",
+  "actualizado": "2026-12-02T05:31:06.370Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 33,
+  "totalBuquesAtracados": 35,
   "buques": [
     {
       "viaje": "261744",
@@ -39,7 +39,7 @@
     }
   ],
   "cargas": {
-    "CARGA GENERAL": 1,
+    "CARGA GENERAL": 2,
     "ABANDERAMIENTO": 4,
     "GRANEL MINERAL": 3,
     "AUTOMOVILES": 2,
@@ -51,7 +51,7 @@
     "COMBUSTIBLE (FLUIDO)": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES ESPECIALIZADA": 1
+    "CONTENEDORES ESPECIALIZADA": 2
   },
   "otros": [
     {
@@ -60,6 +60,13 @@
       "carga": "14",
       "descripcionCarga": "CARGA GENERAL",
       "fecha": "29/11/2026 18:00"
+    },
+    {
+      "buque": "INDUSTRIAL MERC",
+      "muelle": "2 S",
+      "carga": "14",
+      "descripcionCarga": "CARGA GENERAL",
+      "fecha": "01/12/2026 23:11"
     },
     {
       "buque": "SAAM RARAMURI",
@@ -242,6 +249,13 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "01/12/2026 5:51"
+    },
+    {
+      "buque": "MAERSK FELIXSTO",
+      "muelle": "14 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "01/12/2026 23:08"
     },
     {
       "buque": "PACIFIC WEALTH",
