@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-02T12:10:26.546Z",
-  "actualizado": "2026-12-02T12:10:26.546Z",
+  "consultado": "2026-12-02T12:20:25.552Z",
+  "actualizado": "2026-12-02T12:20:25.552Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 34,
+  "totalBuquesAtracados": 35,
   "buques": [
     {
       "viaje": "261744",
@@ -51,7 +51,7 @@
     "COMBUSTIBLE (FLUIDO)": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES ESPECIALIZADA": 1
+    "CONTENEDORES ESPECIALIZADA": 2
   },
   "otros": [
     {
@@ -221,6 +221,13 @@
       "carga": "6",
       "descripcionCarga": "",
       "fecha": "01/12/2026 22:00"
+    },
+    {
+      "buque": "MSC SOFIA CELES",
+      "muelle": "13 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "02/12/2026 5:51"
     },
     {
       "buque": "SAAM HUASTECA",
