@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-02T22:00:24.991Z",
-  "actualizado": "2026-12-02T22:00:24.991Z",
+  "consultado": "2026-12-02T22:10:24.685Z",
+  "actualizado": "2026-12-02T22:10:24.685Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 38,
+  "totalBuquesAtracados": 39,
   "buques": [
     {
       "viaje": "261611",
@@ -67,8 +67,8 @@
     "COMBUSTIBLE (FLUIDO)": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES ESPECIALIZADA": 2,
-    "CONTENEDORES CONVENCIONAL": 1
+    "CONTENEDORES CONVENCIONAL": 2,
+    "CONTENEDORES ESPECIALIZADA": 2
   },
   "otros": [
     {
@@ -245,6 +245,13 @@
       "carga": "6",
       "descripcionCarga": "",
       "fecha": "01/12/2026 22:00"
+    },
+    {
+      "buque": "MSC NORDEROOG F",
+      "muelle": "12 BAHIA NORTE",
+      "carga": "19",
+      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
+      "fecha": "02/12/2026 15:58"
     },
     {
       "buque": "MSC SOFIA CELES",
