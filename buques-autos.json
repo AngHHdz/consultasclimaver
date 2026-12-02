@@ -1,12 +1,27 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-02T12:41:04.016Z",
-  "actualizado": "2026-12-02T12:41:04.016Z",
+  "consultado": "2026-12-02T12:50:29.939Z",
+  "actualizado": "2026-12-02T12:50:29.939Z",
   "disponible": true,
-  "total": 2,
-  "totalBuquesAtracados": 35,
+  "total": 3,
+  "totalBuquesAtracados": 36,
   "buques": [
+    {
+      "viaje": "261611",
+      "buque": "GRAND VEGA",
+      "muelle": "1 N",
+      "agencia": "ROVESA",
+      "fecha": "02/12/2026 6:25",
+      "maniobrista": "WST/CICE,CICE",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "02/12/2026 06:00",
+      "etf": "04/12/2026 08:00",
+      "eslora": "199.99",
+      "calado": "8.25",
+      "imo": "9355252",
+      "nidBuque": "14196"
+    },
     {
       "viaje": "261744",
       "buque": "TORONTO",
@@ -40,9 +55,9 @@
   ],
   "cargas": {
     "CARGA GENERAL": 2,
+    "AUTOMOVILES": 3,
     "ABANDERAMIENTO": 4,
     "GRANEL MINERAL": 3,
-    "AUTOMOVILES": 2,
     "GRANEL AGRICOLA ESPECIALIZADO": 4,
     "GRANEL AGRICOLA CONVENCIONAL": 2,
     "TRAE A LA BARCAZA": 1,
