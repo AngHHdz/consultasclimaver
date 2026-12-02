@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-02T13:30:28.758Z",
-  "actualizado": "2026-12-02T13:30:28.758Z",
+  "consultado": "2026-12-02T13:41:07.792Z",
+  "actualizado": "2026-12-02T13:41:07.792Z",
   "disponible": true,
-  "total": 3,
-  "totalBuquesAtracados": 36,
+  "total": 2,
+  "totalBuquesAtracados": 35,
   "buques": [
     {
       "viaje": "261611",
@@ -21,21 +21,6 @@
       "calado": "8.25",
       "imo": "9355252",
       "nidBuque": "14196"
-    },
-    {
-      "viaje": "261744",
-      "buque": "TORONTO",
-      "muelle": "6 N",
-      "agencia": "TRANSMARINE",
-      "fecha": "01/12/2026 3:28",
-      "maniobrista": "CICE/CICE",
-      "descripcionCarga": "AUTOMOVILES",
-      "eta": "30/11/2026 22:00",
-      "etf": "01/12/2026 01:00",
-      "eslora": "199.99",
-      "calado": "10.35",
-      "imo": "9302205",
-      "nidBuque": "8151"
     },
     {
       "viaje": "261797",
@@ -55,7 +40,7 @@
   ],
   "cargas": {
     "CARGA GENERAL": 2,
-    "AUTOMOVILES": 3,
+    "AUTOMOVILES": 2,
     "ABANDERAMIENTO": 4,
     "GRANEL MINERAL": 3,
     "GRANEL AGRICOLA ESPECIALIZADO": 4,
