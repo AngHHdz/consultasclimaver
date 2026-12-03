@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-03T02:50:24.482Z",
-  "actualizado": "2026-12-03T02:50:24.482Z",
+  "consultado": "2026-12-03T03:01:05.934Z",
+  "actualizado": "2026-12-03T03:01:05.934Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 39,
+  "totalBuquesAtracados": 38,
   "buques": [
     {
       "viaje": "261611",
@@ -59,7 +59,7 @@
     "ABANDERAMIENTO": 4,
     "GRANEL MINERAL": 3,
     "LIQUIDOS": 1,
-    "GRANEL AGRICOLA ESPECIALIZADO": 4,
+    "GRANEL AGRICOLA ESPECIALIZADO": 3,
     "GRANEL AGRICOLA CONVENCIONAL": 2,
     "TRAE A LA BARCAZA": 1,
     "REPARACION BUQUE": 4,
@@ -217,13 +217,6 @@
       "carga": "28",
       "descripcionCarga": "REPARACION BUQUE",
       "fecha": "01/12/2026 12:10"
-    },
-    {
-      "buque": "LOCH CRINAN",
-      "muelle": "5 S",
-      "carga": "5",
-      "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
-      "fecha": "20/11/2026 14:37"
     },
     {
       "buque": "KP ALBATROSS",
