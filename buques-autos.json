@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-03T12:20:40.488Z",
-  "actualizado": "2026-12-03T12:20:40.488Z",
+  "consultado": "2026-12-03T12:30:26.368Z",
+  "actualizado": "2026-12-03T12:30:26.368Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 36,
+  "totalBuquesAtracados": 35,
   "buques": [
     {
       "viaje": "261611",
@@ -67,7 +67,7 @@
     "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES CONVENCIONAL": 2,
+    "CONTENEDORES CONVENCIONAL": 1,
     "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
@@ -294,13 +294,6 @@
       "carga": "9",
       "descripcionCarga": "GRANEL MINERAL",
       "fecha": "29/11/2026 3:02"
-    },
-    {
-      "buque": "X-PRESS MOY",
-      "muelle": "11 BAHIA NORTE",
-      "carga": "19",
-      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
-      "fecha": "02/12/2026 9:10"
     }
   ]
 }
