@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-03T11:10:24.244Z",
-  "actualizado": "2026-12-03T11:10:24.244Z",
+  "consultado": "2026-12-03T11:20:24.177Z",
+  "actualizado": "2026-12-03T11:20:24.177Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 37,
+  "totalBuquesAtracados": 36,
   "buques": [
     {
       "viaje": "261611",
@@ -64,7 +64,7 @@
     "TRAE A LA BARCAZA": 1,
     "REPARACION BUQUE": 4,
     "(sin descripción)": 4,
-    "COMBUSTIBLE (FLUIDO)": 3,
+    "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "CONTENEDORES CONVENCIONAL": 2,
@@ -294,13 +294,6 @@
       "carga": "9",
       "descripcionCarga": "GRANEL MINERAL",
       "fecha": "29/11/2026 3:02"
-    },
-    {
-      "buque": "VELOCITY",
-      "muelle": "10 BAHIA NORTE",
-      "carga": "35",
-      "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
-      "fecha": "01/12/2026 11:26"
     },
     {
       "buque": "X-PRESS MOY",
