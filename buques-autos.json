@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-03T01:41:08.944Z",
-  "actualizado": "2026-12-03T01:41:08.944Z",
+  "consultado": "2026-12-03T01:50:28.796Z",
+  "actualizado": "2026-12-03T01:50:28.796Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 39,
+  "totalBuquesAtracados": 38,
   "buques": [
     {
       "viaje": "261611",
@@ -68,7 +68,7 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "CONTENEDORES CONVENCIONAL": 2,
-    "CONTENEDORES ESPECIALIZADA": 2
+    "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
     {
@@ -252,13 +252,6 @@
       "carga": "19",
       "descripcionCarga": "CONTENEDORES CONVENCIONAL",
       "fecha": "02/12/2026 15:58"
-    },
-    {
-      "buque": "MSC SOFIA CELES",
-      "muelle": "13 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "02/12/2026 5:51"
     },
     {
       "buque": "SAAM HUASTECA",
