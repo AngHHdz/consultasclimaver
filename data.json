@@ -1,8 +1,8 @@
 {
   "fuente": "Open-Meteo",
   "fuenteUrl": "https://open-meteo.com/",
-  "actualizado": "2026-12-03T04:30:33.955Z",
-  "consultado": "2026-12-03T04:30:33.955Z",
+  "actualizado": "2026-12-03T05:40:22.587Z",
+  "consultado": "2026-12-03T05:40:22.587Z",
   "ubicacion": "Veracruz, Veracruz, México",
   "coordenadas": {
     "latitud": 19.2,
@@ -11,20 +11,20 @@
   "zonaHoraria": "America/Mexico_City",
   "unidades": "°C · km/h · mm",
   "actual": {
-    "hora": "22:30",
-    "observacion": "2026-12-02T22:30",
-    "condicion": "Despejado",
-    "temp": 23.4,
-    "sensacion": 27.4,
-    "humedad": 93,
-    "presion": 1014.9,
+    "hora": "23:30",
+    "observacion": "2026-12-02T23:30",
+    "condicion": "Principalmente despejado",
+    "temp": 22.8,
+    "sensacion": 26.5,
+    "humedad": 95,
+    "presion": 1014.6,
     "viento": {
-      "dir": "S",
-      "min": 6.7,
-      "max": 12.2
+      "dir": "SSO",
+      "min": 7.7,
+      "max": 13.7
     },
-    "rachas": 12.2,
-    "codigo": 0,
+    "rachas": 13.7,
+    "codigo": 1,
     "isDay": 0,
     "precipitacion": 0
   },
@@ -135,7 +135,7 @@
       "rachas": 76.3,
       "salida": "2026-12-07T06:45",
       "puesta": "2026-12-07T17:46",
-      "uvMax": 6.25
+      "uvMax": 6.15
     },
     {
       "dia": "martes",
@@ -153,7 +153,7 @@
       "rachas": 67,
       "salida": "2026-12-08T06:46",
       "puesta": "2026-12-08T17:46",
-      "uvMax": 5
+      "uvMax": 5.05
     }
   ],
   "horas": [
@@ -973,7 +973,7 @@
       "rachas": 14,
       "presion": 1013.9,
       "uv": {
-        "indice": 0.6
+        "indice": 0.55
       },
       "isDay": 1,
       "viento": {
@@ -1623,7 +1623,7 @@
       "rachas": 16.2,
       "presion": 1015.6,
       "uv": {
-        "indice": 3.65
+        "indice": 3.6
       },
       "isDay": 1,
       "viento": {
@@ -1723,7 +1723,7 @@
       "rachas": 25.9,
       "presion": 1013,
       "uv": {
-        "indice": 5.65
+        "indice": 5.6
       },
       "isDay": 1,
       "viento": {
@@ -1748,7 +1748,7 @@
       "rachas": 27.4,
       "presion": 1012.5,
       "uv": {
-        "indice": 4.45
+        "indice": 4.4
       },
       "isDay": 1,
       "viento": {
@@ -2848,7 +2848,7 @@
       "rachas": 22.7,
       "presion": 1010,
       "uv": {
-        "indice": 5.1
+        "indice": 5.05
       },
       "isDay": 1,
       "viento": {
@@ -2923,7 +2923,7 @@
       "rachas": 27.4,
       "presion": 1007.3,
       "uv": {
-        "indice": 5.7
+        "indice": 5.65
       },
       "isDay": 1,
       "viento": {
@@ -2948,7 +2948,7 @@
       "rachas": 28.4,
       "presion": 1006.7,
       "uv": {
-        "indice": 4.45
+        "indice": 4.4
       },
       "isDay": 1,
       "viento": {
@@ -2973,7 +2973,7 @@
       "rachas": 29.2,
       "presion": 1006.8,
       "uv": {
-        "indice": 2.85
+        "indice": 2.8
       },
       "isDay": 1,
       "viento": {
@@ -2998,7 +2998,7 @@
       "rachas": 29.9,
       "presion": 1007.4,
       "uv": {
-        "indice": 1.2
+        "indice": 1.15
       },
       "isDay": 1,
       "viento": {
@@ -3448,7 +3448,7 @@
       "rachas": 37.4,
       "presion": 1015.2,
       "uv": {
-        "indice": 4.8
+        "indice": 5
       },
       "isDay": 1,
       "viento": {
@@ -3498,7 +3498,7 @@
       "rachas": 52.9,
       "presion": 1014.2,
       "uv": {
-        "indice": 6.25
+        "indice": 6.15
       },
       "isDay": 1,
       "viento": {
@@ -3523,7 +3523,7 @@
       "rachas": 63,
       "presion": 1013.2,
       "uv": {
-        "indice": 5.65
+        "indice": 5.55
       },
       "isDay": 1,
       "viento": {
@@ -3548,7 +3548,7 @@
       "rachas": 70.6,
       "presion": 1012.7,
       "uv": {
-        "indice": 4.45
+        "indice": 4.4
       },
       "isDay": 1,
       "viento": {
@@ -3598,7 +3598,7 @@
       "rachas": 74.9,
       "presion": 1013.3,
       "uv": {
-        "indice": 1.4
+        "indice": 1.2
       },
       "isDay": 1,
       "viento": {
@@ -3623,7 +3623,7 @@
       "rachas": 75.2,
       "presion": 1014,
       "uv": {
-        "indice": 0.2
+        "indice": 0.15
       },
       "isDay": 0,
       "viento": {
@@ -3973,7 +3973,7 @@
       "rachas": 30.2,
       "presion": 1018.3,
       "uv": {
-        "indice": 0.3
+        "indice": 0.65
       },
       "isDay": 1,
       "viento": {
@@ -3998,7 +3998,7 @@
       "rachas": 31.7,
       "presion": 1018.7,
       "uv": {
-        "indice": 1
+        "indice": 2.05
       },
       "isDay": 1,
       "viento": {
@@ -4023,7 +4023,7 @@
       "rachas": 35.3,
       "presion": 1018.5,
       "uv": {
-        "indice": 2.05
+        "indice": 3.5
       },
       "isDay": 1,
       "viento": {
@@ -4048,7 +4048,7 @@
       "rachas": 40,
       "presion": 1017.9,
       "uv": {
-        "indice": 3.05
+        "indice": 4.5
       },
       "isDay": 1,
       "viento": {
@@ -4073,7 +4073,7 @@
       "rachas": 43.6,
       "presion": 1017.5,
       "uv": {
-        "indice": 4.15
+        "indice": 5.05
       },
       "isDay": 1,
       "viento": {
@@ -4098,7 +4098,7 @@
       "rachas": 45.4,
       "presion": 1018,
       "uv": {
-        "indice": 5
+        "indice": 5.05
       },
       "isDay": 1,
       "viento": {
@@ -4123,7 +4123,7 @@
       "rachas": 49.7,
       "presion": 1017.7,
       "uv": {
-        "indice": 4.8
+        "indice": 4.65
       },
       "isDay": 1,
       "viento": {
@@ -4148,7 +4148,7 @@
       "rachas": 54,
       "presion": 1017.3,
       "uv": {
-        "indice": 3.95
+        "indice": 3.8
       },
       "isDay": 1,
       "viento": {
@@ -4368,17 +4368,17 @@
     "restante": null
   },
   "aire": {
-    "indice": 21,
-    "nivel": "Aceptable",
+    "indice": 20,
+    "nivel": "Bueno",
     "escala": "European AQI",
-    "pm10": 6.7,
-    "pm25": 4.7,
-    "ozono": 40,
-    "dioxidoNitrogeno": 11.1
+    "pm10": 5.9,
+    "pm25": 4.1,
+    "ozono": 39,
+    "dioxidoNitrogeno": 10
   },
   "climaMes": null,
   "resumen": {
-    "hoy": "En Veracruz: despejado, 23°C; sensación térmica de 27°C. Viento S a 7 km/h, con rachas de 12 km/h."
+    "hoy": "En Veracruz: principalmente despejado, 23°C; sensación térmica de 27°C. Viento SSO a 8 km/h, con rachas de 14 km/h."
   },
   "luna": [],
   "ciudades": []
