@@ -1,27 +1,12 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-03T14:30:41.084Z",
-  "actualizado": "2026-12-03T14:30:41.084Z",
+  "consultado": "2026-12-03T14:40:36.199Z",
+  "actualizado": "2026-12-03T14:40:36.199Z",
   "disponible": true,
-  "total": 3,
-  "totalBuquesAtracados": 35,
+  "total": 2,
+  "totalBuquesAtracados": 34,
   "buques": [
-    {
-      "viaje": "261611",
-      "buque": "GRAND VEGA",
-      "muelle": "1 N",
-      "agencia": "ROVESA",
-      "fecha": "02/12/2026 6:25",
-      "maniobrista": "WST/CICE,CICE",
-      "descripcionCarga": "AUTOMOVILES",
-      "eta": "02/12/2026 06:00",
-      "etf": "03/12/2026 03:00",
-      "eslora": "199.99",
-      "calado": "8.5",
-      "imo": "9355252",
-      "nidBuque": "14196"
-    },
     {
       "viaje": "261787",
       "buque": "GRANDE MAROCCO",
@@ -55,9 +40,9 @@
   ],
   "cargas": {
     "CARGA GENERAL": 2,
-    "AUTOMOVILES": 3,
     "ABANDERAMIENTO": 4,
     "GRANEL MINERAL": 3,
+    "AUTOMOVILES": 2,
     "LIQUIDOS": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 3,
     "GRANEL AGRICOLA CONVENCIONAL": 2,
@@ -67,8 +52,7 @@
     "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES CONVENCIONAL": 1,
-    "CONTENEDORES ESPECIALIZADA": 1
+    "CONTENEDORES ESPECIALIZADA": 2
   },
   "otros": [
     {
@@ -240,13 +224,6 @@
       "fecha": "01/12/2026 22:00"
     },
     {
-      "buque": "MSC NORDEROOG F",
-      "muelle": "12 BAHIA NORTE",
-      "carga": "19",
-      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
-      "fecha": "02/12/2026 15:58"
-    },
-    {
       "buque": "IZMIT EXPRESS",
       "muelle": "13 BAHIA NORTE",
       "carga": "20",
@@ -273,6 +250,13 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "01/12/2026 5:51"
+    },
+    {
+      "buque": "MSC JASPER VIII",
+      "muelle": "14 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "03/12/2026 7:50"
     },
     {
       "buque": "PACIFIC WEALTH",
