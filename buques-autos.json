@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-03T02:20:25.299Z",
-  "actualizado": "2026-12-03T02:20:25.299Z",
+  "consultado": "2026-12-03T02:30:27.751Z",
+  "actualizado": "2026-12-03T02:30:27.751Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 38,
+  "totalBuquesAtracados": 39,
   "buques": [
     {
       "viaje": "261611",
@@ -68,7 +68,7 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "CONTENEDORES CONVENCIONAL": 2,
-    "CONTENEDORES ESPECIALIZADA": 1
+    "CONTENEDORES ESPECIALIZADA": 2
   },
   "otros": [
     {
@@ -252,6 +252,13 @@
       "carga": "19",
       "descripcionCarga": "CONTENEDORES CONVENCIONAL",
       "fecha": "02/12/2026 15:58"
+    },
+    {
+      "buque": "IZMIT EXPRESS",
+      "muelle": "13 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "02/12/2026 19:59"
     },
     {
       "buque": "SAAM HUASTECA",
