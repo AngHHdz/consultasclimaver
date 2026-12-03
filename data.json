@@ -1,8 +1,8 @@
 {
   "fuente": "Open-Meteo",
   "fuenteUrl": "https://open-meteo.com/",
-  "actualizado": "2026-12-03T00:50:21.416Z",
-  "consultado": "2026-12-03T00:50:21.416Z",
+  "actualizado": "2026-12-03T01:00:25.797Z",
+  "consultado": "2026-12-03T01:00:25.797Z",
   "ubicacion": "Veracruz, Veracruz, México",
   "coordenadas": {
     "latitud": 19.2,
@@ -11,19 +11,19 @@
   "zonaHoraria": "America/Mexico_City",
   "unidades": "°C · km/h · mm",
   "actual": {
-    "hora": "18:45",
-    "observacion": "2026-12-02T18:45",
+    "hora": "19:00",
+    "observacion": "2026-12-02T19:00",
     "condicion": "Nublado",
     "temp": 24.2,
-    "sensacion": 28.8,
+    "sensacion": 28.7,
     "humedad": 91,
-    "presion": 1013.7,
+    "presion": 1013.9,
     "viento": {
-      "dir": "ESE",
+      "dir": "SE",
       "min": 4.8,
-      "max": 11.2
+      "max": 10.1
     },
-    "rachas": 11.2,
+    "rachas": 10.1,
     "codigo": 3,
     "isDay": 0,
     "precipitacion": 0
@@ -122,9 +122,9 @@
     {
       "dia": "lunes",
       "fecha": "2026-12-07",
-      "condicion": "Nublado",
+      "condicion": "Llovizna ligera",
       "probLluvia": 4,
-      "lluviaMm": 0,
+      "lluviaMm": 0.6,
       "max": 28.6,
       "min": 23.5,
       "viento": {
@@ -3260,11 +3260,11 @@
     {
       "hora": "04:00",
       "timestamp": "2026-12-07T04:00",
-      "condicion": "Nubes y claros",
+      "condicion": "Llovizna ligera",
       "temp": 24.9,
       "sensacion": 28.1,
       "probLluvia": 4,
-      "lluviaMm": 0,
+      "lluviaMm": 0.1,
       "humedad": 91,
       "puntoRocio": 23.3,
       "nubosidad": 76,
@@ -3285,11 +3285,11 @@
     {
       "hora": "05:00",
       "timestamp": "2026-12-07T05:00",
-      "condicion": "Principalmente despejado",
+      "condicion": "Llovizna ligera",
       "temp": 24.5,
       "sensacion": 27.6,
       "probLluvia": 3,
-      "lluviaMm": 0,
+      "lluviaMm": 0.1,
       "humedad": 91,
       "puntoRocio": 23,
       "nubosidad": 40,
@@ -3310,11 +3310,11 @@
     {
       "hora": "06:00",
       "timestamp": "2026-12-07T06:00",
-      "condicion": "Despejado",
+      "condicion": "Llovizna ligera",
       "temp": 24.4,
       "sensacion": 27.4,
       "probLluvia": 2,
-      "lluviaMm": 0,
+      "lluviaMm": 0.1,
       "humedad": 91,
       "puntoRocio": 22.9,
       "nubosidad": 13,
@@ -3410,11 +3410,11 @@
     {
       "hora": "10:00",
       "timestamp": "2026-12-07T10:00",
-      "condicion": "Principalmente despejado",
+      "condicion": "Llovizna ligera",
       "temp": 27,
       "sensacion": 31.1,
       "probLluvia": 1,
-      "lluviaMm": 0,
+      "lluviaMm": 0.1,
       "humedad": 77,
       "puntoRocio": 22.7,
       "nubosidad": 24,
@@ -3435,11 +3435,11 @@
     {
       "hora": "11:00",
       "timestamp": "2026-12-07T11:00",
-      "condicion": "Principalmente despejado",
+      "condicion": "Llovizna ligera",
       "temp": 28,
       "sensacion": 31,
       "probLluvia": 3,
-      "lluviaMm": 0,
+      "lluviaMm": 0.1,
       "humedad": 70,
       "puntoRocio": 22.1,
       "nubosidad": 39,
@@ -3460,11 +3460,11 @@
     {
       "hora": "12:00",
       "timestamp": "2026-12-07T12:00",
-      "condicion": "Principalmente despejado",
+      "condicion": "Llovizna ligera",
       "temp": 28.5,
       "sensacion": 30.5,
       "probLluvia": 4,
-      "lluviaMm": 0,
+      "lluviaMm": 0.1,
       "humedad": 66,
       "puntoRocio": 21.6,
       "nubosidad": 45,
@@ -4378,7 +4378,7 @@
   },
   "climaMes": null,
   "resumen": {
-    "hoy": "En Veracruz: nublado, 24°C; sensación térmica de 29°C. Viento ESE a 5 km/h, con rachas de 11 km/h."
+    "hoy": "En Veracruz: nublado, 24°C; sensación térmica de 29°C. Viento SE a 5 km/h, con rachas de 10 km/h."
   },
   "luna": [],
   "ciudades": []
