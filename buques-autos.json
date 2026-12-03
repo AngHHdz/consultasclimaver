@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-03T21:50:24.689Z",
-  "actualizado": "2026-12-03T21:50:24.689Z",
+  "consultado": "2026-12-03T22:00:27.461Z",
+  "actualizado": "2026-12-03T22:00:27.461Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 34,
+  "totalBuquesAtracados": 33,
   "buques": [
     {
       "viaje": "261747",
@@ -47,8 +47,8 @@
     "GRANEL AGRICOLA ESPECIALIZADO": 3,
     "GRANEL AGRICOLA CONVENCIONAL": 2,
     "TRAE A LA BARCAZA": 1,
-    "REPARACION BUQUE": 4,
     "(sin descripción)": 4,
+    "REPARACION BUQUE": 3,
     "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
@@ -117,13 +117,6 @@
       "carga": "44",
       "descripcionCarga": "TRAE A LA BARCAZA",
       "fecha": "16/08/2025 8:30"
-    },
-    {
-      "buque": "ONEGO GABRIELA",
-      "muelle": "DIQUE N? 2 NORTE",
-      "carga": "28",
-      "descripcionCarga": "REPARACION BUQUE",
-      "fecha": "23/11/2026 9:44"
     },
     {
       "buque": "CREST BAZAN 1",
