@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-04T16:40:29.005Z",
-  "actualizado": "2026-12-04T16:40:29.005Z",
+  "consultado": "2026-12-04T16:50:23.699Z",
+  "actualizado": "2026-12-04T16:50:23.699Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 31,
+  "totalBuquesAtracados": 30,
   "buques": [
     {
       "viaje": "261747",
@@ -52,7 +52,7 @@
     "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES ESPECIALIZADA": 2
+    "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
     {
@@ -208,13 +208,6 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "27/11/2026 19:43"
-    },
-    {
-      "buque": "MSC YAMUNA VI",
-      "muelle": "13 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "03/12/2026 14:49"
     },
     {
       "buque": "SAAM HUASTECA",
