@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-04T18:10:24.681Z",
-  "actualizado": "2026-12-04T18:10:24.681Z",
+  "consultado": "2026-12-04T18:20:28.915Z",
+  "actualizado": "2026-12-04T18:20:28.915Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 30,
+  "totalBuquesAtracados": 31,
   "buques": [
     {
       "viaje": "261747",
@@ -52,7 +52,7 @@
     "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES ESPECIALIZADA": 1
+    "CONTENEDORES ESPECIALIZADA": 2
   },
   "otros": [
     {
@@ -208,6 +208,13 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "27/11/2026 19:43"
+    },
+    {
+      "buque": "MAERSK KARUN",
+      "muelle": "13 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "04/12/2026 11:45"
     },
     {
       "buque": "SAAM HUASTECA",
