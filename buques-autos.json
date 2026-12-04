@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-04T10:10:27.329Z",
-  "actualizado": "2026-12-04T10:10:27.329Z",
+  "consultado": "2026-12-04T10:20:23.310Z",
+  "actualizado": "2026-12-04T10:20:23.310Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 31,
+  "totalBuquesAtracados": 30,
   "buques": [
     {
       "viaje": "261747",
@@ -51,7 +51,7 @@
     "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES ESPECIALIZADA": 2
+    "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
     {
@@ -235,13 +235,6 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "01/12/2026 5:51"
-    },
-    {
-      "buque": "MSC JASPER VIII",
-      "muelle": "14 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "03/12/2026 7:50"
     },
     {
       "buque": "PACIFIC WEALTH",
