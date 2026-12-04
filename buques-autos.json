@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-04T03:50:27.769Z",
-  "actualizado": "2026-12-04T03:50:27.769Z",
+  "consultado": "2026-12-04T04:00:25.510Z",
+  "actualizado": "2026-12-04T04:00:25.510Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 33,
+  "totalBuquesAtracados": 32,
   "buques": [
     {
       "viaje": "261747",
@@ -41,7 +41,7 @@
   "cargas": {
     "CARGA GENERAL": 2,
     "ABANDERAMIENTO": 4,
-    "GRANEL MINERAL": 3,
+    "GRANEL MINERAL": 2,
     "AUTOMOVILES": 2,
     "LIQUIDOS": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 3,
@@ -264,13 +264,6 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "28/11/2026 23:55"
-    },
-    {
-      "buque": "TORRENT",
-      "muelle": "17 BAHIA NORTE",
-      "carga": "9",
-      "descripcionCarga": "GRANEL MINERAL",
-      "fecha": "29/11/2026 3:02"
     }
   ]
 }
