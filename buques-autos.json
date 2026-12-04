@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-04T12:10:28.916Z",
-  "actualizado": "2026-12-04T12:10:28.916Z",
+  "consultado": "2026-12-04T12:20:25.203Z",
+  "actualizado": "2026-12-04T12:20:25.203Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 30,
+  "totalBuquesAtracados": 31,
   "buques": [
     {
       "viaje": "261747",
@@ -51,7 +51,7 @@
     "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES ESPECIALIZADA": 1
+    "CONTENEDORES ESPECIALIZADA": 2
   },
   "otros": [
     {
@@ -235,6 +235,13 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "01/12/2026 5:51"
+    },
+    {
+      "buque": "APL MINNESOTA",
+      "muelle": "14 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "04/12/2026 5:51"
     },
     {
       "buque": "PACIFIC WEALTH",
