@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/bitacoraBahiaPublica.aspx",
-  "actualizado": "2026-12-05T04:20:29.124Z",
-  "consultado": "2026-12-05T04:20:29.124Z",
+  "actualizado": "2026-12-05T04:28:50.361Z",
+  "consultado": "2026-12-05T04:28:50.361Z",
   "disponible": true,
   "obsoleta": false,
   "totalRegistros": 84,
@@ -152,7 +152,7 @@
   "calt": {
     "fuente": "https://calt.puertodeveracruz.com.mx/Calt/",
     "endpoint": "https://calt.puertodeveracruz.com.mx/Calt/Publico/EstadoTerminalesManiobras.aspx/obtieneEstadoApi",
-    "consultado": "2026-12-05T04:20:29.125Z",
+    "consultado": "2026-12-05T04:28:50.361Z",
     "disponible": true,
     "estados": {
       "north": {
