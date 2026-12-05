@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-05T12:10:25.600Z",
-  "actualizado": "2026-12-05T12:10:25.600Z",
+  "consultado": "2026-12-05T12:20:33.871Z",
+  "actualizado": "2026-12-05T12:20:33.871Z",
   "disponible": true,
-  "total": 1,
-  "totalBuquesAtracados": 29,
+  "total": 2,
+  "totalBuquesAtracados": 31,
   "buques": [
     {
       "viaje": "261747",
@@ -21,13 +21,28 @@
       "calado": "9.5",
       "imo": "9293612",
       "nidBuque": "7867"
+    },
+    {
+      "viaje": "261696",
+      "buque": "VIKING PASSERO",
+      "muelle": "7 E",
+      "agencia": "MERITUS",
+      "fecha": "05/12/2026 5:53",
+      "maniobrista": "SSA,CPV",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "05/12/2026 05:00",
+      "etf": "06/12/2026 10:00",
+      "eslora": "182.8",
+      "calado": "6.9",
+      "imo": "9491886",
+      "nidBuque": "14287"
     }
   ],
   "cargas": {
     "CARGA GENERAL": 4,
     "ABANDERAMIENTO": 4,
     "GRANEL AGRICOLA CONVENCIONAL": 3,
-    "AUTOMOVILES": 1,
+    "AUTOMOVILES": 2,
     "LIQUIDOS": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 3,
     "TRAE A LA BARCAZA": 1,
@@ -36,7 +51,7 @@
     "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES ESPECIALIZADA": 1
+    "CONTENEDORES ESPECIALIZADA": 2
   },
   "otros": [
     {
@@ -220,6 +235,13 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "01/12/2026 5:51"
+    },
+    {
+      "buque": "KLEVEN",
+      "muelle": "14 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "05/12/2026 5:55"
     },
     {
       "buque": "NAVIOS CELESTIA",
