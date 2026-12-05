@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-05T08:40:26.454Z",
-  "actualizado": "2026-12-05T08:40:26.454Z",
+  "consultado": "2026-12-05T08:50:27.354Z",
+  "actualizado": "2026-12-05T08:50:27.354Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 30,
+  "totalBuquesAtracados": 29,
   "buques": [
     {
       "viaje": "261747",
@@ -26,7 +26,7 @@
   "cargas": {
     "CARGA GENERAL": 3,
     "ABANDERAMIENTO": 4,
-    "GRANEL AGRICOLA CONVENCIONAL": 4,
+    "GRANEL AGRICOLA CONVENCIONAL": 3,
     "AUTOMOVILES": 1,
     "LIQUIDOS": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 3,
@@ -94,13 +94,6 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "27/11/2026 14:16"
-    },
-    {
-      "buque": "AFRICAN RAIL",
-      "muelle": "4 NP",
-      "carga": "1",
-      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
-      "fecha": "29/11/2026 16:48"
     },
     {
       "buque": "PROVINCIA DE AZ",
