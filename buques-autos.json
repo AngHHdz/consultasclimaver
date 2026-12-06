@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-06T15:40:28.802Z",
-  "actualizado": "2026-12-06T15:40:28.802Z",
+  "consultado": "2026-12-06T15:50:24.720Z",
+  "actualizado": "2026-12-06T15:50:24.720Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 27,
+  "totalBuquesAtracados": 28,
   "buques": [
     {
       "viaje": "261747",
@@ -35,7 +35,7 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 2,
-    "CONTENEDORES ESPECIALIZADA": 1
+    "CONTENEDORES ESPECIALIZADA": 2
   },
   "otros": [
     {
@@ -177,6 +177,13 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "27/11/2026 19:43"
+    },
+    {
+      "buque": "PANAMA EXPRESS",
+      "muelle": "13 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "06/12/2026 8:58"
     },
     {
       "buque": "SAAM HUASTECA",
