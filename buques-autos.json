@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-06T09:50:24.377Z",
-  "actualizado": "2026-12-06T09:50:24.377Z",
+  "consultado": "2026-12-06T10:00:26.648Z",
+  "actualizado": "2026-12-06T10:00:26.648Z",
   "disponible": true,
-  "total": 2,
-  "totalBuquesAtracados": 27,
+  "total": 1,
+  "totalBuquesAtracados": 26,
   "buques": [
     {
       "viaje": "261747",
@@ -21,27 +21,12 @@
       "calado": "9.5",
       "imo": "9293612",
       "nidBuque": "7867"
-    },
-    {
-      "viaje": "261696",
-      "buque": "VIKING PASSERO",
-      "muelle": "7 E",
-      "agencia": "MERITUS",
-      "fecha": "05/12/2026 5:53",
-      "maniobrista": "SSA,CPV",
-      "descripcionCarga": "AUTOMOVILES",
-      "eta": "05/12/2026 05:00",
-      "etf": "06/12/2026 10:00",
-      "eslora": "182.8",
-      "calado": "6.9",
-      "imo": "9491886",
-      "nidBuque": "14287"
     }
   ],
   "cargas": {
     "CARGA GENERAL": 3,
     "ABANDERAMIENTO": 4,
-    "AUTOMOVILES": 2,
+    "AUTOMOVILES": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 4,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 2,
