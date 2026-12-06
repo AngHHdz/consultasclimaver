@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-06T04:00:31.049Z",
-  "actualizado": "2026-12-06T04:00:31.049Z",
+  "consultado": "2026-12-06T04:10:25.711Z",
+  "actualizado": "2026-12-06T04:10:25.711Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 29,
+  "totalBuquesAtracados": 28,
   "buques": [
     {
       "viaje": "261747",
@@ -41,7 +41,6 @@
   "cargas": {
     "CARGA GENERAL": 4,
     "ABANDERAMIENTO": 4,
-    "GRANEL AGRICOLA CONVENCIONAL": 3,
     "AUTOMOVILES": 2,
     "GRANEL AGRICOLA ESPECIALIZADO": 4,
     "TRAE A LA BARCAZA": 1,
@@ -49,7 +48,8 @@
     "REPARACION BUQUE": 3,
     "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
-    "REMOLCADOR": 1
+    "REMOLCADOR": 1,
+    "GRANEL AGRICOLA CONVENCIONAL": 2
   },
   "otros": [
     {
@@ -86,13 +86,6 @@
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
       "fecha": "13/11/2026 13:10"
-    },
-    {
-      "buque": "OCEAN GLSR",
-      "muelle": "6 S",
-      "carga": "1",
-      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
-      "fecha": "05/12/2026 1:55"
     },
     {
       "buque": "CAPTAIN D",
