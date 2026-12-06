@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-06T05:20:21.864Z",
-  "actualizado": "2026-12-06T05:20:21.864Z",
+  "consultado": "2026-12-06T05:30:31.722Z",
+  "actualizado": "2026-12-06T05:30:31.722Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 28,
+  "totalBuquesAtracados": 27,
   "buques": [
     {
       "viaje": "261747",
@@ -39,7 +39,7 @@
     }
   ],
   "cargas": {
-    "CARGA GENERAL": 4,
+    "CARGA GENERAL": 3,
     "ABANDERAMIENTO": 4,
     "AUTOMOVILES": 2,
     "GRANEL AGRICOLA ESPECIALIZADO": 4,
@@ -65,13 +65,6 @@
       "carga": "14",
       "descripcionCarga": "CARGA GENERAL",
       "fecha": "05/12/2026 18:13"
-    },
-    {
-      "buque": "swan s",
-      "muelle": "2 N",
-      "carga": "14",
-      "descripcionCarga": "CARGA GENERAL",
-      "fecha": "04/12/2026 6:56"
     },
     {
       "buque": "SAAM RARAMURI",
