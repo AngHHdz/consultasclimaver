@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-07T00:00:25.435Z",
-  "actualizado": "2026-12-07T00:00:25.435Z",
+  "consultado": "2026-12-07T00:10:22.536Z",
+  "actualizado": "2026-12-07T00:10:22.536Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 25,
+  "totalBuquesAtracados": 24,
   "buques": [
     {
       "viaje": "261747",
@@ -34,7 +34,7 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 1,
-    "CONTENEDORES ESPECIALIZADA": 2
+    "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
     {
@@ -190,13 +190,6 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "01/12/2026 5:51"
-    },
-    {
-      "buque": "KOTKA",
-      "muelle": "14 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "06/12/2026 5:59"
     },
     {
       "buque": "LMZ VEGA",
