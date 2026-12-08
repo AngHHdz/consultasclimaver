@@ -1,15 +1,16 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-08T19:20:28.964Z",
-  "actualizado": "2026-12-08T19:20:28.964Z",
+  "consultado": "2026-12-08T19:30:24.624Z",
+  "actualizado": "2026-12-08T19:30:24.624Z",
   "disponible": true,
   "total": 0,
-  "totalBuquesAtracados": 22,
+  "totalBuquesAtracados": 23,
   "buques": [],
   "cargas": {
     "CARGA GENERAL": 4,
     "ABANDERAMIENTO": 4,
+    "LIQUIDOS": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 3,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 2,
@@ -53,6 +54,13 @@
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
       "fecha": "13/11/2026 13:10"
+    },
+    {
+      "buque": "NOCTURNE",
+      "muelle": "7 E",
+      "carga": "13",
+      "descripcionCarga": "LIQUIDOS",
+      "fecha": "08/12/2026 13:16"
     },
     {
       "buque": "CAPTAIN D",
