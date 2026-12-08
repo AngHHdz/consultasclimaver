@@ -1,10 +1,10 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/bitacoraBahiaPublica.aspx",
-  "actualizado": "2026-12-08T16:20:26.029Z",
-  "consultado": "2026-12-08T16:20:26.029Z",
+  "actualizado": "2026-12-08T16:30:26.603Z",
+  "consultado": "2026-12-08T16:30:26.603Z",
   "disponible": true,
   "obsoleta": false,
-  "totalRegistros": 88,
+  "totalRegistros": 90,
   "bahiaNorte": [
     {
       "folio": "3335",
@@ -79,6 +79,20 @@
   ],
   "bahiaSur": [
     {
+      "folio": "3337",
+      "fecha": "08/12/2026",
+      "hora": "10:30",
+      "evento": "APERTURA DEL PUERTO A LA NAVEGACION MENOR",
+      "motivo": "N/A"
+    },
+    {
+      "folio": "3336",
+      "fecha": "08/12/2026",
+      "hora": "10:30",
+      "evento": "APERTURA DEL PUERTO A LA NAVEGACION MAYOR",
+      "motivo": "N/A"
+    },
+    {
       "folio": "3334",
       "fecha": "07/12/2026",
       "hora": "04:00",
@@ -133,26 +147,12 @@
       "hora": "05:00",
       "evento": "APERTURA DEL PUERTO A LA NAVEGACION MAYOR",
       "motivo": "N/A"
-    },
-    {
-      "folio": "3319",
-      "fecha": "26/11/2026",
-      "hora": "18:00",
-      "evento": "CIERRE DEL PUERTO A LA NAVEGACION MAYOR",
-      "motivo": "MAL TIEMPO"
-    },
-    {
-      "folio": "3318",
-      "fecha": "26/11/2026",
-      "hora": "18:00",
-      "evento": "CIERRE DEL PUERTO A LA NAVEGACION MENOR",
-      "motivo": "MAL TIEMPO"
     }
   ],
   "calt": {
     "fuente": "https://calt.puertodeveracruz.com.mx/Calt/",
     "endpoint": "https://calt.puertodeveracruz.com.mx/Calt/Publico/EstadoTerminalesManiobras.aspx/obtieneEstadoApi",
-    "consultado": "2026-12-08T16:20:26.029Z",
+    "consultado": "2026-12-08T16:30:26.603Z",
     "disponible": true,
     "estados": {
       "north": {
@@ -171,20 +171,20 @@
       },
       "south": {
         "minor": {
-          "estado": "Cerrado",
-          "fecha": "07/12/2026 12:00:00 a. m.",
-          "hora": "04:00",
-          "actualizado": "2026-12-07T10:00:00.000Z"
+          "estado": "Abierto",
+          "fecha": "08/12/2026 12:00:00 a. m.",
+          "hora": "10:30",
+          "actualizado": "2026-12-08T16:30:00.000Z"
         },
         "major": {
-          "estado": "Cerrado",
-          "fecha": "07/12/2026 12:00:00 a. m.",
-          "hora": "04:00",
-          "actualizado": "2026-12-07T10:00:00.000Z"
+          "estado": "Abierto",
+          "fecha": "08/12/2026 12:00:00 a. m.",
+          "hora": "10:30",
+          "actualizado": "2026-12-08T16:30:00.000Z"
         }
       }
     },
-    "actualizado": "2026-12-07T10:00:00.000Z",
+    "actualizado": "2026-12-08T16:30:00.000Z",
     "registros": 4
   },
   "fuenteEstado": "CALT"
