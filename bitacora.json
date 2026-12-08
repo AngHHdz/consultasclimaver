@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/bitacoraBahiaPublica.aspx",
-  "actualizado": "2026-12-08T10:50:25.186Z",
-  "consultado": "2026-12-08T10:50:25.186Z",
+  "actualizado": "2026-12-08T11:00:29.998Z",
+  "consultado": "2026-12-08T11:00:29.998Z",
   "disponible": true,
   "obsoleta": false,
   "totalRegistros": 88,
@@ -151,13 +151,41 @@
   ],
   "calt": {
     "fuente": "https://calt.puertodeveracruz.com.mx/Calt/",
-    "consultado": "2026-12-08T10:50:35.495Z",
-    "disponible": false,
-    "error": "CALT estado de navegación: no respondió después de 3 intentos. Último error: CALT estado de navegación HTTP 500",
+    "endpoint": "https://calt.puertodeveracruz.com.mx/Calt/Publico/EstadoTerminalesManiobras.aspx/obtieneEstadoApi",
+    "consultado": "2026-12-08T11:00:29.998Z",
+    "disponible": true,
     "estados": {
-      "north": {},
-      "south": {}
-    }
+      "north": {
+        "minor": {
+          "estado": "Cerrado",
+          "fecha": "07/12/2026 12:00:00 a. m.",
+          "hora": "04:00",
+          "actualizado": "2026-12-07T10:00:00.000Z"
+        },
+        "major": {
+          "estado": "Cerrado",
+          "fecha": "07/12/2026 12:00:00 a. m.",
+          "hora": "04:00",
+          "actualizado": "2026-12-07T10:00:00.000Z"
+        }
+      },
+      "south": {
+        "minor": {
+          "estado": "Cerrado",
+          "fecha": "07/12/2026 12:00:00 a. m.",
+          "hora": "04:00",
+          "actualizado": "2026-12-07T10:00:00.000Z"
+        },
+        "major": {
+          "estado": "Cerrado",
+          "fecha": "07/12/2026 12:00:00 a. m.",
+          "hora": "04:00",
+          "actualizado": "2026-12-07T10:00:00.000Z"
+        }
+      }
+    },
+    "actualizado": "2026-12-07T10:00:00.000Z",
+    "registros": 4
   },
-  "fuenteEstado": "Mediport"
+  "fuenteEstado": "CALT"
 }
