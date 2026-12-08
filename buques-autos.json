@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-08T20:10:28.872Z",
-  "actualizado": "2026-12-08T20:10:28.872Z",
+  "consultado": "2026-12-08T20:20:24.995Z",
+  "actualizado": "2026-12-08T20:20:24.995Z",
   "disponible": true,
   "total": 0,
-  "totalBuquesAtracados": 23,
+  "totalBuquesAtracados": 24,
   "buques": [],
   "cargas": {
     "CARGA GENERAL": 4,
@@ -17,7 +17,8 @@
     "REPARACION BUQUE": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES ESPECIALIZADA": 1
+    "CONTENEDORES ESPECIALIZADA": 1,
+    "GRANEL AGRICOLA CONVENCIONAL": 1
   },
   "otros": [
     {
@@ -173,6 +174,13 @@
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
       "fecha": "21/09/2026 9:55"
+    },
+    {
+      "buque": "OCEAN GLSR",
+      "muelle": "9 NORTE",
+      "carga": "1",
+      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
+      "fecha": "08/12/2026 13:47"
     },
     {
       "buque": "LMZ VEGA",
