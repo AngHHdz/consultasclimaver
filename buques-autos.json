@@ -1,12 +1,27 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-09T11:10:30.310Z",
-  "actualizado": "2026-12-09T11:10:30.310Z",
+  "consultado": "2026-12-09T11:20:25.738Z",
+  "actualizado": "2026-12-09T11:20:25.738Z",
   "disponible": true,
-  "total": 1,
-  "totalBuquesAtracados": 27,
+  "total": 2,
+  "totalBuquesAtracados": 28,
   "buques": [
+    {
+      "viaje": "261818",
+      "buque": "GLOVIS SILVER",
+      "muelle": "1 N",
+      "agencia": "TIERRAMARAIRE",
+      "fecha": "09/12/2026 4:38",
+      "maniobrista": "CPV/CPV",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "09/12/2026 01:00",
+      "etf": "11/12/2026 10:00",
+      "eslora": "199.95",
+      "calado": "9.3",
+      "imo": "9775828",
+      "nidBuque": "11210"
+    },
     {
       "viaje": "261755",
       "buque": "FRONTIER ACE",
@@ -25,8 +40,8 @@
   ],
   "cargas": {
     "CARGA GENERAL": 3,
+    "AUTOMOVILES": 2,
     "ABANDERAMIENTO": 4,
-    "AUTOMOVILES": 1,
     "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 2,
     "TRAE A LA BARCAZA": 1,
