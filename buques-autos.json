@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-09T23:30:25.435Z",
-  "actualizado": "2026-12-09T23:30:25.435Z",
+  "consultado": "2026-12-09T23:40:30.779Z",
+  "actualizado": "2026-12-09T23:40:30.779Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 27,
+  "totalBuquesAtracados": 26,
   "buques": [
     {
       "viaje": "261818",
@@ -49,8 +49,8 @@
     "(sin descripción)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "GRANEL AGRICOLA ESPECIALIZADO": 3,
     "CONTENEDORES ESPECIALIZADA": 1,
+    "GRANEL AGRICOLA ESPECIALIZADO": 2,
     "GRANEL MINERAL": 1
   },
   "otros": [
@@ -172,13 +172,6 @@
       "carga": "28",
       "descripcionCarga": "REPARACION BUQUE",
       "fecha": "01/12/2026 12:10"
-    },
-    {
-      "buque": "ASALET",
-      "muelle": "5 S",
-      "carga": "5",
-      "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
-      "fecha": "05/12/2026 7:45"
     },
     {
       "buque": "CLEMENS SCHULTE",
