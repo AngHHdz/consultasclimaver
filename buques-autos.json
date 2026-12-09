@@ -1,8 +1,8 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-09T22:50:26.404Z",
-  "actualizado": "2026-12-09T22:50:26.404Z",
+  "consultado": "2026-12-09T23:00:28.196Z",
+  "actualizado": "2026-12-09T23:00:28.196Z",
   "disponible": true,
   "total": 2,
   "totalBuquesAtracados": 27,
@@ -33,7 +33,7 @@
       "eta": "07/12/2026 02:00",
       "etf": "09/12/2026 23:00",
       "eslora": "189.45",
-      "calado": "8.55",
+      "calado": "8",
       "imo": "9209271",
       "nidBuque": "4684"
     }
