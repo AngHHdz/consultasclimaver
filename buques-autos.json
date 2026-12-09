@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-09T16:10:27.159Z",
-  "actualizado": "2026-12-09T16:10:27.159Z",
+  "consultado": "2026-12-09T16:20:25.468Z",
+  "actualizado": "2026-12-09T16:20:25.468Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 28,
+  "totalBuquesAtracados": 27,
   "buques": [
     {
       "viaje": "261818",
@@ -39,8 +39,8 @@
     }
   ],
   "cargas": {
-    "CARGA GENERAL": 3,
     "AUTOMOVILES": 2,
+    "CARGA GENERAL": 2,
     "ABANDERAMIENTO": 4,
     "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 2,
@@ -54,13 +54,6 @@
     "GRANEL MINERAL": 1
   },
   "otros": [
-    {
-      "buque": "SIDER MOMPOX",
-      "muelle": "1 S",
-      "carga": "14",
-      "descripcionCarga": "CARGA GENERAL",
-      "fecha": "29/11/2026 18:00"
-    },
     {
       "buque": "BBC MINNESOTA",
       "muelle": "2 S",
