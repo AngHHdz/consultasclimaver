@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-09T16:20:25.468Z",
-  "actualizado": "2026-12-09T16:20:25.468Z",
+  "consultado": "2026-12-09T16:30:31.754Z",
+  "actualizado": "2026-12-09T16:30:31.754Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 27,
+  "totalBuquesAtracados": 26,
   "buques": [
     {
       "viaje": "261818",
@@ -50,7 +50,7 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 3,
-    "CONTENEDORES ESPECIALIZADA": 2,
+    "CONTENEDORES ESPECIALIZADA": 1,
     "GRANEL MINERAL": 1
   },
   "otros": [
@@ -200,13 +200,6 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "08/12/2026 19:00"
-    },
-    {
-      "buque": "OOCL BREMERHAVE",
-      "muelle": "14 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "08/12/2026 16:39"
     },
     {
       "buque": "OCEAN GLSR",
