@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-09T02:20:24.321Z",
-  "actualizado": "2026-12-09T02:20:24.321Z",
+  "consultado": "2026-12-09T02:30:23.302Z",
+  "actualizado": "2026-12-09T02:30:23.302Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 24,
+  "totalBuquesAtracados": 28,
   "buques": [
     {
       "viaje": "261755",
@@ -28,13 +28,15 @@
     "ABANDERAMIENTO": 4,
     "AUTOMOVILES": 1,
     "LIQUIDOS": 1,
-    "GRANEL AGRICOLA ESPECIALIZADO": 3,
+    "GRANEL AGRICOLA CONVENCIONAL": 2,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 2,
     "REPARACION BUQUE": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "GRANEL AGRICOLA CONVENCIONAL": 1
+    "GRANEL AGRICOLA ESPECIALIZADO": 3,
+    "CONTENEDORES ESPECIALIZADA": 2,
+    "GRANEL MINERAL": 1
   },
   "otros": [
     {
@@ -80,11 +82,11 @@
       "fecha": "08/12/2026 13:16"
     },
     {
-      "buque": "CAPTAIN D",
+      "buque": "ARAMIS",
       "muelle": "4 SP",
-      "carga": "5",
-      "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
-      "fecha": "27/11/2026 14:16"
+      "carga": "1",
+      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
+      "fecha": "08/12/2026 19:07"
     },
     {
       "buque": "SILVERFJORD",
@@ -171,6 +173,13 @@
       "fecha": "05/12/2026 7:45"
     },
     {
+      "buque": "CLEMENS SCHULTE",
+      "muelle": "13 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "08/12/2026 17:58"
+    },
+    {
       "buque": "SAAM HUASTECA",
       "muelle": "16 BAHIA NORTE",
       "carga": "15",
@@ -185,6 +194,20 @@
       "fecha": "21/09/2026 9:55"
     },
     {
+      "buque": "DESERT VIRTUE",
+      "muelle": "16 BAHIA NORTE",
+      "carga": "5",
+      "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
+      "fecha": "08/12/2026 19:00"
+    },
+    {
+      "buque": "OOCL BREMERHAVE",
+      "muelle": "14 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "08/12/2026 16:39"
+    },
+    {
       "buque": "OCEAN GLSR",
       "muelle": "9 NORTE",
       "carga": "1",
@@ -197,6 +220,13 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "28/11/2026 23:55"
+    },
+    {
+      "buque": "TALI",
+      "muelle": "17 BAHIA NORTE",
+      "carga": "9",
+      "descripcionCarga": "GRANEL MINERAL",
+      "fecha": "08/12/2026 20:05"
     }
   ]
 }
