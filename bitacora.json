@@ -1,9 +1,9 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/bitacoraBahiaPublica.aspx",
-  "actualizado": "2026-12-10T18:00:27.421Z",
-  "consultado": "2026-12-10T18:11:00.471Z",
-  "disponible": false,
-  "obsoleta": true,
+  "actualizado": "2026-12-10T18:20:35.429Z",
+  "consultado": "2026-12-10T18:20:35.429Z",
+  "disponible": true,
+  "obsoleta": false,
   "totalRegistros": 92,
   "bahiaNorte": [
     {
@@ -152,7 +152,7 @@
   "calt": {
     "fuente": "https://calt.puertodeveracruz.com.mx/Calt/",
     "endpoint": "https://calt.puertodeveracruz.com.mx/Calt/Publico/EstadoTerminalesManiobras.aspx/obtieneEstadoApi",
-    "consultado": "2026-12-10T18:11:00.472Z",
+    "consultado": "2026-12-10T18:20:35.430Z",
     "disponible": true,
     "estados": {
       "north": {
@@ -187,6 +187,5 @@
     "actualizado": "2026-12-10T01:00:00.000Z",
     "registros": 4
   },
-  "fuenteEstado": "CALT",
-  "error": "Mediport bitácora API: no respondió después de 3 intentos. Último error: fetch failed"
+  "fuenteEstado": "CALT"
 }
