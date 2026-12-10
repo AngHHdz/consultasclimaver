@@ -1,8 +1,8 @@
 {
   "fuente": "Open-Meteo",
   "fuenteUrl": "https://open-meteo.com/",
-  "actualizado": "2026-12-10T12:30:22.847Z",
-  "consultado": "2026-12-10T12:30:22.847Z",
+  "actualizado": "2026-12-10T12:40:28.014Z",
+  "consultado": "2026-12-10T12:40:28.014Z",
   "ubicacion": "Veracruz, Veracruz, México",
   "coordenadas": {
     "latitud": 19.2,
@@ -17,7 +17,7 @@
     "temp": 23.5,
     "sensacion": 21.9,
     "humedad": 81,
-    "presion": 1018.8,
+    "presion": 1018.2,
     "viento": {
       "dir": "NNO",
       "min": 37.3,
@@ -122,9 +122,9 @@
     {
       "dia": "martes",
       "fecha": "2026-12-15",
-      "condicion": "Nublado",
+      "condicion": "Llovizna ligera",
       "probLluvia": 6,
-      "lluviaMm": 0,
+      "lluviaMm": 0.3,
       "max": 21.6,
       "min": 19.7,
       "viento": {
@@ -171,7 +171,7 @@
       "visibilidadKm": 27,
       "vientoMedio": 31.3,
       "rachas": 58,
-      "presion": 1018.2,
+      "presion": 1018.7,
       "uv": {
         "indice": 0
       },
@@ -196,7 +196,7 @@
       "visibilidadKm": 31,
       "vientoMedio": 31.8,
       "rachas": 58.7,
-      "presion": 1017.9,
+      "presion": 1018.4,
       "uv": {
         "indice": 0
       },
@@ -221,7 +221,7 @@
       "visibilidadKm": 31,
       "vientoMedio": 31.7,
       "rachas": 59.4,
-      "presion": 1017.5,
+      "presion": 1017.8,
       "uv": {
         "indice": 0
       },
@@ -246,7 +246,7 @@
       "visibilidadKm": 31,
       "vientoMedio": 30.9,
       "rachas": 58.3,
-      "presion": 1017.2,
+      "presion": 1017.1,
       "uv": {
         "indice": 0
       },
@@ -296,7 +296,7 @@
       "visibilidadKm": 15.6,
       "vientoMedio": 34.4,
       "rachas": 63.4,
-      "presion": 1017.9,
+      "presion": 1017.7,
       "uv": {
         "indice": 0
       },
@@ -321,7 +321,7 @@
       "visibilidadKm": 17.3,
       "vientoMedio": 36.1,
       "rachas": 66.2,
-      "presion": 1018.5,
+      "presion": 1018,
       "uv": {
         "indice": 0
       },
@@ -346,7 +346,7 @@
       "visibilidadKm": 16.7,
       "vientoMedio": 37.9,
       "rachas": 69.8,
-      "presion": 1019.2,
+      "presion": 1018.5,
       "uv": {
         "indice": 0
       },
@@ -371,7 +371,7 @@
       "visibilidadKm": 30.4,
       "vientoMedio": 36.5,
       "rachas": 70.2,
-      "presion": 1019.9,
+      "presion": 1019.4,
       "uv": {
         "indice": 0.45
       },
@@ -396,7 +396,7 @@
       "visibilidadKm": 34.5,
       "vientoMedio": 38.1,
       "rachas": 71.6,
-      "presion": 1020.8,
+      "presion": 1020.5,
       "uv": {
         "indice": 1.5
       },
@@ -421,7 +421,7 @@
       "visibilidadKm": 34.5,
       "vientoMedio": 42.7,
       "rachas": 80.3,
-      "presion": 1021.2,
+      "presion": 1021,
       "uv": {
         "indice": 1.65
       },
@@ -446,7 +446,7 @@
       "visibilidadKm": 34.4,
       "vientoMedio": 41.3,
       "rachas": 81,
-      "presion": 1021.3,
+      "presion": 1021.1,
       "uv": {
         "indice": 1.2
       },
@@ -471,7 +471,7 @@
       "visibilidadKm": 34.5,
       "vientoMedio": 40.6,
       "rachas": 77.4,
-      "presion": 1020.6,
+      "presion": 1020.8,
       "uv": {
         "indice": 1
       },
@@ -496,7 +496,7 @@
       "visibilidadKm": 34.5,
       "vientoMedio": 43,
       "rachas": 81.7,
-      "presion": 1019.8,
+      "presion": 1019.9,
       "uv": {
         "indice": 0.6
       },
@@ -521,7 +521,7 @@
       "visibilidadKm": 34.5,
       "vientoMedio": 45.3,
       "rachas": 85.3,
-      "presion": 1019.2,
+      "presion": 1019,
       "uv": {
         "indice": 0.95
       },
@@ -546,7 +546,7 @@
       "visibilidadKm": 34.5,
       "vientoMedio": 48.7,
       "rachas": 90.7,
-      "presion": 1018.8,
+      "presion": 1018.7,
       "uv": {
         "indice": 1.75
       },
@@ -571,7 +571,7 @@
       "visibilidadKm": 34.5,
       "vientoMedio": 48.1,
       "rachas": 93.6,
-      "presion": 1019.1,
+      "presion": 1018.9,
       "uv": {
         "indice": 1.85
       },
@@ -596,7 +596,7 @@
       "visibilidadKm": 16.7,
       "vientoMedio": 48.2,
       "rachas": 92.9,
-      "presion": 1019.6,
+      "presion": 1019.4,
       "uv": {
         "indice": 0.7
       },
@@ -621,7 +621,7 @@
       "visibilidadKm": 17,
       "vientoMedio": 47.3,
       "rachas": 90.4,
-      "presion": 1020.3,
+      "presion": 1020.1,
       "uv": {
         "indice": 0.1
       },
@@ -646,7 +646,7 @@
       "visibilidadKm": 16,
       "vientoMedio": 44.2,
       "rachas": 85.7,
-      "presion": 1021.3,
+      "presion": 1021.5,
       "uv": {
         "indice": 0
       },
@@ -671,7 +671,7 @@
       "visibilidadKm": 34.5,
       "vientoMedio": 42.4,
       "rachas": 80.6,
-      "presion": 1022.5,
+      "presion": 1022.7,
       "uv": {
         "indice": 0
       },
@@ -696,7 +696,7 @@
       "visibilidadKm": 34.5,
       "vientoMedio": 40.3,
       "rachas": 77.4,
-      "presion": 1023.3,
+      "presion": 1023.4,
       "uv": {
         "indice": 0
       },
@@ -721,7 +721,7 @@
       "visibilidadKm": 34.4,
       "vientoMedio": 40.4,
       "rachas": 76.3,
-      "presion": 1023.6,
+      "presion": 1023.9,
       "uv": {
         "indice": 0
       },
@@ -746,7 +746,7 @@
       "visibilidadKm": 34.4,
       "vientoMedio": 38.1,
       "rachas": 73.4,
-      "presion": 1023.7,
+      "presion": 1023.9,
       "uv": {
         "indice": 0
       },
@@ -771,7 +771,7 @@
       "visibilidadKm": 34.4,
       "vientoMedio": 35.8,
       "rachas": 69.1,
-      "presion": 1023.3,
+      "presion": 1023.4,
       "uv": {
         "indice": 0
       },
@@ -796,7 +796,7 @@
       "visibilidadKm": 34.4,
       "vientoMedio": 35.7,
       "rachas": 66.6,
-      "presion": 1022.6,
+      "presion": 1022.9,
       "uv": {
         "indice": 0
       },
@@ -821,7 +821,7 @@
       "visibilidadKm": 34.4,
       "vientoMedio": 33.1,
       "rachas": 64.8,
-      "presion": 1021.8,
+      "presion": 1022.1,
       "uv": {
         "indice": 0
       },
@@ -846,7 +846,7 @@
       "visibilidadKm": 34.4,
       "vientoMedio": 30.7,
       "rachas": 60.1,
-      "presion": 1021.2,
+      "presion": 1021.7,
       "uv": {
         "indice": 0
       },
@@ -871,7 +871,7 @@
       "visibilidadKm": 34.4,
       "vientoMedio": 29.9,
       "rachas": 55.8,
-      "presion": 1021,
+      "presion": 1021.2,
       "uv": {
         "indice": 0
       },
@@ -896,7 +896,7 @@
       "visibilidadKm": 37.6,
       "vientoMedio": 28.5,
       "rachas": 54.4,
-      "presion": 1021.1,
+      "presion": 1021.2,
       "uv": {
         "indice": 0
       },
@@ -946,7 +946,7 @@
       "visibilidadKm": 37.6,
       "vientoMedio": 24,
       "rachas": 48.2,
-      "presion": 1021.8,
+      "presion": 1022.1,
       "uv": {
         "indice": 0
       },
@@ -971,7 +971,7 @@
       "visibilidadKm": 37.6,
       "vientoMedio": 22,
       "rachas": 43.2,
-      "presion": 1022.5,
+      "presion": 1022.8,
       "uv": {
         "indice": 0.25
       },
@@ -996,7 +996,7 @@
       "visibilidadKm": 37.6,
       "vientoMedio": 19.9,
       "rachas": 41.4,
-      "presion": 1023.1,
+      "presion": 1023.3,
       "uv": {
         "indice": 1
       },
@@ -1021,7 +1021,7 @@
       "visibilidadKm": 37.6,
       "vientoMedio": 19.2,
       "rachas": 39.2,
-      "presion": 1023.3,
+      "presion": 1023.4,
       "uv": {
         "indice": 2.3
       },
@@ -1046,7 +1046,7 @@
       "visibilidadKm": 37.6,
       "vientoMedio": 17.3,
       "rachas": 37.8,
-      "presion": 1022.9,
+      "presion": 1023,
       "uv": {
         "indice": 4.85
       },
@@ -1096,7 +1096,7 @@
       "visibilidadKm": 37.6,
       "vientoMedio": 16.8,
       "rachas": 36.7,
-      "presion": 1020.7,
+      "presion": 1020.4,
       "uv": {
         "indice": 5.45
       },
@@ -1121,7 +1121,7 @@
       "visibilidadKm": 37.6,
       "vientoMedio": 14.8,
       "rachas": 36.7,
-      "presion": 1019,
+      "presion": 1019.1,
       "uv": {
         "indice": 4.65
       },
@@ -1146,7 +1146,7 @@
       "visibilidadKm": 37.6,
       "vientoMedio": 14.7,
       "rachas": 32.8,
-      "presion": 1018,
+      "presion": 1017.9,
       "uv": {
         "indice": 3.85
       },
@@ -1171,7 +1171,7 @@
       "visibilidadKm": 34.4,
       "vientoMedio": 14.7,
       "rachas": 32.4,
-      "presion": 1017.2,
+      "presion": 1017.3,
       "uv": {
         "indice": 2.7
       },
@@ -1196,7 +1196,7 @@
       "visibilidadKm": 34.4,
       "vientoMedio": 9.4,
       "rachas": 30.2,
-      "presion": 1016.8,
+      "presion": 1016.9,
       "uv": {
         "indice": 1.25
       },
@@ -1221,7 +1221,7 @@
       "visibilidadKm": 34.4,
       "vientoMedio": 5.2,
       "rachas": 19.1,
-      "presion": 1016.9,
+      "presion": 1017,
       "uv": {
         "indice": 0.15
       },
@@ -1271,7 +1271,7 @@
       "visibilidadKm": 30.9,
       "vientoMedio": 1.2,
       "rachas": 4,
-      "presion": 1017.6,
+      "presion": 1017.5,
       "uv": {
         "indice": 0
       },
@@ -1296,7 +1296,7 @@
       "visibilidadKm": 30.9,
       "vientoMedio": 2.8,
       "rachas": 4.7,
-      "presion": 1017.8,
+      "presion": 1017.7,
       "uv": {
         "indice": 0
       },
@@ -1321,7 +1321,7 @@
       "visibilidadKm": 30.9,
       "vientoMedio": 6.1,
       "rachas": 10.4,
-      "presion": 1018,
+      "presion": 1017.9,
       "uv": {
         "indice": 0
       },
@@ -1346,7 +1346,7 @@
       "visibilidadKm": 30.9,
       "vientoMedio": 9.1,
       "rachas": 15.8,
-      "presion": 1017.7,
+      "presion": 1017.8,
       "uv": {
         "indice": 0
       },
@@ -1421,7 +1421,7 @@
       "visibilidadKm": 30.9,
       "vientoMedio": 10.9,
       "rachas": 18.7,
-      "presion": 1015.5,
+      "presion": 1015.4,
       "uv": {
         "indice": 0
       },
@@ -1446,7 +1446,7 @@
       "visibilidadKm": 30.9,
       "vientoMedio": 10.5,
       "rachas": 19.1,
-      "presion": 1014.7,
+      "presion": 1014.4,
       "uv": {
         "indice": 0
       },
@@ -1471,7 +1471,7 @@
       "visibilidadKm": 30.9,
       "vientoMedio": 10.1,
       "rachas": 18,
-      "presion": 1014,
+      "presion": 1013.9,
       "uv": {
         "indice": 0
       },
@@ -1521,7 +1521,7 @@
       "visibilidadKm": 30.9,
       "vientoMedio": 10.5,
       "rachas": 18,
-      "presion": 1014,
+      "presion": 1014.2,
       "uv": {
         "indice": 0
       },
@@ -1546,7 +1546,7 @@
       "visibilidadKm": 30.9,
       "vientoMedio": 10.6,
       "rachas": 18,
-      "presion": 1014.5,
+      "presion": 1014.8,
       "uv": {
         "indice": 0
       },
@@ -1571,7 +1571,7 @@
       "visibilidadKm": 30.9,
       "vientoMedio": 11.2,
       "rachas": 20.2,
-      "presion": 1015.3,
+      "presion": 1015.5,
       "uv": {
         "indice": 0.45
       },
@@ -1596,7 +1596,7 @@
       "visibilidadKm": 37.5,
       "vientoMedio": 10.1,
       "rachas": 22,
-      "presion": 1015.8,
+      "presion": 1016.2,
       "uv": {
         "indice": 1.8
       },
@@ -1621,7 +1621,7 @@
       "visibilidadKm": 37.5,
       "vientoMedio": 9.4,
       "rachas": 23.4,
-      "presion": 1015.7,
+      "presion": 1016.1,
       "uv": {
         "indice": 3.5
       },
@@ -1646,7 +1646,7 @@
       "visibilidadKm": 37.5,
       "vientoMedio": 7.8,
       "rachas": 23.4,
-      "presion": 1014.9,
+      "presion": 1015.4,
       "uv": {
         "indice": 4.95
       },
@@ -1671,7 +1671,7 @@
       "visibilidadKm": 37.5,
       "vientoMedio": 6.8,
       "rachas": 22.3,
-      "presion": 1013.7,
+      "presion": 1014.2,
       "uv": {
         "indice": 5.35
       },
@@ -1696,7 +1696,7 @@
       "visibilidadKm": 37.5,
       "vientoMedio": 7.5,
       "rachas": 22.7,
-      "presion": 1012.1,
+      "presion": 1012.6,
       "uv": {
         "indice": 5.85
       },
@@ -1721,7 +1721,7 @@
       "visibilidadKm": 37.5,
       "vientoMedio": 8.9,
       "rachas": 24.5,
-      "presion": 1010.6,
+      "presion": 1011.1,
       "uv": {
         "indice": 5.65
       },
@@ -1746,7 +1746,7 @@
       "visibilidadKm": 37.5,
       "vientoMedio": 10.8,
       "rachas": 26.6,
-      "presion": 1009.9,
+      "presion": 1010.3,
       "uv": {
         "indice": 4.5
       },
@@ -1771,7 +1771,7 @@
       "visibilidadKm": 34.3,
       "vientoMedio": 12.3,
       "rachas": 27.7,
-      "presion": 1009.7,
+      "presion": 1010,
       "uv": {
         "indice": 2.85
       },
@@ -1796,7 +1796,7 @@
       "visibilidadKm": 34.3,
       "vientoMedio": 12.5,
       "rachas": 27.7,
-      "presion": 1009.7,
+      "presion": 1010.1,
       "uv": {
         "indice": 1.25
       },
@@ -1821,7 +1821,7 @@
       "visibilidadKm": 30.9,
       "vientoMedio": 10.9,
       "rachas": 25.6,
-      "presion": 1010.2,
+      "presion": 1010.6,
       "uv": {
         "indice": 0.2
       },
@@ -1846,7 +1846,7 @@
       "visibilidadKm": 26.8,
       "vientoMedio": 11.2,
       "rachas": 20.5,
-      "presion": 1010.9,
+      "presion": 1011.1,
       "uv": {
         "indice": 0
       },
@@ -1871,7 +1871,7 @@
       "visibilidadKm": 23.9,
       "vientoMedio": 10.6,
       "rachas": 19.8,
-      "presion": 1011.6,
+      "presion": 1011.8,
       "uv": {
         "indice": 0
       },
@@ -1896,7 +1896,7 @@
       "visibilidadKm": 23.9,
       "vientoMedio": 10.8,
       "rachas": 19.4,
-      "presion": 1012.1,
+      "presion": 1012.2,
       "uv": {
         "indice": 0
       },
@@ -1921,7 +1921,7 @@
       "visibilidadKm": 20.3,
       "vientoMedio": 9,
       "rachas": 19.1,
-      "presion": 1012.1,
+      "presion": 1012.3,
       "uv": {
         "indice": 0
       },
@@ -1946,7 +1946,7 @@
       "visibilidadKm": 20.3,
       "vientoMedio": 8.2,
       "rachas": 15.8,
-      "presion": 1011.7,
+      "presion": 1011.9,
       "uv": {
         "indice": 0
       },
@@ -1971,7 +1971,7 @@
       "visibilidadKm": 14.6,
       "vientoMedio": 8.5,
       "rachas": 14.8,
-      "presion": 1010.9,
+      "presion": 1011.2,
       "uv": {
         "indice": 0
       },
@@ -1996,7 +1996,7 @@
       "visibilidadKm": 14.6,
       "vientoMedio": 9.1,
       "rachas": 15.8,
-      "presion": 1010.4,
+      "presion": 1010.5,
       "uv": {
         "indice": 0
       },
@@ -2021,7 +2021,7 @@
       "visibilidadKm": 14.6,
       "vientoMedio": 8.9,
       "rachas": 16.2,
-      "presion": 1009.7,
+      "presion": 1009.8,
       "uv": {
         "indice": 0
       },
@@ -2046,7 +2046,7 @@
       "visibilidadKm": 8.6,
       "vientoMedio": 9.3,
       "rachas": 16.9,
-      "presion": 1008.9,
+      "presion": 1009,
       "uv": {
         "indice": 0
       },
@@ -2096,7 +2096,7 @@
       "visibilidadKm": 17.1,
       "vientoMedio": 9.2,
       "rachas": 16.9,
-      "presion": 1008.5,
+      "presion": 1008.7,
       "uv": {
         "indice": 0
       },
@@ -2121,7 +2121,7 @@
       "visibilidadKm": 20.3,
       "vientoMedio": 9.6,
       "rachas": 17.6,
-      "presion": 1008.6,
+      "presion": 1009.1,
       "uv": {
         "indice": 0
       },
@@ -2146,7 +2146,7 @@
       "visibilidadKm": 20.3,
       "vientoMedio": 9,
       "rachas": 17.3,
-      "presion": 1009,
+      "presion": 1009.5,
       "uv": {
         "indice": 0
       },
@@ -2171,7 +2171,7 @@
       "visibilidadKm": 23.9,
       "vientoMedio": 8.7,
       "rachas": 17.3,
-      "presion": 1009.7,
+      "presion": 1010.1,
       "uv": {
         "indice": 0.45
       },
@@ -2196,7 +2196,7 @@
       "visibilidadKm": 30.8,
       "vientoMedio": 7,
       "rachas": 18.4,
-      "presion": 1010.1,
+      "presion": 1010.7,
       "uv": {
         "indice": 1.8
       },
@@ -2221,7 +2221,7 @@
       "visibilidadKm": 30.8,
       "vientoMedio": 7.4,
       "rachas": 20.5,
-      "presion": 1010.1,
+      "presion": 1010.3,
       "uv": {
         "indice": 3.45
       },
@@ -2246,7 +2246,7 @@
       "visibilidadKm": 34.3,
       "vientoMedio": 8,
       "rachas": 22.7,
-      "presion": 1009.2,
+      "presion": 1009.4,
       "uv": {
         "indice": 4.95
       },
@@ -2271,7 +2271,7 @@
       "visibilidadKm": 34.3,
       "vientoMedio": 8.6,
       "rachas": 24.1,
-      "presion": 1008,
+      "presion": 1008.2,
       "uv": {
         "indice": 5.9
       },
@@ -2296,7 +2296,7 @@
       "visibilidadKm": 34.3,
       "vientoMedio": 10.3,
       "rachas": 26.6,
-      "presion": 1006.8,
+      "presion": 1006.6,
       "uv": {
         "indice": 6.15
       },
@@ -2346,7 +2346,7 @@
       "visibilidadKm": 30.8,
       "vientoMedio": 14.6,
       "rachas": 32.4,
-      "presion": 1004.6,
+      "presion": 1004.7,
       "uv": {
         "indice": 4.5
       },
@@ -2421,7 +2421,7 @@
       "visibilidadKm": 23.9,
       "vientoMedio": 10.8,
       "rachas": 24.1,
-      "presion": 1006,
+      "presion": 1005.9,
       "uv": {
         "indice": 0.2
       },
@@ -2446,7 +2446,7 @@
       "visibilidadKm": 22.7,
       "vientoMedio": 7.2,
       "rachas": 23,
-      "presion": 1006.6,
+      "presion": 1006.5,
       "uv": {
         "indice": 0
       },
@@ -2471,7 +2471,7 @@
       "visibilidadKm": 21.5,
       "vientoMedio": 2.3,
       "rachas": 22.3,
-      "presion": 1007.1,
+      "presion": 1007,
       "uv": {
         "indice": 0
       },
@@ -2496,7 +2496,7 @@
       "visibilidadKm": 20.3,
       "vientoMedio": 1.3,
       "rachas": 20.5,
-      "presion": 1007.5,
+      "presion": 1007.4,
       "uv": {
         "indice": 0
       },
@@ -2521,7 +2521,7 @@
       "visibilidadKm": 20.3,
       "vientoMedio": 2.6,
       "rachas": 16.9,
-      "presion": 1007.5,
+      "presion": 1007.4,
       "uv": {
         "indice": 0
       },
@@ -2546,7 +2546,7 @@
       "visibilidadKm": 20.3,
       "vientoMedio": 2.5,
       "rachas": 11.9,
-      "presion": 1007.4,
+      "presion": 1007.2,
       "uv": {
         "indice": 0
       },
@@ -2571,7 +2571,7 @@
       "visibilidadKm": 20.3,
       "vientoMedio": 2.3,
       "rachas": 8.3,
-      "presion": 1007.3,
+      "presion": 1006.9,
       "uv": {
         "indice": 0
       },
@@ -2596,7 +2596,7 @@
       "visibilidadKm": 20.2,
       "vientoMedio": 2.1,
       "rachas": 4.3,
-      "presion": 1007.3,
+      "presion": 1006.5,
       "uv": {
         "indice": 0
       },
@@ -2621,7 +2621,7 @@
       "visibilidadKm": 20.1,
       "vientoMedio": 2.3,
       "rachas": 1.4,
-      "presion": 1007.5,
+      "presion": 1006.1,
       "uv": {
         "indice": 0
       },
@@ -2646,7 +2646,7 @@
       "visibilidadKm": 20,
       "vientoMedio": 0.3,
       "rachas": 4.7,
-      "presion": 1007.8,
+      "presion": 1006.1,
       "uv": {
         "indice": 0
       },
@@ -2671,7 +2671,7 @@
       "visibilidadKm": 14.3,
       "vientoMedio": 9.4,
       "rachas": 19.4,
-      "presion": 1008.4,
+      "presion": 1006.7,
       "uv": {
         "indice": 0
       },
@@ -2696,7 +2696,7 @@
       "visibilidadKm": 8.6,
       "vientoMedio": 22.2,
       "rachas": 40.7,
-      "presion": 1009.3,
+      "presion": 1007.7,
       "uv": {
         "indice": 0
       },
@@ -2721,7 +2721,7 @@
       "visibilidadKm": 2.8,
       "vientoMedio": 31.6,
       "rachas": 57.2,
-      "presion": 1010.3,
+      "presion": 1008.8,
       "uv": {
         "indice": 0
       },
@@ -2746,7 +2746,7 @@
       "visibilidadKm": 5.3,
       "vientoMedio": 33.9,
       "rachas": 63.7,
-      "presion": 1011.6,
+      "presion": 1009.9,
       "uv": {
         "indice": 0
       },
@@ -2771,7 +2771,7 @@
       "visibilidadKm": 7.7,
       "vientoMedio": 33,
       "rachas": 65.2,
-      "presion": 1013,
+      "presion": 1011.1,
       "uv": {
         "indice": 0.45
       },
@@ -2796,7 +2796,7 @@
       "visibilidadKm": 10.2,
       "vientoMedio": 32.8,
       "rachas": 67.3,
-      "presion": 1014.1,
+      "presion": 1011.9,
       "uv": {
         "indice": 1.8
       },
@@ -2821,7 +2821,7 @@
       "visibilidadKm": 16,
       "vientoMedio": 35.1,
       "rachas": 72,
-      "presion": 1014.6,
+      "presion": 1012.3,
       "uv": {
         "indice": 3.1
       },
@@ -2846,7 +2846,7 @@
       "visibilidadKm": 21.7,
       "vientoMedio": 38.1,
       "rachas": 77.4,
-      "presion": 1014.9,
+      "presion": 1012.3,
       "uv": {
         "indice": 4.5
       },
@@ -2871,7 +2871,7 @@
       "visibilidadKm": 27.5,
       "vientoMedio": 40.6,
       "rachas": 81.4,
-      "presion": 1014.8,
+      "presion": 1012.2,
       "uv": {
         "indice": 5.4
       },
@@ -2896,7 +2896,7 @@
       "visibilidadKm": 29.8,
       "vientoMedio": 41.8,
       "rachas": 83.5,
-      "presion": 1014.3,
+      "presion": 1011.8,
       "uv": {
         "indice": 5.65
       },
@@ -2921,7 +2921,7 @@
       "visibilidadKm": 32,
       "vientoMedio": 42.4,
       "rachas": 84.6,
-      "presion": 1013.5,
+      "presion": 1011.3,
       "uv": {
         "indice": 5.6
       },
@@ -2946,7 +2946,7 @@
       "visibilidadKm": 34.2,
       "vientoMedio": 42.7,
       "rachas": 85,
-      "presion": 1013.2,
+      "presion": 1011.1,
       "uv": {
         "indice": 4.45
       },
@@ -2971,7 +2971,7 @@
       "visibilidadKm": 30.5,
       "vientoMedio": 42.7,
       "rachas": 84.2,
-      "presion": 1013.7,
+      "presion": 1011.6,
       "uv": {
         "indice": 2.85
       },
@@ -2996,7 +2996,7 @@
       "visibilidadKm": 26.9,
       "vientoMedio": 42.4,
       "rachas": 82.8,
-      "presion": 1014.7,
+      "presion": 1012.4,
       "uv": {
         "indice": 1.25
       },
@@ -3021,7 +3021,7 @@
       "visibilidadKm": 23.2,
       "vientoMedio": 42,
       "rachas": 81.7,
-      "presion": 1015.7,
+      "presion": 1013.4,
       "uv": {
         "indice": 0.2
       },
@@ -3046,7 +3046,7 @@
       "visibilidadKm": 21.5,
       "vientoMedio": 41.4,
       "rachas": 81.4,
-      "presion": 1016.8,
+      "presion": 1014.5,
       "uv": {
         "indice": 0
       },
@@ -3071,7 +3071,7 @@
       "visibilidadKm": 19.8,
       "vientoMedio": 40.7,
       "rachas": 81.4,
-      "presion": 1018,
+      "presion": 1015.7,
       "uv": {
         "indice": 0
       },
@@ -3096,7 +3096,7 @@
       "visibilidadKm": 18,
       "vientoMedio": 40.2,
       "rachas": 81,
-      "presion": 1018.8,
+      "presion": 1016.6,
       "uv": {
         "indice": 0
       },
@@ -3121,7 +3121,7 @@
       "visibilidadKm": 20.2,
       "vientoMedio": 39.7,
       "rachas": 79.2,
-      "presion": 1019.1,
+      "presion": 1017,
       "uv": {
         "indice": 0
       },
@@ -3146,7 +3146,7 @@
       "visibilidadKm": 22.3,
       "vientoMedio": 39.3,
       "rachas": 77,
-      "presion": 1019.1,
+      "presion": 1017.1,
       "uv": {
         "indice": 0
       },
@@ -3171,7 +3171,7 @@
       "visibilidadKm": 24.4,
       "vientoMedio": 39.3,
       "rachas": 75.6,
-      "presion": 1019,
+      "presion": 1017.1,
       "uv": {
         "indice": 0
       },
@@ -3196,7 +3196,7 @@
       "visibilidadKm": 23.9,
       "vientoMedio": 39.9,
       "rachas": 75.6,
-      "presion": 1018.8,
+      "presion": 1017,
       "uv": {
         "indice": 0
       },
@@ -3221,7 +3221,7 @@
       "visibilidadKm": 23.4,
       "vientoMedio": 40.8,
       "rachas": 76.3,
-      "presion": 1018.6,
+      "presion": 1016.9,
       "uv": {
         "indice": 0
       },
@@ -3246,7 +3246,7 @@
       "visibilidadKm": 23,
       "vientoMedio": 41,
       "rachas": 76.7,
-      "presion": 1018.5,
+      "presion": 1017,
       "uv": {
         "indice": 0
       },
@@ -3271,7 +3271,7 @@
       "visibilidadKm": 22.4,
       "vientoMedio": 40.1,
       "rachas": 76.3,
-      "presion": 1018.7,
+      "presion": 1017.5,
       "uv": {
         "indice": 0
       },
@@ -3296,7 +3296,7 @@
       "visibilidadKm": 21.9,
       "vientoMedio": 38.6,
       "rachas": 76,
-      "presion": 1019.2,
+      "presion": 1018.3,
       "uv": {
         "indice": 0
       },
@@ -3321,7 +3321,7 @@
       "visibilidadKm": 21.3,
       "vientoMedio": 37.6,
       "rachas": 75.6,
-      "presion": 1019.8,
+      "presion": 1019.2,
       "uv": {
         "indice": 0
       },
@@ -3346,7 +3346,7 @@
       "visibilidadKm": 23.7,
       "vientoMedio": 37.9,
       "rachas": 76,
-      "presion": 1020.8,
+      "presion": 1020.5,
       "uv": {
         "indice": 0
       },
@@ -3371,7 +3371,7 @@
       "visibilidadKm": 26,
       "vientoMedio": 38.8,
       "rachas": 76.7,
-      "presion": 1022,
+      "presion": 1021.9,
       "uv": {
         "indice": 0.25
       },
@@ -3396,7 +3396,7 @@
       "visibilidadKm": 28.3,
       "vientoMedio": 39.1,
       "rachas": 76.7,
-      "presion": 1022.8,
+      "presion": 1022.9,
       "uv": {
         "indice": 0.9
       },
@@ -3421,7 +3421,7 @@
       "visibilidadKm": 31.3,
       "vientoMedio": 38.5,
       "rachas": 76,
-      "presion": 1022.9,
+      "presion": 1023.1,
       "uv": {
         "indice": 1.75
       },
@@ -3446,7 +3446,7 @@
       "visibilidadKm": 34.2,
       "vientoMedio": 37.2,
       "rachas": 74.9,
-      "presion": 1022.5,
+      "presion": 1022.9,
       "uv": {
         "indice": 2.45
       },
@@ -3471,7 +3471,7 @@
       "visibilidadKm": 37.2,
       "vientoMedio": 35.9,
       "rachas": 73.8,
-      "presion": 1021.9,
+      "presion": 1022.4,
       "uv": {
         "indice": 3.05
       },
@@ -3496,7 +3496,7 @@
       "visibilidadKm": 37.2,
       "vientoMedio": 35.1,
       "rachas": 72.7,
-      "presion": 1021,
+      "presion": 1021.7,
       "uv": {
         "indice": 3.4
       },
@@ -3521,7 +3521,7 @@
       "visibilidadKm": 37.2,
       "vientoMedio": 34.5,
       "rachas": 72,
-      "presion": 1019.8,
+      "presion": 1020.7,
       "uv": {
         "indice": 3.3
       },
@@ -3546,7 +3546,7 @@
       "visibilidadKm": 37.3,
       "vientoMedio": 33.5,
       "rachas": 70.6,
-      "presion": 1019,
+      "presion": 1020.1,
       "uv": {
         "indice": 2.85
       },
@@ -3571,7 +3571,7 @@
       "visibilidadKm": 36.2,
       "vientoMedio": 32.1,
       "rachas": 69.1,
-      "presion": 1019.8,
+      "presion": 1020.1,
       "uv": {
         "indice": 2.1
       },
@@ -3596,7 +3596,7 @@
       "visibilidadKm": 35.2,
       "vientoMedio": 30.2,
       "rachas": 67.3,
-      "presion": 1019.2,
+      "presion": 1020.4,
       "uv": {
         "indice": 1.15
       },
@@ -3621,7 +3621,7 @@
       "visibilidadKm": 34.1,
       "vientoMedio": 27.7,
       "rachas": 64.8,
-      "presion": 1018.9,
+      "presion": 1020.9,
       "uv": {
         "indice": 0.2
       },
@@ -3635,18 +3635,18 @@
     {
       "hora": "19:00",
       "timestamp": "2026-12-15T19:00",
-      "condicion": "Nublado",
+      "condicion": "Llovizna ligera",
       "temp": 20.9,
       "sensacion": 18.9,
       "probLluvia": 6,
-      "lluviaMm": 0,
+      "lluviaMm": 0.1,
       "humedad": 67,
       "puntoRocio": 14.7,
       "nubosidad": 100,
       "visibilidadKm": 28,
       "vientoMedio": 24.4,
       "rachas": 60.8,
-      "presion": 1018.8,
+      "presion": 1021.6,
       "uv": {
         "indice": 0
       },
@@ -3660,18 +3660,18 @@
     {
       "hora": "20:00",
       "timestamp": "2026-12-15T20:00",
-      "condicion": "Nublado",
+      "condicion": "Llovizna ligera",
       "temp": 20.6,
       "sensacion": 19.2,
       "probLluvia": 6,
-      "lluviaMm": 0,
+      "lluviaMm": 0.1,
       "humedad": 70,
       "puntoRocio": 15,
       "nubosidad": 100,
       "visibilidadKm": 21.9,
       "vientoMedio": 21,
       "rachas": 56.2,
-      "presion": 1019,
+      "presion": 1022.4,
       "uv": {
         "indice": 0
       },
@@ -3685,18 +3685,18 @@
     {
       "hora": "21:00",
       "timestamp": "2026-12-15T21:00",
-      "condicion": "Nublado",
+      "condicion": "Llovizna ligera",
       "temp": 20.3,
       "sensacion": 19.3,
       "probLluvia": 6,
-      "lluviaMm": 0,
+      "lluviaMm": 0.1,
       "humedad": 71,
       "puntoRocio": 14.9,
       "nubosidad": 100,
       "visibilidadKm": 15.8,
       "vientoMedio": 18,
       "rachas": 50.8,
-      "presion": 1019.2,
+      "presion": 1022.9,
       "uv": {
         "indice": 0
       },
@@ -3721,7 +3721,7 @@
       "visibilidadKm": 21.9,
       "vientoMedio": 14.4,
       "rachas": 44.6,
-      "presion": 1019.4,
+      "presion": 1022.7,
       "uv": {
         "indice": 0
       },
@@ -3746,7 +3746,7 @@
       "visibilidadKm": 28,
       "vientoMedio": 10.9,
       "rachas": 37.8,
-      "presion": 1019.6,
+      "presion": 1022.1,
       "uv": {
         "indice": 0
       },
@@ -3771,7 +3771,7 @@
       "visibilidadKm": 34.1,
       "vientoMedio": 8.9,
       "rachas": 33.1,
-      "presion": 1019.6,
+      "presion": 1021.6,
       "uv": {
         "indice": 0
       },
