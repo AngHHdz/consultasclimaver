@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-10T01:00:27.160Z",
-  "actualizado": "2026-12-10T01:00:27.160Z",
+  "consultado": "2026-12-10T01:10:32.687Z",
+  "actualizado": "2026-12-10T01:10:32.687Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 25,
+  "totalBuquesAtracados": 26,
   "buques": [
     {
       "viaje": "261818",
@@ -49,8 +49,8 @@
     "(sin descripción)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "CONTENEDORES ESPECIALIZADA": 1,
-    "GRANEL AGRICOLA ESPECIALIZADO": 2
+    "GRANEL AGRICOLA ESPECIALIZADO": 3,
+    "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
     {
@@ -171,6 +171,13 @@
       "carga": "28",
       "descripcionCarga": "REPARACION BUQUE",
       "fecha": "01/12/2026 12:10"
+    },
+    {
+      "buque": "CAPE GULL",
+      "muelle": "5 S",
+      "carga": "5",
+      "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
+      "fecha": "09/12/2026 18:18"
     },
     {
       "buque": "CLEMENS SCHULTE",
