@@ -1,8 +1,8 @@
 {
   "fuente": "Open-Meteo",
   "fuenteUrl": "https://open-meteo.com/",
-  "actualizado": "2026-12-11T23:20:21.379Z",
-  "consultado": "2026-12-11T23:20:21.379Z",
+  "actualizado": "2026-12-11T23:30:22.074Z",
+  "consultado": "2026-12-11T23:30:22.074Z",
   "ubicacion": "Veracruz, Veracruz, México",
   "coordenadas": {
     "latitud": 19.2,
@@ -11,19 +11,19 @@
   "zonaHoraria": "America/Mexico_City",
   "unidades": "°C · km/h · mm",
   "actual": {
-    "hora": "17:15",
-    "observacion": "2026-12-11T17:15",
+    "hora": "17:30",
+    "observacion": "2026-12-11T17:30",
     "condicion": "Principalmente despejado",
-    "temp": 22.8,
+    "temp": 22.6,
     "sensacion": 24.2,
-    "humedad": 71,
+    "humedad": 72,
     "presion": 1016.9,
     "viento": {
-      "dir": "N",
-      "min": 7.3,
-      "max": 19.4
+      "dir": "NNE",
+      "min": 7,
+      "max": 18.4
     },
-    "rachas": 19.4,
+    "rachas": 18.4,
     "codigo": 1,
     "isDay": 1,
     "precipitacion": 0
@@ -45,7 +45,7 @@
       "rachas": 69.5,
       "salida": "2026-12-11T06:47",
       "puesta": "2026-12-11T17:47",
-      "uvMax": 5.95
+      "uvMax": 6.15
     },
     {
       "dia": "sábado",
@@ -63,7 +63,7 @@
       "rachas": 26.6,
       "salida": "2026-12-12T06:48",
       "puesta": "2026-12-12T17:48",
-      "uvMax": 6.2
+      "uvMax": 6.15
     },
     {
       "dia": "domingo",
@@ -81,7 +81,7 @@
       "rachas": 31.7,
       "salida": "2026-12-13T06:48",
       "puesta": "2026-12-13T17:48",
-      "uvMax": 6.2
+      "uvMax": 5.9
     },
     {
       "dia": "lunes",
@@ -117,7 +117,7 @@
       "rachas": 75.6,
       "salida": "2026-12-15T06:50",
       "puesta": "2026-12-15T17:49",
-      "uvMax": 2.7
+      "uvMax": 2.35
     },
     {
       "dia": "miércoles",
@@ -135,7 +135,7 @@
       "rachas": 43.6,
       "salida": "2026-12-16T06:50",
       "puesta": "2026-12-16T17:49",
-      "uvMax": 5.6
+      "uvMax": 2.65
     },
     {
       "dia": "jueves",
@@ -153,7 +153,7 @@
       "rachas": 42.1,
       "salida": "2026-12-17T06:51",
       "puesta": "2026-12-17T17:50",
-      "uvMax": 6.1
+      "uvMax": 6
     }
   ],
   "horas": [
@@ -498,7 +498,7 @@
       "rachas": 32,
       "presion": 1020.2,
       "uv": {
-        "indice": 5.45
+        "indice": 6.15
       },
       "isDay": 1,
       "viento": {
@@ -523,7 +523,7 @@
       "rachas": 31.7,
       "presion": 1018.9,
       "uv": {
-        "indice": 4.55
+        "indice": 5.05
       },
       "isDay": 1,
       "viento": {
@@ -548,7 +548,7 @@
       "rachas": 28.8,
       "presion": 1017.9,
       "uv": {
-        "indice": 3.9
+        "indice": 4.45
       },
       "isDay": 1,
       "viento": {
@@ -573,7 +573,7 @@
       "rachas": 23.8,
       "presion": 1017.4,
       "uv": {
-        "indice": 2.55
+        "indice": 2.8
       },
       "isDay": 1,
       "viento": {
@@ -598,7 +598,7 @@
       "rachas": 20.2,
       "presion": 1017,
       "uv": {
-        "indice": 1.15
+        "indice": 1.2
       },
       "isDay": 1,
       "viento": {
@@ -998,7 +998,7 @@
       "rachas": 22.3,
       "presion": 1015.4,
       "uv": {
-        "indice": 1.85
+        "indice": 1.8
       },
       "isDay": 1,
       "viento": {
@@ -1098,7 +1098,7 @@
       "rachas": 23,
       "presion": 1012.5,
       "uv": {
-        "indice": 6.2
+        "indice": 6.15
       },
       "isDay": 1,
       "viento": {
@@ -1123,7 +1123,7 @@
       "rachas": 23.4,
       "presion": 1011,
       "uv": {
-        "indice": 5.65
+        "indice": 5.6
       },
       "isDay": 1,
       "viento": {
@@ -1673,7 +1673,7 @@
       "rachas": 23.8,
       "presion": 1008.2,
       "uv": {
-        "indice": 5.95
+        "indice": 5.65
       },
       "isDay": 1,
       "viento": {
@@ -1698,7 +1698,7 @@
       "rachas": 24.5,
       "presion": 1006.7,
       "uv": {
-        "indice": 6.2
+        "indice": 5.9
       },
       "isDay": 1,
       "viento": {
@@ -1723,7 +1723,7 @@
       "rachas": 28.4,
       "presion": 1005.3,
       "uv": {
-        "indice": 5.65
+        "indice": 5.2
       },
       "isDay": 1,
       "viento": {
@@ -1748,7 +1748,7 @@
       "rachas": 31.3,
       "presion": 1004.3,
       "uv": {
-        "indice": 4.4
+        "indice": 4.2
       },
       "isDay": 1,
       "viento": {
@@ -1773,7 +1773,7 @@
       "rachas": 31.7,
       "presion": 1004.4,
       "uv": {
-        "indice": 2.8
+        "indice": 2.85
       },
       "isDay": 1,
       "viento": {
@@ -1798,7 +1798,7 @@
       "rachas": 28.1,
       "presion": 1005,
       "uv": {
-        "indice": 1.2
+        "indice": 1.25
       },
       "isDay": 1,
       "viento": {
@@ -1823,7 +1823,7 @@
       "rachas": 23.4,
       "presion": 1005.5,
       "uv": {
-        "indice": 0.15
+        "indice": 0.2
       },
       "isDay": 0,
       "viento": {
@@ -2198,7 +2198,7 @@
       "rachas": 63.4,
       "presion": 1011,
       "uv": {
-        "indice": 1.75
+        "indice": 1.8
       },
       "isDay": 1,
       "viento": {
@@ -2223,7 +2223,7 @@
       "rachas": 63.4,
       "presion": 1011.2,
       "uv": {
-        "indice": 3.35
+        "indice": 3.4
       },
       "isDay": 1,
       "viento": {
@@ -2248,7 +2248,7 @@
       "rachas": 68,
       "presion": 1010.9,
       "uv": {
-        "indice": 4.95
+        "indice": 4.9
       },
       "isDay": 1,
       "viento": {
@@ -2373,7 +2373,7 @@
       "rachas": 74.2,
       "presion": 1009.2,
       "uv": {
-        "indice": 2.75
+        "indice": 2.85
       },
       "isDay": 1,
       "viento": {
@@ -2398,7 +2398,7 @@
       "rachas": 71.3,
       "presion": 1009.8,
       "uv": {
-        "indice": 1.05
+        "indice": 1.25
       },
       "isDay": 1,
       "viento": {
@@ -2423,7 +2423,7 @@
       "rachas": 65.5,
       "presion": 1010.7,
       "uv": {
-        "indice": 0.15
+        "indice": 0.2
       },
       "isDay": 0,
       "viento": {
@@ -2798,7 +2798,7 @@
       "rachas": 74.5,
       "presion": 1019.7,
       "uv": {
-        "indice": 0.25
+        "indice": 0.4
       },
       "isDay": 1,
       "viento": {
@@ -2823,7 +2823,7 @@
       "rachas": 75.2,
       "presion": 1020.2,
       "uv": {
-        "indice": 0.4
+        "indice": 0.7
       },
       "isDay": 1,
       "viento": {
@@ -2848,7 +2848,7 @@
       "rachas": 75.6,
       "presion": 1020.2,
       "uv": {
-        "indice": 0.6
+        "indice": 1.2
       },
       "isDay": 1,
       "viento": {
@@ -2873,7 +2873,7 @@
       "rachas": 75.6,
       "presion": 1020,
       "uv": {
-        "indice": 0.85
+        "indice": 2.35
       },
       "isDay": 1,
       "viento": {
@@ -2898,7 +2898,7 @@
       "rachas": 75.2,
       "presion": 1019.4,
       "uv": {
-        "indice": 1.05
+        "indice": 1.1
       },
       "isDay": 1,
       "viento": {
@@ -2923,7 +2923,7 @@
       "rachas": 74.5,
       "presion": 1018.5,
       "uv": {
-        "indice": 2.7
+        "indice": 0.65
       },
       "isDay": 1,
       "viento": {
@@ -2948,7 +2948,7 @@
       "rachas": 73.4,
       "presion": 1018,
       "uv": {
-        "indice": 1.45
+        "indice": 0.5
       },
       "isDay": 1,
       "viento": {
@@ -2973,7 +2973,7 @@
       "rachas": 72.4,
       "presion": 1018.2,
       "uv": {
-        "indice": 0.45
+        "indice": 0.3
       },
       "isDay": 1,
       "viento": {
@@ -3373,7 +3373,7 @@
       "rachas": 14.8,
       "presion": 1020.8,
       "uv": {
-        "indice": 0.25
+        "indice": 0.05
       },
       "isDay": 1,
       "viento": {
@@ -3398,7 +3398,7 @@
       "rachas": 16.2,
       "presion": 1021.1,
       "uv": {
-        "indice": 0.8
+        "indice": 0.3
       },
       "isDay": 1,
       "viento": {
@@ -3423,7 +3423,7 @@
       "rachas": 15.8,
       "presion": 1020.8,
       "uv": {
-        "indice": 1.55
+        "indice": 0.45
       },
       "isDay": 1,
       "viento": {
@@ -3448,7 +3448,7 @@
       "rachas": 15.5,
       "presion": 1020.1,
       "uv": {
-        "indice": 2.55
+        "indice": 0.55
       },
       "isDay": 1,
       "viento": {
@@ -3473,7 +3473,7 @@
       "rachas": 16.2,
       "presion": 1019.3,
       "uv": {
-        "indice": 3.8
+        "indice": 1.05
       },
       "isDay": 1,
       "viento": {
@@ -3498,7 +3498,7 @@
       "rachas": 19.8,
       "presion": 1018.3,
       "uv": {
-        "indice": 5.6
+        "indice": 2.6
       },
       "isDay": 1,
       "viento": {
@@ -3523,7 +3523,7 @@
       "rachas": 24.5,
       "presion": 1017.1,
       "uv": {
-        "indice": 5.4
+        "indice": 2.65
       },
       "isDay": 1,
       "viento": {
@@ -3548,7 +3548,7 @@
       "rachas": 27.7,
       "presion": 1016.3,
       "uv": {
-        "indice": 4.3
+        "indice": 2.1
       },
       "isDay": 1,
       "viento": {
@@ -3573,7 +3573,7 @@
       "rachas": 27.4,
       "presion": 1016.1,
       "uv": {
-        "indice": 2.5
+        "indice": 1.3
       },
       "isDay": 1,
       "viento": {
@@ -3598,7 +3598,7 @@
       "rachas": 25.6,
       "presion": 1016.3,
       "uv": {
-        "indice": 1.3
+        "indice": 0.65
       },
       "isDay": 1,
       "viento": {
@@ -3623,7 +3623,7 @@
       "rachas": 23.8,
       "presion": 1016.7,
       "uv": {
-        "indice": 0.2
+        "indice": 0.1
       },
       "isDay": 0,
       "viento": {
@@ -3973,7 +3973,7 @@
       "rachas": 19.8,
       "presion": 1019.8,
       "uv": {
-        "indice": 0.45
+        "indice": 0.3
       },
       "isDay": 1,
       "viento": {
@@ -3998,7 +3998,7 @@
       "rachas": 22.7,
       "presion": 1020.3,
       "uv": {
-        "indice": 1.75
+        "indice": 1.3
       },
       "isDay": 1,
       "viento": {
@@ -4023,7 +4023,7 @@
       "rachas": 25.6,
       "presion": 1020.8,
       "uv": {
-        "indice": 3.35
+        "indice": 2.7
       },
       "isDay": 1,
       "viento": {
@@ -4048,7 +4048,7 @@
       "rachas": 28.4,
       "presion": 1021.2,
       "uv": {
-        "indice": 4.55
+        "indice": 3.9
       },
       "isDay": 1,
       "viento": {
@@ -4073,7 +4073,7 @@
       "rachas": 31,
       "presion": 1021.4,
       "uv": {
-        "indice": 5.4
+        "indice": 4.95
       },
       "isDay": 1,
       "viento": {
@@ -4098,7 +4098,7 @@
       "rachas": 33.5,
       "presion": 1021.3,
       "uv": {
-        "indice": 6.1
+        "indice": 6
       },
       "isDay": 1,
       "viento": {
@@ -4123,7 +4123,7 @@
       "rachas": 36,
       "presion": 1021.1,
       "uv": {
-        "indice": 5.6
+        "indice": 5.65
       },
       "isDay": 1,
       "viento": {
@@ -4148,7 +4148,7 @@
       "rachas": 38.2,
       "presion": 1020.8,
       "uv": {
-        "indice": 4.45
+        "indice": 4.55
       },
       "isDay": 1,
       "viento": {
@@ -4378,7 +4378,7 @@
   },
   "climaMes": null,
   "resumen": {
-    "hoy": "En Veracruz: principalmente despejado, 23°C; sensación térmica de 24°C. Viento N a 7 km/h, con rachas de 19 km/h."
+    "hoy": "En Veracruz: principalmente despejado, 23°C; sensación térmica de 24°C. Viento NNE a 7 km/h, con rachas de 18 km/h."
   },
   "luna": [],
   "ciudades": []
