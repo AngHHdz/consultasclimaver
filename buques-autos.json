@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-11T16:30:25.809Z",
-  "actualizado": "2026-12-11T16:30:25.809Z",
+  "consultado": "2026-12-11T16:40:25.442Z",
+  "actualizado": "2026-12-11T16:40:25.442Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 25,
+  "totalBuquesAtracados": 24,
   "buques": [
     {
       "viaje": "261818",
@@ -49,8 +49,7 @@
     "REPARACION BUQUE": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "GRANEL AGRICOLA ESPECIALIZADO": 2,
-    "CONTENEDORES ESPECIALIZADA": 1
+    "GRANEL AGRICOLA ESPECIALIZADO": 2
   },
   "otros": [
     {
@@ -178,13 +177,6 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "09/12/2026 18:18"
-    },
-    {
-      "buque": "CLEMENS SCHULTE",
-      "muelle": "13 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "08/12/2026 17:58"
     },
     {
       "buque": "SAAM HUASTECA",
