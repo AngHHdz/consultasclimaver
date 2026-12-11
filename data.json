@@ -1,8 +1,8 @@
 {
   "fuente": "Open-Meteo",
   "fuenteUrl": "https://open-meteo.com/",
-  "actualizado": "2026-12-11T15:10:24.616Z",
-  "consultado": "2026-12-11T15:10:24.616Z",
+  "actualizado": "2026-12-11T15:20:21.951Z",
+  "consultado": "2026-12-11T15:20:21.951Z",
   "ubicacion": "Veracruz, Veracruz, México",
   "coordenadas": {
     "latitud": 19.2,
@@ -11,19 +11,19 @@
   "zonaHoraria": "America/Mexico_City",
   "unidades": "°C · km/h · mm",
   "actual": {
-    "hora": "09:00",
-    "observacion": "2026-12-11T09:00",
+    "hora": "09:15",
+    "observacion": "2026-12-11T09:15",
     "condicion": "Principalmente despejado",
-    "temp": 23,
-    "sensacion": 21.2,
+    "temp": 23.2,
+    "sensacion": 21.5,
     "humedad": 61,
-    "presion": 1022.8,
+    "presion": 1023,
     "viento": {
       "dir": "NNO",
-      "min": 23.8,
-      "max": 49
+      "min": 23.2,
+      "max": 48.6
     },
-    "rachas": 49,
+    "rachas": 48.6,
     "codigo": 1,
     "isDay": 1,
     "precipitacion": 0
@@ -4368,17 +4368,17 @@
     "restante": null
   },
   "aire": {
-    "indice": 38,
+    "indice": 40,
     "nivel": "Aceptable",
     "escala": "European AQI",
-    "pm10": 17.9,
-    "pm25": 13.8,
-    "ozono": 70,
-    "dioxidoNitrogeno": 4.7
+    "pm10": 19.7,
+    "pm25": 15,
+    "ozono": 76,
+    "dioxidoNitrogeno": 3.9
   },
   "climaMes": null,
   "resumen": {
-    "hoy": "En Veracruz: principalmente despejado, 23°C; sensación térmica de 21°C. Viento NNO a 24 km/h, con rachas de 49 km/h."
+    "hoy": "En Veracruz: principalmente despejado, 23°C; sensación térmica de 22°C. Viento NNO a 23 km/h, con rachas de 49 km/h."
   },
   "luna": [],
   "ciudades": []
