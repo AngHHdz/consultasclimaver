@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-12T13:40:25.810Z",
-  "actualizado": "2026-12-12T13:40:25.810Z",
+  "consultado": "2026-12-12T13:50:30.637Z",
+  "actualizado": "2026-12-12T13:50:30.637Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 32,
+  "totalBuquesAtracados": 31,
   "buques": [
     {
       "viaje": "261818",
@@ -52,7 +52,7 @@
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
     "CONTENEDORES CONVENCIONAL": 2,
-    "CONTENEDORES ESPECIALIZADA": 2
+    "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
     {
@@ -201,13 +201,6 @@
       "carga": "19",
       "descripcionCarga": "CONTENEDORES CONVENCIONAL",
       "fecha": "11/12/2026 17:23"
-    },
-    {
-      "buque": "MSC JASMINE X",
-      "muelle": "13 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "11/12/2026 14:05"
     },
     {
       "buque": "SAAM HUASTECA",
