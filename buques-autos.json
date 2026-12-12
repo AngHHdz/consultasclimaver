@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-12T09:10:25.150Z",
-  "actualizado": "2026-12-12T09:10:25.150Z",
+  "consultado": "2026-12-12T09:20:27.726Z",
+  "actualizado": "2026-12-12T09:20:27.726Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 32,
+  "totalBuquesAtracados": 31,
   "buques": [
     {
       "viaje": "261818",
@@ -50,7 +50,7 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
-    "CONTENEDORES CONVENCIONAL": 2,
+    "CONTENEDORES CONVENCIONAL": 1,
     "CONTENEDORES ESPECIALIZADA": 2,
     "COMBUSTIBLE (FLUIDO)": 1
   },
@@ -257,13 +257,6 @@
       "carga": "35",
       "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
       "fecha": "11/12/2026 15:22"
-    },
-    {
-      "buque": "MSC KEY F",
-      "muelle": "11 BAHIA NORTE",
-      "carga": "19",
-      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
-      "fecha": "11/12/2026 16:52"
     }
   ]
 }
