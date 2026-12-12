@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-12T12:00:25.595Z",
-  "actualizado": "2026-12-12T12:00:25.595Z",
+  "consultado": "2026-12-12T12:10:26.581Z",
+  "actualizado": "2026-12-12T12:10:26.581Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 32,
+  "totalBuquesAtracados": 31,
   "buques": [
     {
       "viaje": "261818",
@@ -39,7 +39,7 @@
     }
   ],
   "cargas": {
-    "CARGA GENERAL": 2,
+    "CARGA GENERAL": 1,
     "AUTOMOVILES": 2,
     "ABANDERAMIENTO": 4,
     "LIQUIDOS": 2,
@@ -61,13 +61,6 @@
       "carga": "14",
       "descripcionCarga": "CARGA GENERAL",
       "fecha": "11/12/2026 14:31"
-    },
-    {
-      "buque": "BBC MINNESOTA",
-      "muelle": "2 S",
-      "carga": "14",
-      "descripcionCarga": "CARGA GENERAL",
-      "fecha": "05/12/2026 18:13"
     },
     {
       "buque": "SAAM RARAMURI",
