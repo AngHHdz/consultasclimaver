@@ -1,9 +1,9 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/bitacoraBahiaPublica.aspx",
-  "actualizado": "2026-12-11T16:40:24.038Z",
-  "consultado": "2026-12-12T05:20:33.036Z",
-  "disponible": false,
-  "obsoleta": true,
+  "actualizado": "2026-12-12T05:30:34.889Z",
+  "consultado": "2026-12-12T05:30:34.889Z",
+  "disponible": true,
+  "obsoleta": false,
   "totalRegistros": 96,
   "bahiaNorte": [
     {
@@ -151,43 +151,13 @@
   ],
   "calt": {
     "fuente": "https://calt.puertodeveracruz.com.mx/Calt/",
-    "endpoint": "https://calt.puertodeveracruz.com.mx/Calt/Publico/EstadoTerminalesManiobras.aspx/obtieneEstadoApi",
-    "consultado": "2026-12-12T05:20:45.390Z",
+    "consultado": "2026-12-12T05:30:44.834Z",
     "disponible": false,
+    "error": "CALT estado de navegación: no respondió después de 3 intentos. Último error: CALT estado de navegación HTTP 500",
     "estados": {
-      "north": {
-        "minor": {
-          "estado": "Abierto",
-          "fecha": "11/12/2026 12:00:00 a. m.",
-          "hora": "09:00",
-          "actualizado": "2026-12-11T15:00:00.000Z"
-        },
-        "major": {
-          "estado": "Abierto",
-          "fecha": "11/12/2026 12:00:00 a. m.",
-          "hora": "09:00",
-          "actualizado": "2026-12-11T15:00:00.000Z"
-        }
-      },
-      "south": {
-        "minor": {
-          "estado": "Abierto",
-          "fecha": "11/12/2026 12:00:00 a. m.",
-          "hora": "09:00",
-          "actualizado": "2026-12-11T15:00:00.000Z"
-        },
-        "major": {
-          "estado": "Abierto",
-          "fecha": "11/12/2026 12:00:00 a. m.",
-          "hora": "09:00",
-          "actualizado": "2026-12-11T15:00:00.000Z"
-        }
-      }
-    },
-    "actualizado": "2026-12-11T15:00:00.000Z",
-    "registros": 4,
-    "error": "CALT estado de navegación: no respondió después de 3 intentos. Último error: fetch failed"
+      "north": {},
+      "south": {}
+    }
   },
-  "fuenteEstado": "Mediport",
-  "error": "Mediport bitácora API: no respondió después de 3 intentos. Último error: fetch failed"
+  "fuenteEstado": "Mediport"
 }

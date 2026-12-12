@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-12T05:20:59.974Z",
-  "actualizado": "2026-12-11T16:40:25.442Z",
-  "disponible": false,
+  "consultado": "2026-12-12T05:30:45.657Z",
+  "actualizado": "2026-12-12T05:30:45.657Z",
+  "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 24,
+  "totalBuquesAtracados": 32,
   "buques": [
     {
       "viaje": "261818",
@@ -39,19 +39,29 @@
     }
   ],
   "cargas": {
+    "CARGA GENERAL": 2,
     "AUTOMOVILES": 2,
-    "CARGA GENERAL": 1,
     "ABANDERAMIENTO": 4,
-    "LIQUIDOS": 1,
-    "GRANEL AGRICOLA CONVENCIONAL": 3,
+    "LIQUIDOS": 2,
+    "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
     "REPARACION BUQUE": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "GRANEL AGRICOLA ESPECIALIZADO": 2
+    "GRANEL AGRICOLA ESPECIALIZADO": 2,
+    "CONTENEDORES CONVENCIONAL": 2,
+    "CONTENEDORES ESPECIALIZADA": 2,
+    "COMBUSTIBLE (FLUIDO)": 1
   },
   "otros": [
+    {
+      "buque": "STINNES MISTRAL",
+      "muelle": "1 S",
+      "carga": "14",
+      "descripcionCarga": "CARGA GENERAL",
+      "fecha": "11/12/2026 14:31"
+    },
     {
       "buque": "BBC MINNESOTA",
       "muelle": "2 S",
@@ -74,11 +84,11 @@
       "fecha": "13/11/2026 13:10"
     },
     {
-      "buque": "NOCTURNE",
+      "buque": "SFL BONAIRE",
       "muelle": "7 E",
       "carga": "13",
       "descripcionCarga": "LIQUIDOS",
-      "fecha": "08/12/2026 13:16"
+      "fecha": "11/12/2026 15:14"
     },
     {
       "buque": "ARAMIS",
@@ -179,6 +189,27 @@
       "fecha": "09/12/2026 18:18"
     },
     {
+      "buque": "DESERT GRACE",
+      "muelle": "5 N",
+      "carga": "1",
+      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
+      "fecha": "11/12/2026 17:54"
+    },
+    {
+      "buque": "CONTSHIP REX II",
+      "muelle": "12 BAHIA NORTE",
+      "carga": "19",
+      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
+      "fecha": "11/12/2026 17:23"
+    },
+    {
+      "buque": "MSC JASMINE X",
+      "muelle": "13 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "11/12/2026 14:05"
+    },
+    {
       "buque": "SAAM HUASTECA",
       "muelle": "16 BAHIA NORTE",
       "carga": "15",
@@ -193,6 +224,13 @@
       "fecha": "21/09/2026 9:55"
     },
     {
+      "buque": "STOLT BELUGA",
+      "muelle": "16 BAHIA NORTE",
+      "carga": "13",
+      "descripcionCarga": "LIQUIDOS",
+      "fecha": "11/12/2026 15:56"
+    },
+    {
       "buque": "OCEAN GLSR",
       "muelle": "9 NORTE",
       "carga": "1",
@@ -205,7 +243,27 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "28/11/2026 23:55"
+    },
+    {
+      "buque": "PATMOS EXPRESS",
+      "muelle": "14 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "11/12/2026 12:57"
+    },
+    {
+      "buque": "NAVE ATRIA",
+      "muelle": "10 BAHIA NORTE",
+      "carga": "35",
+      "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
+      "fecha": "11/12/2026 15:22"
+    },
+    {
+      "buque": "MSC KEY F",
+      "muelle": "11 BAHIA NORTE",
+      "carga": "19",
+      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
+      "fecha": "11/12/2026 16:52"
     }
-  ],
-  "error": "fetch failed"
+  ]
 }
