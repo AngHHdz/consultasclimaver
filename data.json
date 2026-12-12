@@ -1,8 +1,8 @@
 {
   "fuente": "Open-Meteo",
   "fuenteUrl": "https://open-meteo.com/",
-  "actualizado": "2026-12-12T14:20:22.915Z",
-  "consultado": "2026-12-12T14:20:22.915Z",
+  "actualizado": "2026-12-12T14:30:21.041Z",
+  "consultado": "2026-12-12T14:30:21.041Z",
   "ubicacion": "Veracruz, Veracruz, México",
   "coordenadas": {
     "latitud": 19.2,
@@ -11,19 +11,19 @@
   "zonaHoraria": "America/Mexico_City",
   "unidades": "°C · km/h · mm",
   "actual": {
-    "hora": "08:15",
-    "observacion": "2026-12-12T08:15",
+    "hora": "08:30",
+    "observacion": "2026-12-12T08:30",
     "condicion": "Despejado",
-    "temp": 21.3,
-    "sensacion": 22.1,
-    "humedad": 77,
-    "presion": 1015.1,
+    "temp": 22,
+    "sensacion": 22.8,
+    "humedad": 74,
+    "presion": 1015.2,
     "viento": {
       "dir": "SO",
-      "min": 11.6,
-      "max": 20.5
+      "min": 11.5,
+      "max": 21.6
     },
-    "rachas": 20.5,
+    "rachas": 21.6,
     "codigo": 0,
     "isDay": 1,
     "precipitacion": 0
@@ -4378,7 +4378,7 @@
   },
   "climaMes": null,
   "resumen": {
-    "hoy": "En Veracruz: despejado, 21°C; sensación térmica de 22°C. Viento SO a 12 km/h, con rachas de 21 km/h."
+    "hoy": "En Veracruz: despejado, 22°C; sensación térmica de 23°C. Viento SO a 12 km/h, con rachas de 22 km/h."
   },
   "luna": [],
   "ciudades": []
