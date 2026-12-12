@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-12T14:00:26.191Z",
-  "actualizado": "2026-12-12T14:00:26.191Z",
+  "consultado": "2026-12-12T14:10:32.402Z",
+  "actualizado": "2026-12-12T14:10:32.402Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 31,
+  "totalBuquesAtracados": 32,
   "buques": [
     {
       "viaje": "261818",
@@ -52,7 +52,7 @@
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
     "CONTENEDORES CONVENCIONAL": 2,
-    "CONTENEDORES ESPECIALIZADA": 1
+    "CONTENEDORES ESPECIALIZADA": 2
   },
   "otros": [
     {
@@ -201,6 +201,13 @@
       "carga": "19",
       "descripcionCarga": "CONTENEDORES CONVENCIONAL",
       "fecha": "11/12/2026 17:23"
+    },
+    {
+      "buque": "MARTI LINK",
+      "muelle": "13 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "12/12/2026 7:53"
     },
     {
       "buque": "SAAM HUASTECA",
