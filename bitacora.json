@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/bitacoraBahiaPublica.aspx",
   "actualizado": "2026-12-12T22:00:23.219Z",
-  "consultado": "2026-12-13T04:21:14.764Z",
+  "consultado": "2026-12-13T04:31:45.680Z",
   "disponible": false,
   "obsoleta": true,
   "totalRegistros": 96,
@@ -152,8 +152,8 @@
   "calt": {
     "fuente": "https://calt.puertodeveracruz.com.mx/Calt/",
     "endpoint": "https://calt.puertodeveracruz.com.mx/Calt/Publico/EstadoTerminalesManiobras.aspx/obtieneEstadoApi",
-    "consultado": "2026-12-13T04:21:24.700Z",
-    "disponible": false,
+    "consultado": "2026-12-13T04:31:45.680Z",
+    "disponible": true,
     "estados": {
       "north": {
         "minor": {
@@ -185,9 +185,8 @@
       }
     },
     "actualizado": "2026-12-11T15:00:00.000Z",
-    "registros": 4,
-    "error": "CALT estado de navegación: no respondió después de 3 intentos. Último error: CALT estado de navegación HTTP 503"
+    "registros": 4
   },
-  "fuenteEstado": "Mediport",
-  "error": "Mediport bitácora API: no respondió después de 3 intentos. Último error: Mediport bitácora API HTTP 503"
+  "fuenteEstado": "CALT",
+  "error": "Mediport bitácora API: no respondió después de 3 intentos. Último error: The operation was aborted due to timeout"
 }
