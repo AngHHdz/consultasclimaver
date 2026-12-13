@@ -1,9 +1,9 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-13T14:00:30.904Z",
+  "consultado": "2026-12-13T14:10:55.856Z",
   "actualizado": "2026-12-13T14:00:30.904Z",
-  "disponible": true,
+  "disponible": false,
   "total": 1,
   "totalBuquesAtracados": 33,
   "buques": [
@@ -264,5 +264,6 @@
       "descripcionCarga": "CONTENEDORES CONVENCIONAL",
       "fecha": "12/12/2026 18:31"
     }
-  ]
+  ],
+  "error": "fetch failed"
 }
