@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-13T04:01:45.109Z",
+  "consultado": "2026-12-13T04:13:27.311Z",
   "actualizado": "2026-12-12T22:00:24.485Z",
   "disponible": false,
   "total": 2,
@@ -266,5 +266,5 @@
       "fecha": "12/12/2026 04:49"
     }
   ],
-  "error": "Error al cambiar estado del Servicio"
+  "error": "The operation was aborted due to timeout"
 }
