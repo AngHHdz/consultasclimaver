@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-13T06:23:30.060Z",
-  "actualizado": "2026-12-12T22:00:24.485Z",
-  "disponible": false,
-  "total": 2,
-  "totalBuquesAtracados": 32,
+  "consultado": "2026-12-13T06:30:23.498Z",
+  "actualizado": "2026-12-13T06:30:23.498Z",
+  "disponible": true,
+  "total": 1,
+  "totalBuquesAtracados": 33,
   "buques": [
     {
       "viaje": "261818",
@@ -21,29 +21,14 @@
       "calado": "8.8",
       "imo": "9775828",
       "nidBuque": "11210"
-    },
-    {
-      "viaje": "261755",
-      "buque": "FRONTIER ACE",
-      "muelle": "6 N",
-      "agencia": "MARITIMEX",
-      "fecha": "08/12/2026 15:27",
-      "maniobrista": "CPV/CPV",
-      "descripcionCarga": "AUTOMOVILES",
-      "eta": "07/12/2026 02:00",
-      "etf": "09/12/2026 23:00",
-      "eslora": "189.45",
-      "calado": "8",
-      "imo": "9209271",
-      "nidBuque": "4684"
     }
   ],
   "cargas": {
-    "CARGA GENERAL": 1,
-    "AUTOMOVILES": 2,
+    "CARGA GENERAL": 2,
+    "AUTOMOVILES": 1,
     "ABANDERAMIENTO": 4,
     "LIQUIDOS": 2,
-    "GRANEL AGRICOLA CONVENCIONAL": 4,
+    "GRANEL AGRICOLA CONVENCIONAL": 5,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
     "REPARACION BUQUE": 3,
@@ -63,6 +48,13 @@
       "fecha": "11/12/2026 14:31"
     },
     {
+      "buque": "OCEAN VOYAGER",
+      "muelle": "2 N",
+      "carga": "14",
+      "descripcionCarga": "CARGA GENERAL",
+      "fecha": "12/12/2026 20:59"
+    },
+    {
       "buque": "SAAM RARAMURI",
       "muelle": "4 E",
       "carga": "15",
@@ -77,11 +69,18 @@
       "fecha": "13/11/2026 13:10"
     },
     {
-      "buque": "SFL BONAIRE",
+      "buque": "OASIS",
       "muelle": "7 E",
       "carga": "13",
       "descripcionCarga": "LIQUIDOS",
-      "fecha": "11/12/2026 15:14"
+      "fecha": "12/12/2026 20:07"
+    },
+    {
+      "buque": "TOMINI SAKURA",
+      "muelle": "CEM",
+      "carga": "1",
+      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
+      "fecha": "12/12/2026 18:52"
     },
     {
       "buque": "ARAMIS",
@@ -196,18 +195,18 @@
       "fecha": "11/12/2026 17:54"
     },
     {
-      "buque": "CONTSHIP REX II",
+      "buque": "MSC SAGITTA III",
       "muelle": "12 BAHIA NORTE",
       "carga": "19",
       "descripcionCarga": "CONTENEDORES CONVENCIONAL",
-      "fecha": "11/12/2026 17:23"
+      "fecha": "12/12/2026 23:31"
     },
     {
-      "buque": "MARTI LINK",
+      "buque": "MSC RACHELE",
       "muelle": "13 BAHIA NORTE",
       "carga": "20",
       "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "12/12/2026 7:53"
+      "fecha": "12/12/2026 22:45"
     },
     {
       "buque": "SAAM HUASTECA",
@@ -231,6 +230,13 @@
       "fecha": "11/12/2026 15:56"
     },
     {
+      "buque": "MAERSK CHAMBAL",
+      "muelle": "14 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "12/12/2026 20:43"
+    },
+    {
       "buque": "OCEAN GLSR",
       "muelle": "9 NORTE",
       "carga": "1",
@@ -245,13 +251,6 @@
       "fecha": "28/11/2026 23:55"
     },
     {
-      "buque": "PATMOS EXPRESS",
-      "muelle": "14 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "11/12/2026 12:57"
-    },
-    {
       "buque": "NAVE ATRIA",
       "muelle": "10 BAHIA NORTE",
       "carga": "35",
@@ -259,12 +258,11 @@
       "fecha": "11/12/2026 15:22"
     },
     {
-      "buque": "MELBA",
+      "buque": "MARTI CARIBS",
       "muelle": "11 BAHIA NORTE",
       "carga": "19",
       "descripcionCarga": "CONTENEDORES CONVENCIONAL",
-      "fecha": "12/12/2026 04:49"
+      "fecha": "12/12/2026 18:31"
     }
-  ],
-  "error": "The operation was aborted due to timeout"
+  ]
 }
