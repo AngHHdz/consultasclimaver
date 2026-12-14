@@ -1,12 +1,27 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-14T19:20:59.241Z",
-  "actualizado": "2026-12-13T14:00:30.904Z",
-  "disponible": false,
-  "total": 1,
-  "totalBuquesAtracados": 33,
+  "consultado": "2026-12-14T19:30:32.268Z",
+  "actualizado": "2026-12-14T19:30:32.268Z",
+  "disponible": true,
+  "total": 2,
+  "totalBuquesAtracados": 28,
   "buques": [
+    {
+      "viaje": "261805",
+      "buque": "BRAVERY ACE",
+      "muelle": "1 N",
+      "agencia": "MARITIMEX",
+      "fecha": "13/12/2026 10:21",
+      "maniobrista": "CPV/CPV",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "10/12/2026 06:00",
+      "etf": "14/12/2026 18:00",
+      "eslora": "189.45",
+      "calado": "8",
+      "imo": "9207120",
+      "nidBuque": "8515"
+    },
     {
       "viaje": "261826",
       "buque": "SIEM CONFUCIUS",
@@ -16,28 +31,26 @@
       "maniobrista": "SSA/SSA",
       "descripcionCarga": "AUTOMOVILES",
       "eta": "08/12/2026 13:00",
-      "etf": "11/12/2026 23:00",
+      "etf": "15/12/2026 09:00",
       "eslora": "199.9",
-      "calado": "6.9",
+      "calado": "8",
       "imo": "9841017",
       "nidBuque": "11988"
     }
   ],
   "cargas": {
     "CARGA GENERAL": 2,
+    "AUTOMOVILES": 2,
     "ABANDERAMIENTO": 4,
-    "AUTOMOVILES": 1,
-    "LIQUIDOS": 2,
+    "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 5,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
     "REPARACION BUQUE": 3,
-    "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
-    "CONTENEDORES CONVENCIONAL": 2,
-    "CONTENEDORES ESPECIALIZADA": 2
+    "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
     {
@@ -139,13 +152,6 @@
       "fecha": "01/12/2026 9:50"
     },
     {
-      "buque": "PINE MEADOW",
-      "muelle": "PEMEX OTE",
-      "carga": "35",
-      "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
-      "fecha": "12/12/2026 6:49"
-    },
-    {
       "buque": "JESUS",
       "muelle": "2 ESTE",
       "carga": "48",
@@ -195,20 +201,6 @@
       "fecha": "11/12/2026 17:54"
     },
     {
-      "buque": "MSC SAGITTA III",
-      "muelle": "12 BAHIA NORTE",
-      "carga": "19",
-      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
-      "fecha": "12/12/2026 23:31"
-    },
-    {
-      "buque": "MSC RACHELE",
-      "muelle": "13 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "12/12/2026 22:45"
-    },
-    {
       "buque": "SAAM HUASTECA",
       "muelle": "16 BAHIA NORTE",
       "carga": "15",
@@ -223,18 +215,11 @@
       "fecha": "21/09/2026 9:55"
     },
     {
-      "buque": "STOLT BELUGA",
-      "muelle": "16 BAHIA NORTE",
-      "carga": "13",
-      "descripcionCarga": "LIQUIDOS",
-      "fecha": "11/12/2026 15:56"
-    },
-    {
-      "buque": "MAERSK CHAMBAL",
+      "buque": "MSC ALTAMIRA",
       "muelle": "14 BAHIA NORTE",
       "carga": "20",
       "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "12/12/2026 20:43"
+      "fecha": "14/12/2026 07:02"
     },
     {
       "buque": "OCEAN GLSR",
@@ -249,21 +234,6 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "28/11/2026 23:55"
-    },
-    {
-      "buque": "NAVE ATRIA",
-      "muelle": "10 BAHIA NORTE",
-      "carga": "35",
-      "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
-      "fecha": "11/12/2026 15:22"
-    },
-    {
-      "buque": "MARTI CARIBS",
-      "muelle": "11 BAHIA NORTE",
-      "carga": "19",
-      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
-      "fecha": "12/12/2026 18:31"
     }
-  ],
-  "error": "MEDI-PORT HTTP 500"
+  ]
 }
