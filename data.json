@@ -1,8 +1,8 @@
 {
   "fuente": "Open-Meteo",
   "fuenteUrl": "https://open-meteo.com/",
-  "actualizado": "2026-12-15T20:40:23.995Z",
-  "consultado": "2026-12-15T20:40:23.995Z",
+  "actualizado": "2026-12-15T20:50:22.574Z",
+  "consultado": "2026-12-15T20:50:22.574Z",
   "ubicacion": "Veracruz, Veracruz, México",
   "coordenadas": {
     "latitud": 19.2,
@@ -11,16 +11,16 @@
   "zonaHoraria": "America/Mexico_City",
   "unidades": "°C · km/h · mm",
   "actual": {
-    "hora": "14:30",
-    "observacion": "2026-12-15T14:30",
+    "hora": "14:45",
+    "observacion": "2026-12-15T14:45",
     "condicion": "Nublado",
-    "temp": 20.2,
-    "sensacion": 15.6,
+    "temp": 20.1,
+    "sensacion": 15.5,
     "humedad": 67,
     "presion": 1018.1,
     "viento": {
       "dir": "NNO",
-      "min": 40,
+      "min": 39.9,
       "max": 77
     },
     "rachas": 77,
