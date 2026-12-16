@@ -1,11 +1,25 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/bitacoraBahiaPublica.aspx",
-  "actualizado": "2026-12-16T11:00:27.403Z",
-  "consultado": "2026-12-16T11:00:27.403Z",
+  "actualizado": "2026-12-16T11:10:28.704Z",
+  "consultado": "2026-12-16T11:10:28.704Z",
   "disponible": true,
   "obsoleta": false,
-  "totalRegistros": 100,
+  "totalRegistros": 104,
   "bahiaNorte": [
+    {
+      "folio": "3355",
+      "fecha": "16/12/2026",
+      "hora": "05:00",
+      "evento": "APERTURA DEL PUERTO A LA NAVEGACION MENOR",
+      "motivo": "N/A"
+    },
+    {
+      "folio": "3354",
+      "fecha": "16/12/2026",
+      "hora": "05:00",
+      "evento": "APERTURA DEL PUERTO A LA NAVEGACION MAYOR",
+      "motivo": "N/A"
+    },
     {
       "folio": "3351",
       "fecha": "14/12/2026",
@@ -61,23 +75,23 @@
       "hora": "12:30",
       "evento": "APERTURA DEL PUERTO A LA NAVEGACION MAYOR",
       "motivo": "N/A"
-    },
-    {
-      "folio": "3335",
-      "fecha": "07/12/2026",
-      "hora": "04:00",
-      "evento": "CIERRE DEL PUERTO A LA NAVEGACION MAYOR",
-      "motivo": "MAL TIEMPO"
-    },
-    {
-      "folio": "3333",
-      "fecha": "07/12/2026",
-      "hora": "04:00",
-      "evento": "CIERRE DEL PUERTO A LA NAVEGACION MENOR",
-      "motivo": "MAL TIEMPO"
     }
   ],
   "bahiaSur": [
+    {
+      "folio": "3353",
+      "fecha": "16/12/2026",
+      "hora": "05:00",
+      "evento": "APERTURA DEL PUERTO A LA NAVEGACION MENOR",
+      "motivo": "N/A"
+    },
+    {
+      "folio": "3352",
+      "fecha": "16/12/2026",
+      "hora": "05:00",
+      "evento": "APERTURA DEL PUERTO A LA NAVEGACION MAYOR",
+      "motivo": "N/A"
+    },
     {
       "folio": "3350",
       "fecha": "14/12/2026",
@@ -133,25 +147,11 @@
       "hora": "10:30",
       "evento": "APERTURA DEL PUERTO A LA NAVEGACION MAYOR",
       "motivo": "N/A"
-    },
-    {
-      "folio": "3334",
-      "fecha": "07/12/2026",
-      "hora": "04:00",
-      "evento": "CIERRE DEL PUERTO A LA NAVEGACION MAYOR",
-      "motivo": "MAL TIEMPO"
-    },
-    {
-      "folio": "3332",
-      "fecha": "07/12/2026",
-      "hora": "04:00",
-      "evento": "CIERRE DEL PUERTO A LA NAVEGACION MENOR",
-      "motivo": "MAL TIEMPO"
     }
   ],
   "calt": {
     "fuente": "https://calt.puertodeveracruz.com.mx/Calt/",
-    "consultado": "2026-12-16T11:00:37.157Z",
+    "consultado": "2026-12-16T11:10:38.686Z",
     "disponible": false,
     "error": "CALT estado de navegación: no respondió después de 3 intentos. Último error: fetch failed",
     "estados": {
