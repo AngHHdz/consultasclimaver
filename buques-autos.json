@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-16T18:26:41.637Z",
-  "actualizado": "2026-12-16T18:26:41.637Z",
+  "consultado": "2026-12-16T18:30:33.718Z",
+  "actualizado": "2026-12-16T18:30:33.718Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 25,
+  "totalBuquesAtracados": 26,
   "buques": [
     {
       "viaje": "261805",
@@ -33,7 +33,8 @@
     "REPARACION BUQUE": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "GRANEL AGRICOLA ESPECIALIZADO": 2
+    "GRANEL AGRICOLA ESPECIALIZADO": 2,
+    "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
     {
@@ -175,6 +176,13 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "11/12/2026 17:54"
+    },
+    {
+      "buque": "CHACABUCO",
+      "muelle": "13 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "16/12/2026 11:19"
     },
     {
       "buque": "SAAM HUASTECA",
