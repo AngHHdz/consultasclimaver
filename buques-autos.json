@@ -1,14 +1,31 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-17T15:40:32.769Z",
-  "actualizado": "2026-12-17T15:40:32.769Z",
+  "consultado": "2026-12-17T15:50:36.647Z",
+  "actualizado": "2026-12-17T15:50:36.647Z",
   "disponible": true,
-  "total": 0,
-  "totalBuquesAtracados": 33,
-  "buques": [],
+  "total": 1,
+  "totalBuquesAtracados": 34,
+  "buques": [
+    {
+      "viaje": "261764",
+      "buque": "DRIVE GREEN HIG",
+      "muelle": "1 N",
+      "agencia": "ROVESA",
+      "fecha": "17/12/2026 09:13",
+      "maniobrista": "CPV/CICE,CICE",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "16/12/2026 06:00",
+      "etf": "18/12/2026 08:00",
+      "eslora": "199.99",
+      "calado": "7.85",
+      "imo": "9728069",
+      "nidBuque": "10352"
+    }
+  ],
   "cargas": {
     "CARGA GENERAL": 5,
+    "AUTOMOVILES": 1,
     "ABANDERAMIENTO": 4,
     "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 6,
