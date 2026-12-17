@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-17T02:40:35.111Z",
-  "actualizado": "2026-12-17T02:40:35.111Z",
+  "consultado": "2026-12-17T02:50:31.370Z",
+  "actualizado": "2026-12-17T02:50:31.370Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 32,
+  "totalBuquesAtracados": 33,
   "buques": [
     {
       "viaje": "261805",
@@ -36,7 +36,8 @@
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
     "CONTENEDORES ESPECIALIZADA": 2,
-    "GRANEL MINERAL": 1
+    "GRANEL MINERAL": 1,
+    "CONTENEDORES CONVENCIONAL": 1
   },
   "otros": [
     {
@@ -255,6 +256,13 @@
       "carga": "9",
       "descripcionCarga": "GRANEL MINERAL",
       "fecha": "16/12/2026 12:35"
+    },
+    {
+      "buque": "MM I",
+      "muelle": "11 BAHIA NORTE",
+      "carga": "19",
+      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
+      "fecha": "16/12/2026 16:30"
     }
   ]
 }
