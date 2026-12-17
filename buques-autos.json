@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-17T17:20:43.863Z",
-  "actualizado": "2026-12-17T17:20:43.863Z",
+  "consultado": "2026-12-17T17:30:37.345Z",
+  "actualizado": "2026-12-17T17:30:37.345Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 34,
+  "totalBuquesAtracados": 33,
   "buques": [
     {
       "viaje": "261764",
@@ -27,7 +27,6 @@
     "CARGA GENERAL": 5,
     "AUTOMOVILES": 1,
     "ABANDERAMIENTO": 4,
-    "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 6,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
@@ -88,13 +87,6 @@
       "carga": "14",
       "descripcionCarga": "CARGA GENERAL",
       "fecha": "16/12/2026 12:30"
-    },
-    {
-      "buque": "STOLT BELUGA",
-      "muelle": "7 E",
-      "carga": "13",
-      "descripcionCarga": "LIQUIDOS",
-      "fecha": "16/12/2026 13:19"
     },
     {
       "buque": "TOMINI SAKURA",
