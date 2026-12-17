@@ -1,8 +1,8 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-17T15:30:37.963Z",
-  "actualizado": "2026-12-17T15:30:37.963Z",
+  "consultado": "2026-12-17T15:40:32.769Z",
+  "actualizado": "2026-12-17T15:40:32.769Z",
   "disponible": true,
   "total": 0,
   "totalBuquesAtracados": 33,
@@ -196,7 +196,7 @@
       "muelle": "13 BAHIA NORTE",
       "carga": "20",
       "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "17/12/2026 08:40"
+      "fecha": "17/12/2026 08:04"
     },
     {
       "buque": "SAAM HUASTECA",
