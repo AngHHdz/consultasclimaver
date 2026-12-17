@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-17T21:10:43.243Z",
-  "actualizado": "2026-12-17T21:10:43.243Z",
+  "consultado": "2026-12-17T21:20:37.888Z",
+  "actualizado": "2026-12-17T21:20:37.888Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 33,
+  "totalBuquesAtracados": 34,
   "buques": [
     {
       "viaje": "261764",
@@ -31,6 +31,7 @@
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
     "REPARACION BUQUE": 3,
+    "COMBUSTIBLE (FLUIDO)": 1,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
@@ -149,6 +150,13 @@
       "carga": "28",
       "descripcionCarga": "REPARACION BUQUE",
       "fecha": "01/12/2026 9:50"
+    },
+    {
+      "buque": "PINE MEADOW",
+      "muelle": "PEMEX OTE",
+      "carga": "35",
+      "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
+      "fecha": "17/12/2026 14:38"
     },
     {
       "buque": "JESUS",
