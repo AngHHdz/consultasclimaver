@@ -1,8 +1,8 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-17T18:00:33.946Z",
-  "actualizado": "2026-12-17T18:00:33.946Z",
+  "consultado": "2026-12-17T18:10:40.020Z",
+  "actualizado": "2026-12-17T18:10:40.020Z",
   "disponible": true,
   "total": 1,
   "totalBuquesAtracados": 32,
@@ -35,8 +35,7 @@
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
     "CONTENEDORES ESPECIALIZADA": 2,
-    "GRANEL MINERAL": 1,
-    "CONTENEDORES CONVENCIONAL": 1
+    "GRANEL MINERAL": 2
   },
   "otros": [
     {
@@ -236,6 +235,13 @@
       "fecha": "16/12/2026 14:13"
     },
     {
+      "buque": "OCEAN PEARL",
+      "muelle": "9 NORTE",
+      "carga": "9",
+      "descripcionCarga": "GRANEL MINERAL",
+      "fecha": "17/12/2026 11:30"
+    },
+    {
       "buque": "LMZ VEGA",
       "muelle": "9 SUR",
       "carga": "5",
@@ -248,13 +254,6 @@
       "carga": "9",
       "descripcionCarga": "GRANEL MINERAL",
       "fecha": "16/12/2026 12:35"
-    },
-    {
-      "buque": "MM I",
-      "muelle": "11 BAHIA NORTE",
-      "carga": "19",
-      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
-      "fecha": "16/12/2026 16:30"
     }
   ]
 }
