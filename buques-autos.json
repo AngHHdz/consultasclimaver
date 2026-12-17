@@ -1,31 +1,14 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-17T12:20:41.959Z",
-  "actualizado": "2026-12-17T12:20:41.959Z",
+  "consultado": "2026-12-17T12:30:36.587Z",
+  "actualizado": "2026-12-17T12:30:36.587Z",
   "disponible": true,
-  "total": 1,
-  "totalBuquesAtracados": 34,
-  "buques": [
-    {
-      "viaje": "261805",
-      "buque": "BRAVERY ACE",
-      "muelle": "1 N",
-      "agencia": "MARITIMEX",
-      "fecha": "13/12/2026 10:21",
-      "maniobrista": "CPV/CPV",
-      "descripcionCarga": "AUTOMOVILES",
-      "eta": "10/12/2026 06:00",
-      "etf": "14/12/2026 18:00",
-      "eslora": "189.45",
-      "calado": "8",
-      "imo": "9207120",
-      "nidBuque": "8515"
-    }
-  ],
+  "total": 0,
+  "totalBuquesAtracados": 32,
+  "buques": [],
   "cargas": {
     "CARGA GENERAL": 5,
-    "AUTOMOVILES": 1,
     "ABANDERAMIENTO": 4,
     "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 6,
@@ -35,7 +18,7 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
-    "CONTENEDORES ESPECIALIZADA": 2,
+    "CONTENEDORES ESPECIALIZADA": 1,
     "GRANEL MINERAL": 1,
     "CONTENEDORES CONVENCIONAL": 1
   },
@@ -207,13 +190,6 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "11/12/2026 17:54"
-    },
-    {
-      "buque": "CHACABUCO",
-      "muelle": "13 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "16/12/2026 11:19"
     },
     {
       "buque": "SAAM HUASTECA",
