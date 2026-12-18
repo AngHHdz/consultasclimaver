@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-18T12:40:35.672Z",
-  "actualizado": "2026-12-18T12:40:35.672Z",
+  "consultado": "2026-12-18T12:50:41.350Z",
+  "actualizado": "2026-12-18T12:50:41.350Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 33,
+  "totalBuquesAtracados": 34,
   "buques": [
     {
       "viaje": "261764",
@@ -35,6 +35,7 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
+    "CONTENEDORES CONVENCIONAL": 1,
     "CONTENEDORES ESPECIALIZADA": 2,
     "GRANEL MINERAL": 2
   },
@@ -199,6 +200,13 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "11/12/2026 17:54"
+    },
+    {
+      "buque": "CARMITA",
+      "muelle": "12 BAHIA NORTE",
+      "carga": "19",
+      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
+      "fecha": "18/12/2026 6:28"
     },
     {
       "buque": "CMA CGM LAMARTI",
