@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-18T13:40:41.117Z",
-  "actualizado": "2026-12-18T13:40:41.117Z",
+  "consultado": "2026-12-18T13:50:43.476Z",
+  "actualizado": "2026-12-18T13:50:43.476Z",
   "disponible": true,
-  "total": 1,
-  "totalBuquesAtracados": 34,
+  "total": 2,
+  "totalBuquesAtracados": 35,
   "buques": [
     {
       "viaje": "261764",
@@ -21,11 +21,26 @@
       "calado": "8.5",
       "imo": "9728069",
       "nidBuque": "10352"
+    },
+    {
+      "viaje": "261816",
+      "buque": "GRANDE ABIDJAN",
+      "muelle": "6 N",
+      "agencia": "TIERRAMARAIRE",
+      "fecha": "18/12/2026 7:28",
+      "maniobrista": "SSA/CICE,CPV",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "11/12/2026 03:30",
+      "etf": "12/12/2026 15:00",
+      "eslora": "236.32",
+      "calado": "8.6",
+      "imo": "9680712",
+      "nidBuque": "13061"
     }
   ],
   "cargas": {
     "CARGA GENERAL": 5,
-    "AUTOMOVILES": 1,
+    "AUTOMOVILES": 2,
     "ABANDERAMIENTO": 4,
     "GRANEL AGRICOLA CONVENCIONAL": 5,
     "TRAE A LA BARCAZA": 1,
