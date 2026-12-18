@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-18T12:10:36.891Z",
-  "actualizado": "2026-12-18T12:10:36.891Z",
+  "consultado": "2026-12-18T12:21:12.056Z",
+  "actualizado": "2026-12-18T12:21:12.056Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 34,
+  "totalBuquesAtracados": 33,
   "buques": [
     {
       "viaje": "261764",
@@ -24,7 +24,7 @@
     }
   ],
   "cargas": {
-    "CARGA GENERAL": 6,
+    "CARGA GENERAL": 5,
     "AUTOMOVILES": 1,
     "ABANDERAMIENTO": 4,
     "GRANEL AGRICOLA CONVENCIONAL": 5,
@@ -80,13 +80,6 @@
       "carga": "14",
       "descripcionCarga": "CARGA GENERAL",
       "fecha": "16/12/2026 15:40"
-    },
-    {
-      "buque": "BAHRI YANBU",
-      "muelle": "6 N",
-      "carga": "14",
-      "descripcionCarga": "CARGA GENERAL",
-      "fecha": "16/12/2026 12:30"
     },
     {
       "buque": "TOMINI SAKURA",
