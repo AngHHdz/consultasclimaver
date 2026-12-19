@@ -1,8 +1,8 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-19T14:30:44.140Z",
-  "actualizado": "2026-12-19T14:30:44.140Z",
+  "consultado": "2026-12-19T14:40:53.619Z",
+  "actualizado": "2026-12-19T14:40:53.619Z",
   "disponible": true,
   "total": 1,
   "totalBuquesAtracados": 33,
@@ -26,6 +26,7 @@
   "cargas": {
     "CARGA GENERAL": 4,
     "ABANDERAMIENTO": 4,
+    "GRANEL MINERAL": 2,
     "AUTOMOVILES": 1,
     "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 5,
@@ -36,8 +37,7 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
-    "CONTENEDORES ESPECIALIZADA": 2,
-    "GRANEL MINERAL": 2
+    "CONTENEDORES ESPECIALIZADA": 2
   },
   "otros": [
     {
@@ -74,6 +74,13 @@
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
       "fecha": "13/11/2026 13:10"
+    },
+    {
+      "buque": "OCEAN PEARL",
+      "muelle": "6 S",
+      "carga": "9",
+      "descripcionCarga": "GRANEL MINERAL",
+      "fecha": "19/12/2026 7:55"
     },
     {
       "buque": "STOLT FLAMENCO",
@@ -235,13 +242,6 @@
       "carga": "20",
       "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
       "fecha": "18/12/2026 17:21"
-    },
-    {
-      "buque": "OCEAN PEARL",
-      "muelle": "9 NORTE",
-      "carga": "9",
-      "descripcionCarga": "GRANEL MINERAL",
-      "fecha": "17/12/2026 11:30"
     },
     {
       "buque": "LMZ VEGA",
