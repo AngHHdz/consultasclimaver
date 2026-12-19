@@ -1,27 +1,12 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-19T05:40:47.313Z",
-  "actualizado": "2026-12-19T05:40:47.313Z",
+  "consultado": "2026-12-19T05:50:56.417Z",
+  "actualizado": "2026-12-19T05:50:56.417Z",
   "disponible": true,
-  "total": 2,
-  "totalBuquesAtracados": 34,
+  "total": 1,
+  "totalBuquesAtracados": 33,
   "buques": [
-    {
-      "viaje": "261764",
-      "buque": "DRIVE GREEN HIG",
-      "muelle": "1 N",
-      "agencia": "ROVESA",
-      "fecha": "17/12/2026 09:13",
-      "maniobrista": "SSA/CICE,SSA",
-      "descripcionCarga": "AUTOMOVILES",
-      "eta": "16/12/2026 06:00",
-      "etf": "18/12/2026 15:00",
-      "eslora": "199.99",
-      "calado": "8.5",
-      "imo": "9728069",
-      "nidBuque": "10352"
-    },
     {
       "viaje": "261816",
       "buque": "GRANDE ABIDJAN",
@@ -40,8 +25,8 @@
   ],
   "cargas": {
     "CARGA GENERAL": 4,
-    "AUTOMOVILES": 2,
     "ABANDERAMIENTO": 4,
+    "AUTOMOVILES": 1,
     "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 5,
     "TRAE A LA BARCAZA": 1,
