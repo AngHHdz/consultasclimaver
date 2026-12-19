@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-19T00:10:38.066Z",
-  "actualizado": "2026-12-19T00:10:38.066Z",
+  "consultado": "2026-12-19T00:20:36.702Z",
+  "actualizado": "2026-12-19T00:20:36.702Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 34,
+  "totalBuquesAtracados": 33,
   "buques": [
     {
       "viaje": "261764",
@@ -39,7 +39,7 @@
     }
   ],
   "cargas": {
-    "CARGA GENERAL": 4,
+    "CARGA GENERAL": 3,
     "AUTOMOVILES": 2,
     "ABANDERAMIENTO": 4,
     "GRANEL AGRICOLA CONVENCIONAL": 5,
@@ -61,13 +61,6 @@
       "carga": "14",
       "descripcionCarga": "CARGA GENERAL",
       "fecha": "11/12/2026 14:31"
-    },
-    {
-      "buque": "MOSBAY",
-      "muelle": "2 S",
-      "carga": "14",
-      "descripcionCarga": "CARGA GENERAL",
-      "fecha": "16/12/2026 12:45"
     },
     {
       "buque": "OCEAN VOYAGER",
@@ -249,7 +242,7 @@
       "muelle": "14 BAHIA NORTE",
       "carga": "20",
       "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "18/12/2026 17:55"
+      "fecha": "18/12/2026 17:21"
     },
     {
       "buque": "OCEAN PEARL",
