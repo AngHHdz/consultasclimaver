@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-19T01:00:37.300Z",
-  "actualizado": "2026-12-19T01:00:37.300Z",
+  "consultado": "2026-12-19T01:10:56.062Z",
+  "actualizado": "2026-12-19T01:10:56.062Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 33,
+  "totalBuquesAtracados": 32,
   "buques": [
     {
       "viaje": "261764",
@@ -39,7 +39,7 @@
     }
   ],
   "cargas": {
-    "CARGA GENERAL": 3,
+    "CARGA GENERAL": 2,
     "AUTOMOVILES": 2,
     "ABANDERAMIENTO": 4,
     "GRANEL AGRICOLA CONVENCIONAL": 5,
@@ -264,13 +264,6 @@
       "carga": "9",
       "descripcionCarga": "GRANEL MINERAL",
       "fecha": "16/12/2026 12:35"
-    },
-    {
-      "buque": "STINNES PASSAT",
-      "muelle": "11 BAHIA NORTE",
-      "carga": "14",
-      "descripcionCarga": "CARGA GENERAL",
-      "fecha": "17/12/2026 14:30"
     }
   ]
 }
