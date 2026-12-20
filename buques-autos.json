@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-20T06:00:41.600Z",
-  "actualizado": "2026-12-20T06:00:41.600Z",
+  "consultado": "2026-12-20T06:10:49.111Z",
+  "actualizado": "2026-12-20T06:10:49.111Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 32,
+  "totalBuquesAtracados": 31,
   "buques": [
     {
       "viaje": "261862",
@@ -37,7 +37,7 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
-    "CONTENEDORES ESPECIALIZADA": 2
+    "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
     {
@@ -200,13 +200,6 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "11/12/2026 17:54"
-    },
-    {
-      "buque": "LITTLE EMMA",
-      "muelle": "13 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "19/12/2026 5:13"
     },
     {
       "buque": "SAAM HUASTECA",
