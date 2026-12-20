@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-20T18:00:40.744Z",
-  "actualizado": "2026-12-20T18:00:40.744Z",
+  "consultado": "2026-12-20T18:10:37.619Z",
+  "actualizado": "2026-12-20T18:10:37.619Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 32,
+  "totalBuquesAtracados": 33,
   "buques": [
     {
       "viaje": "261862",
@@ -33,9 +33,9 @@
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
     "REPARACION BUQUE": 3,
+    "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "COMBUSTIBLE (FLUIDO)": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
     "CONTENEDORES CONVENCIONAL": 1,
     "CONTENEDORES ESPECIALIZADA": 1
@@ -145,6 +145,13 @@
       "carga": "28",
       "descripcionCarga": "REPARACION BUQUE",
       "fecha": "01/12/2026 9:50"
+    },
+    {
+      "buque": "STI MYSTERY",
+      "muelle": "PEMEX OTE",
+      "carga": "35",
+      "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
+      "fecha": "20/12/2026 11:35"
     },
     {
       "buque": "JESUS",
