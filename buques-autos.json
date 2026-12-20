@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-20T21:30:39.995Z",
-  "actualizado": "2026-12-20T21:30:39.995Z",
+  "consultado": "2026-12-20T21:40:46.171Z",
+  "actualizado": "2026-12-20T21:40:46.171Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 33,
+  "totalBuquesAtracados": 34,
   "buques": [
     {
       "viaje": "261862",
@@ -38,7 +38,7 @@
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
     "CONTENEDORES CONVENCIONAL": 1,
-    "CONTENEDORES ESPECIALIZADA": 1
+    "CONTENEDORES ESPECIALIZADA": 2
   },
   "otros": [
     {
@@ -215,6 +215,13 @@
       "carga": "19",
       "descripcionCarga": "CONTENEDORES CONVENCIONAL",
       "fecha": "20/12/2026 6:43"
+    },
+    {
+      "buque": "MEXICO EXPRESS",
+      "muelle": "13 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "20/12/2026 15:19"
     },
     {
       "buque": "SAAM HUASTECA",
