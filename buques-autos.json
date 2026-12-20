@@ -1,8 +1,8 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-20T17:00:41.144Z",
-  "actualizado": "2026-12-20T17:00:41.144Z",
+  "consultado": "2026-12-20T17:10:39.950Z",
+  "actualizado": "2026-12-20T17:10:39.950Z",
   "disponible": true,
   "total": 1,
   "totalBuquesAtracados": 32,
@@ -33,9 +33,9 @@
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
     "REPARACION BUQUE": 3,
-    "COMBUSTIBLE (FLUIDO)": 1,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
+    "COMBUSTIBLE (FLUIDO)": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
     "CONTENEDORES CONVENCIONAL": 1,
     "CONTENEDORES ESPECIALIZADA": 1
@@ -147,13 +147,6 @@
       "fecha": "01/12/2026 9:50"
     },
     {
-      "buque": "PINE MEADOW",
-      "muelle": "PEMEX OTE",
-      "carga": "35",
-      "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
-      "fecha": "17/12/2026 14:38"
-    },
-    {
       "buque": "JESUS",
       "muelle": "2 ESTE",
       "carga": "48",
@@ -187,6 +180,13 @@
       "carga": "28",
       "descripcionCarga": "REPARACION BUQUE",
       "fecha": "01/12/2026 12:10"
+    },
+    {
+      "buque": "ARDMORE SEAVALI",
+      "muelle": "PEMEX PTE",
+      "carga": "35",
+      "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
+      "fecha": "20/12/2026 10:40"
     },
     {
       "buque": "CAPE GULL",
