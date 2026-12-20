@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-20T12:50:40.992Z",
-  "actualizado": "2026-12-20T12:50:40.992Z",
+  "consultado": "2026-12-20T13:00:39.139Z",
+  "actualizado": "2026-12-20T13:00:39.139Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 31,
+  "totalBuquesAtracados": 32,
   "buques": [
     {
       "viaje": "261862",
@@ -37,6 +37,7 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
+    "CONTENEDORES CONVENCIONAL": 1,
     "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
@@ -200,6 +201,13 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "11/12/2026 17:54"
+    },
+    {
+      "buque": "CONTSHIP ART",
+      "muelle": "12 BAHIA NORTE",
+      "carga": "19",
+      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
+      "fecha": "20/12/2026 6:43"
     },
     {
       "buque": "SAAM HUASTECA",
