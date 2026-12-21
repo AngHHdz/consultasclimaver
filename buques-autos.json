@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-21T04:00:54.550Z",
-  "actualizado": "2026-12-21T04:00:54.550Z",
+  "consultado": "2026-12-21T04:10:58.348Z",
+  "actualizado": "2026-12-21T04:10:58.348Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 33,
+  "totalBuquesAtracados": 32,
   "buques": [
     {
       "viaje": "261862",
@@ -37,7 +37,6 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
-    "CONTENEDORES CONVENCIONAL": 1,
     "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
@@ -208,13 +207,6 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "11/12/2026 17:54"
-    },
-    {
-      "buque": "CONTSHIP ART",
-      "muelle": "12 BAHIA NORTE",
-      "carga": "19",
-      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
-      "fecha": "20/12/2026 6:43"
     },
     {
       "buque": "MEXICO EXPRESS",
