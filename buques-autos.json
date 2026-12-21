@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-21T20:10:38.741Z",
-  "actualizado": "2026-12-21T20:10:38.741Z",
+  "consultado": "2026-12-21T20:20:35.893Z",
+  "actualizado": "2026-12-21T20:20:35.893Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 34,
+  "totalBuquesAtracados": 33,
   "buques": [
     {
       "viaje": "261767",
@@ -58,7 +58,7 @@
     "CARGA GENERAL": 3,
     "ABANDERAMIENTO": 4,
     "GRANEL MINERAL": 2,
-    "GRANEL AGRICOLA CONVENCIONAL": 4,
+    "GRANEL AGRICOLA CONVENCIONAL": 3,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
     "REPARACION BUQUE": 3,
@@ -110,13 +110,6 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "08/12/2026 19:07"
-    },
-    {
-      "buque": "AMALIA",
-      "muelle": "4 NP",
-      "carga": "1",
-      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
-      "fecha": "09/12/2026 14:22"
     },
     {
       "buque": "PROVINCIA DE AZ",
