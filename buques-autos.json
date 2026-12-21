@@ -1,16 +1,33 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-21T08:30:39.711Z",
-  "actualizado": "2026-12-21T08:30:39.711Z",
+  "consultado": "2026-12-21T08:40:41.365Z",
+  "actualizado": "2026-12-21T08:40:41.365Z",
   "disponible": true,
-  "total": 0,
-  "totalBuquesAtracados": 31,
-  "buques": [],
+  "total": 1,
+  "totalBuquesAtracados": 32,
+  "buques": [
+    {
+      "viaje": "261881",
+      "buque": "MORNING CONDUCT",
+      "muelle": "6 N",
+      "agencia": "TRANSMARINE",
+      "fecha": "21/12/2026 2:22",
+      "maniobrista": "CICE/CPV",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "19/12/2026 02:00",
+      "etf": "20/12/2026 02:00",
+      "eslora": "199.97",
+      "calado": "8.4",
+      "imo": "9336050",
+      "nidBuque": "8250"
+    }
+  ],
   "cargas": {
     "CARGA GENERAL": 3,
     "ABANDERAMIENTO": 4,
     "GRANEL MINERAL": 2,
+    "AUTOMOVILES": 1,
     "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 5,
     "TRAE A LA BARCAZA": 1,
