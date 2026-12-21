@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-21T21:20:39.071Z",
-  "actualizado": "2026-12-21T21:20:39.071Z",
+  "consultado": "2026-12-21T21:30:40.405Z",
+  "actualizado": "2026-12-21T21:30:40.405Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 32,
+  "totalBuquesAtracados": 33,
   "buques": [
     {
       "viaje": "261767",
@@ -58,7 +58,7 @@
     "CARGA GENERAL": 3,
     "ABANDERAMIENTO": 4,
     "GRANEL MINERAL": 2,
-    "GRANEL AGRICOLA CONVENCIONAL": 3,
+    "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
     "REPARACION BUQUE": 3,
@@ -110,6 +110,13 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "08/12/2026 19:07"
+    },
+    {
+      "buque": "NAVIOS CELESTIA",
+      "muelle": "4 NP",
+      "carga": "1",
+      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
+      "fecha": "21/12/2026 15:08"
     },
     {
       "buque": "PROVINCIA DE AZ",
