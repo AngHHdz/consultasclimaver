@@ -1,12 +1,27 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-21T19:20:36.567Z",
-  "actualizado": "2026-12-21T19:20:36.567Z",
+  "consultado": "2026-12-21T19:30:40.159Z",
+  "actualizado": "2026-12-21T19:30:40.159Z",
   "disponible": true,
-  "total": 2,
-  "totalBuquesAtracados": 33,
+  "total": 3,
+  "totalBuquesAtracados": 34,
   "buques": [
+    {
+      "viaje": "261767",
+      "buque": "BOSPORUS HIGHWA",
+      "muelle": "1 N",
+      "agencia": "ROVESA",
+      "fecha": "21/12/2026 12:51",
+      "maniobrista": "SSA/SSA",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "21/12/2026 06:00",
+      "etf": "23/12/2026 08:00",
+      "eslora": "199.97",
+      "calado": "8.5",
+      "imo": "9519107",
+      "nidBuque": "7311"
+    },
     {
       "viaje": "261881",
       "buque": "MORNING CONDUCT",
@@ -39,10 +54,10 @@
     }
   ],
   "cargas": {
+    "AUTOMOVILES": 3,
     "CARGA GENERAL": 3,
     "ABANDERAMIENTO": 4,
     "GRANEL MINERAL": 2,
-    "AUTOMOVILES": 2,
     "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
