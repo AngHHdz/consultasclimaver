@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-21T22:50:40.722Z",
-  "actualizado": "2026-12-21T22:50:40.722Z",
+  "consultado": "2026-12-21T23:00:38.762Z",
+  "actualizado": "2026-12-21T23:00:38.762Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 33,
+  "totalBuquesAtracados": 32,
   "buques": [
     {
       "viaje": "261767",
@@ -55,7 +55,7 @@
   ],
   "cargas": {
     "AUTOMOVILES": 3,
-    "CARGA GENERAL": 3,
+    "CARGA GENERAL": 2,
     "ABANDERAMIENTO": 4,
     "GRANEL MINERAL": 2,
     "GRANEL AGRICOLA CONVENCIONAL": 4,
@@ -271,13 +271,6 @@
       "carga": "35",
       "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
       "fecha": "21/12/2026 11:57"
-    },
-    {
-      "buque": "MEHMET DADAYLI",
-      "muelle": "11 BAHIA NORTE",
-      "carga": "14",
-      "descripcionCarga": "CARGA GENERAL",
-      "fecha": "18/12/2026 20:40"
     }
   ]
 }
