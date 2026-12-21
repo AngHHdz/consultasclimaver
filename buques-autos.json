@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-21T17:20:40.701Z",
-  "actualizado": "2026-12-21T17:20:40.701Z",
+  "consultado": "2026-12-21T17:30:45.323Z",
+  "actualizado": "2026-12-21T17:30:45.323Z",
   "disponible": true,
-  "total": 1,
-  "totalBuquesAtracados": 31,
+  "total": 2,
+  "totalBuquesAtracados": 32,
   "buques": [
     {
       "viaje": "261881",
@@ -21,13 +21,28 @@
       "calado": "9.4",
       "imo": "9336050",
       "nidBuque": "8250"
+    },
+    {
+      "viaje": "261844",
+      "buque": "TOSCA",
+      "muelle": "7 E",
+      "agencia": "TRANSMARINE",
+      "fecha": "21/12/2026 10:24",
+      "maniobrista": "CICE/CICE",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "18/12/2026 08:00",
+      "etf": "18/12/2026 14:00",
+      "eslora": "199.99",
+      "calado": "9.4",
+      "imo": "9605798",
+      "nidBuque": "8912"
     }
   ],
   "cargas": {
     "CARGA GENERAL": 3,
     "ABANDERAMIENTO": 4,
     "GRANEL MINERAL": 2,
-    "AUTOMOVILES": 1,
+    "AUTOMOVILES": 2,
     "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
