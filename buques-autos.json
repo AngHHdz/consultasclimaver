@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-22T22:50:42.746Z",
-  "actualizado": "2026-12-22T22:50:42.746Z",
+  "consultado": "2026-12-22T23:00:42.247Z",
+  "actualizado": "2026-12-22T23:00:42.247Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 29,
+  "totalBuquesAtracados": 30,
   "buques": [
     {
       "viaje": "261767",
@@ -40,7 +40,7 @@
   ],
   "cargas": {
     "AUTOMOVILES": 2,
-    "CARGA GENERAL": 2,
+    "CARGA GENERAL": 3,
     "ABANDERAMIENTO": 4,
     "CONTENEDORES CONVENCIONAL": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 4,
@@ -95,6 +95,13 @@
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
       "fecha": "19/11/2026 13:36"
+    },
+    {
+      "buque": "SAGA BEIJA-FLOR",
+      "muelle": "6 S",
+      "carga": "14",
+      "descripcionCarga": "CARGA GENERAL",
+      "fecha": "22/12/2026 16:35"
     },
     {
       "buque": "BBC ZARATE",
