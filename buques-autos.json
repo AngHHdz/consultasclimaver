@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-22T03:10:52.546Z",
-  "actualizado": "2026-12-22T03:10:52.546Z",
+  "consultado": "2026-12-22T03:20:40.358Z",
+  "actualizado": "2026-12-22T03:20:40.358Z",
   "disponible": true,
-  "total": 2,
-  "totalBuquesAtracados": 31,
+  "total": 3,
+  "totalBuquesAtracados": 32,
   "buques": [
     {
       "viaje": "261767",
@@ -21,6 +21,21 @@
       "calado": "8.5",
       "imo": "9519107",
       "nidBuque": "7311"
+    },
+    {
+      "viaje": "261871",
+      "buque": "HOEGH TRIGGER",
+      "muelle": "6 N",
+      "agencia": "TIERRAMARAIRE",
+      "fecha": "21/12/2026 19:45",
+      "maniobrista": "SSA",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "22/12/2026 05:00",
+      "etf": "23/12/2026 05:00",
+      "eslora": "199.9",
+      "calado": "7.5",
+      "imo": "9684988",
+      "nidBuque": "10637"
     },
     {
       "viaje": "261844",
@@ -39,7 +54,7 @@
     }
   ],
   "cargas": {
-    "AUTOMOVILES": 2,
+    "AUTOMOVILES": 3,
     "CARGA GENERAL": 2,
     "ABANDERAMIENTO": 4,
     "GRANEL MINERAL": 2,
