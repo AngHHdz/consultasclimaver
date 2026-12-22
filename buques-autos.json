@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-22T08:00:42.649Z",
-  "actualizado": "2026-12-22T08:00:42.649Z",
+  "consultado": "2026-12-22T08:10:39.621Z",
+  "actualizado": "2026-12-22T08:10:39.621Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 31,
+  "totalBuquesAtracados": 32,
   "buques": [
     {
       "viaje": "261767",
@@ -65,7 +65,8 @@
     "COMBUSTIBLE (FLUIDO)": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "GRANEL AGRICOLA ESPECIALIZADO": 2
+    "GRANEL AGRICOLA ESPECIALIZADO": 2,
+    "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
     {
@@ -242,6 +243,13 @@
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
       "fecha": "21/09/2026 9:55"
+    },
+    {
+      "buque": "ADAMS",
+      "muelle": "14 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "22/12/2026 1:42"
     },
     {
       "buque": "LMZ VEGA",
