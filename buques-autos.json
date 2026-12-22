@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-22T12:30:48.959Z",
-  "actualizado": "2026-12-22T12:30:48.959Z",
+  "consultado": "2026-12-22T12:40:58.221Z",
+  "actualizado": "2026-12-22T12:40:58.221Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 32,
+  "totalBuquesAtracados": 31,
   "buques": [
     {
       "viaje": "261767",
@@ -57,7 +57,7 @@
     "AUTOMOVILES": 3,
     "CARGA GENERAL": 2,
     "ABANDERAMIENTO": 4,
-    "GRANEL MINERAL": 2,
+    "GRANEL MINERAL": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
@@ -257,13 +257,6 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "28/11/2026 23:55"
-    },
-    {
-      "buque": "DIMITRA",
-      "muelle": "17 BAHIA NORTE",
-      "carga": "9",
-      "descripcionCarga": "GRANEL MINERAL",
-      "fecha": "16/12/2026 12:35"
     },
     {
       "buque": "RICH RAINBOW",
