@@ -1,8 +1,8 @@
 {
   "fuente": "Open-Meteo",
   "fuenteUrl": "https://open-meteo.com/",
-  "actualizado": "2026-12-22T02:00:26.220Z",
-  "consultado": "2026-12-22T02:00:26.220Z",
+  "actualizado": "2026-12-22T02:10:26.921Z",
+  "consultado": "2026-12-22T02:10:26.921Z",
   "ubicacion": "Veracruz, Veracruz, México",
   "coordenadas": {
     "latitud": 19.2,
@@ -13,18 +13,18 @@
   "actual": {
     "hora": "20:00",
     "observacion": "2026-12-21T20:00",
-    "condicion": "Nubes y claros",
-    "temp": 23.6,
+    "condicion": "Principalmente despejado",
+    "temp": 23.7,
     "sensacion": 27.3,
     "humedad": 89,
     "presion": 1012.7,
     "viento": {
       "dir": "N",
-      "min": 7.2,
+      "min": 7.6,
       "max": 14
     },
     "rachas": 14,
-    "codigo": 2,
+    "codigo": 1,
     "isDay": 0,
     "precipitacion": 0
   },
@@ -35,12 +35,12 @@
       "condicion": "Nublado",
       "probLluvia": 4,
       "lluviaMm": 0,
-      "max": 25.8,
+      "max": 26.1,
       "min": 21.9,
       "viento": {
         "dir": "N",
         "min": null,
-        "max": 16.6
+        "max": 17.1
       },
       "rachas": 34.9,
       "salida": "2026-12-21T06:53",
@@ -53,12 +53,12 @@
       "condicion": "Llovizna ligera",
       "probLluvia": 0,
       "lluviaMm": 0.1,
-      "max": 27.8,
-      "min": 21.1,
+      "max": 27.7,
+      "min": 21.2,
       "viento": {
-        "dir": "SSE",
+        "dir": "SE",
         "min": null,
-        "max": 13.7
+        "max": 13.5
       },
       "rachas": 29.5,
       "salida": "2026-12-22T06:53",
@@ -71,12 +71,12 @@
       "condicion": "Niebla",
       "probLluvia": 0,
       "lluviaMm": 0,
-      "max": 29,
+      "max": 30.4,
       "min": 21.9,
       "viento": {
-        "dir": "NNO",
+        "dir": "N",
         "min": null,
-        "max": 34.1
+        "max": 34
       },
       "rachas": 61.9,
       "salida": "2026-12-23T06:54",
@@ -90,11 +90,11 @@
       "probLluvia": 10,
       "lluviaMm": 0.2,
       "max": 24.2,
-      "min": 19.8,
+      "min": 20,
       "viento": {
         "dir": "N",
         "min": null,
-        "max": 51
+        "max": 50.8
       },
       "rachas": 95.8,
       "salida": "2026-12-24T06:54",
@@ -108,11 +108,11 @@
       "probLluvia": 8,
       "lluviaMm": 0.9,
       "max": 20.8,
-      "min": 18.7,
+      "min": 19,
       "viento": {
         "dir": "N",
         "min": null,
-        "max": 28.1
+        "max": 28.4
       },
       "rachas": 53.6,
       "salida": "2026-12-25T06:55",
@@ -126,11 +126,11 @@
       "probLluvia": 4,
       "lluviaMm": 0,
       "max": 24,
-      "min": 17.3,
+      "min": 17.1,
       "viento": {
-        "dir": "N",
+        "dir": "NNO",
         "min": null,
-        "max": 13.2
+        "max": 15.2
       },
       "rachas": 33.1,
       "salida": "2026-12-26T06:55",
@@ -144,7 +144,7 @@
       "probLluvia": 27,
       "lluviaMm": 4.5,
       "max": 23.7,
-      "min": 20.4,
+      "min": 19.7,
       "viento": {
         "dir": "NNO",
         "min": null,
@@ -461,15 +461,15 @@
       "hora": "12:00",
       "timestamp": "2026-12-21T12:00",
       "condicion": "Despejado",
-      "temp": 25.7,
-      "sensacion": 28.6,
+      "temp": 26.1,
+      "sensacion": 28.8,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 76,
-      "puntoRocio": 21.2,
-      "nubosidad": 11,
-      "visibilidadKm": 19.8,
-      "vientoMedio": 12.4,
+      "puntoRocio": 21.5,
+      "nubosidad": 4,
+      "visibilidadKm": 27.6,
+      "vientoMedio": 13.9,
       "rachas": 28.1,
       "presion": 1013.6,
       "uv": {
@@ -478,7 +478,7 @@
       "isDay": 1,
       "viento": {
         "dir": "NNE",
-        "min": 12.4,
+        "min": 13.9,
         "max": 28.1
       }
     },
@@ -487,14 +487,14 @@
       "timestamp": "2026-12-21T13:00",
       "condicion": "Despejado",
       "temp": 25.5,
-      "sensacion": 28.4,
+      "sensacion": 28.2,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 78,
-      "puntoRocio": 21.4,
-      "nubosidad": 16,
-      "visibilidadKm": 30.5,
-      "vientoMedio": 14.8,
+      "humedad": 80,
+      "puntoRocio": 21.7,
+      "nubosidad": 17,
+      "visibilidadKm": 29.1,
+      "vientoMedio": 16.5,
       "rachas": 31.7,
       "presion": 1012.5,
       "uv": {
@@ -503,23 +503,23 @@
       "isDay": 1,
       "viento": {
         "dir": "NNE",
-        "min": 14.8,
+        "min": 16.5,
         "max": 31.7
       }
     },
     {
       "hora": "14:00",
       "timestamp": "2026-12-21T14:00",
-      "condicion": "Principalmente despejado",
+      "condicion": "Nubes y claros",
       "temp": 25.4,
       "sensacion": 27.8,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 80,
-      "puntoRocio": 21.6,
-      "nubosidad": 20,
-      "visibilidadKm": 29.5,
-      "vientoMedio": 16.6,
+      "puntoRocio": 21.8,
+      "nubosidad": 63,
+      "visibilidadKm": 26.2,
+      "vientoMedio": 17.1,
       "rachas": 34.9,
       "presion": 1011.5,
       "uv": {
@@ -528,23 +528,23 @@
       "isDay": 1,
       "viento": {
         "dir": "NNE",
-        "min": 16.6,
+        "min": 17.1,
         "max": 34.9
       }
     },
     {
       "hora": "15:00",
       "timestamp": "2026-12-21T15:00",
-      "condicion": "Despejado",
-      "temp": 25.3,
+      "condicion": "Nubes y claros",
+      "temp": 25.2,
       "sensacion": 27.8,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 80,
-      "puntoRocio": 21.5,
-      "nubosidad": 10,
+      "puntoRocio": 21.6,
+      "nubosidad": 57,
       "visibilidadKm": 30.8,
-      "vientoMedio": 14.7,
+      "vientoMedio": 14.4,
       "rachas": 34.9,
       "presion": 1010.6,
       "uv": {
@@ -553,23 +553,23 @@
       "isDay": 1,
       "viento": {
         "dir": "NNE",
-        "min": 14.7,
+        "min": 14.4,
         "max": 34.9
       }
     },
     {
       "hora": "16:00",
       "timestamp": "2026-12-21T16:00",
-      "condicion": "Despejado",
+      "condicion": "Nublado",
       "temp": 25,
-      "sensacion": 27.6,
+      "sensacion": 27.7,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 80,
-      "puntoRocio": 21.4,
-      "nubosidad": 9,
-      "visibilidadKm": 30.8,
-      "vientoMedio": 13.8,
+      "humedad": 81,
+      "puntoRocio": 21.5,
+      "nubosidad": 95,
+      "visibilidadKm": 26.7,
+      "vientoMedio": 13.3,
       "rachas": 31,
       "presion": 1010.4,
       "uv": {
@@ -578,23 +578,23 @@
       "isDay": 1,
       "viento": {
         "dir": "NNE",
-        "min": 13.8,
+        "min": 13.3,
         "max": 31
       }
     },
     {
       "hora": "17:00",
       "timestamp": "2026-12-21T17:00",
-      "condicion": "Principalmente despejado",
-      "temp": 24.5,
+      "condicion": "Despejado",
+      "temp": 24.4,
       "sensacion": 27.3,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 82,
-      "puntoRocio": 21.3,
-      "nubosidad": 37,
+      "humedad": 84,
+      "puntoRocio": 21.5,
+      "nubosidad": 10,
       "visibilidadKm": 26.7,
-      "vientoMedio": 12.5,
+      "vientoMedio": 12.3,
       "rachas": 28.8,
       "presion": 1010.7,
       "uv": {
@@ -603,23 +603,23 @@
       "isDay": 1,
       "viento": {
         "dir": "NNE",
-        "min": 12.5,
+        "min": 12.3,
         "max": 28.8
       }
     },
     {
       "hora": "18:00",
       "timestamp": "2026-12-21T18:00",
-      "condicion": "Nublado",
+      "condicion": "Principalmente despejado",
       "temp": 23.8,
-      "sensacion": 27,
+      "sensacion": 26.8,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 88,
       "puntoRocio": 21.6,
-      "nubosidad": 82,
+      "nubosidad": 48,
       "visibilidadKm": 23.8,
-      "vientoMedio": 9.7,
+      "vientoMedio": 11.4,
       "rachas": 24.8,
       "presion": 1011.5,
       "uv": {
@@ -627,8 +627,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "NNE",
-        "min": 9.7,
+        "dir": "N",
+        "min": 11.4,
         "max": 24.8
       }
     },
@@ -636,15 +636,15 @@
       "hora": "19:00",
       "timestamp": "2026-12-21T19:00",
       "condicion": "Nublado",
-      "temp": 23.7,
-      "sensacion": 27.3,
+      "temp": 23.6,
+      "sensacion": 27.1,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 88,
+      "humedad": 89,
       "puntoRocio": 21.7,
-      "nubosidad": 93,
+      "nubosidad": 98,
       "visibilidadKm": 23.8,
-      "vientoMedio": 8.2,
+      "vientoMedio": 8.9,
       "rachas": 16.6,
       "presion": 1012.1,
       "uv": {
@@ -653,23 +653,23 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 8.2,
+        "min": 8.9,
         "max": 16.6
       }
     },
     {
       "hora": "20:00",
       "timestamp": "2026-12-21T20:00",
-      "condicion": "Nubes y claros",
-      "temp": 23.6,
+      "condicion": "Principalmente despejado",
+      "temp": 23.7,
       "sensacion": 27.3,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 89,
       "puntoRocio": 21.7,
-      "nubosidad": 52,
-      "visibilidadKm": 23.8,
-      "vientoMedio": 7.2,
+      "nubosidad": 45,
+      "visibilidadKm": 23.5,
+      "vientoMedio": 7.6,
       "rachas": 14,
       "presion": 1012.7,
       "uv": {
@@ -678,7 +678,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 7.2,
+        "min": 7.6,
         "max": 14
       }
     },
@@ -686,15 +686,15 @@
       "hora": "21:00",
       "timestamp": "2026-12-21T21:00",
       "condicion": "Principalmente despejado",
-      "temp": 23.4,
+      "temp": 23.3,
       "sensacion": 27.6,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 90,
+      "humedad": 91,
       "puntoRocio": 21.7,
-      "nubosidad": 40,
+      "nubosidad": 38,
       "visibilidadKm": 23.8,
-      "vientoMedio": 4.3,
+      "vientoMedio": 3.3,
       "rachas": 11.9,
       "presion": 1013,
       "uv": {
@@ -702,8 +702,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "NNO",
-        "min": 4.3,
+        "dir": "N",
+        "min": 3.3,
         "max": 11.9
       }
     },
@@ -711,15 +711,15 @@
       "hora": "22:00",
       "timestamp": "2026-12-21T22:00",
       "condicion": "Principalmente despejado",
-      "temp": 23.2,
-      "sensacion": 27.8,
+      "temp": 23,
+      "sensacion": 27.6,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 92,
-      "puntoRocio": 21.8,
-      "nubosidad": 25,
-      "visibilidadKm": 23.7,
-      "vientoMedio": 1.2,
+      "puntoRocio": 21.7,
+      "nubosidad": 33,
+      "visibilidadKm": 23.4,
+      "vientoMedio": 0.9,
       "rachas": 6.8,
       "presion": 1013.1,
       "uv": {
@@ -727,24 +727,24 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "NO",
-        "min": 1.2,
+        "dir": "O",
+        "min": 0.9,
         "max": 6.8
       }
     },
     {
       "hora": "23:00",
       "timestamp": "2026-12-21T23:00",
-      "condicion": "Principalmente despejado",
-      "temp": 22.7,
-      "sensacion": 27.2,
+      "condicion": "Despejado",
+      "temp": 22.6,
+      "sensacion": 26.9,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 94,
       "puntoRocio": 21.6,
-      "nubosidad": 38,
-      "visibilidadKm": 20,
-      "vientoMedio": 1.7,
+      "nubosidad": 8,
+      "visibilidadKm": 20.3,
+      "vientoMedio": 2.7,
       "rachas": 2.9,
       "presion": 1013,
       "uv": {
@@ -752,24 +752,24 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "OSO",
-        "min": 1.7,
+        "dir": "SO",
+        "min": 2.7,
         "max": 2.9
       }
     },
     {
       "hora": "00:00",
       "timestamp": "2026-12-22T00:00",
-      "condicion": "Principalmente despejado",
-      "temp": 22.4,
-      "sensacion": 26.6,
+      "condicion": "Despejado",
+      "temp": 22.2,
+      "sensacion": 26.3,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 95,
+      "humedad": 96,
       "puntoRocio": 21.5,
-      "nubosidad": 38,
-      "visibilidadKm": 19.8,
-      "vientoMedio": 3,
+      "nubosidad": 16,
+      "visibilidadKm": 3.7,
+      "vientoMedio": 3.9,
       "rachas": 5.8,
       "presion": 1012.1,
       "uv": {
@@ -777,8 +777,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "OSO",
-        "min": 3,
+        "dir": "SO",
+        "min": 3.9,
         "max": 5.8
       }
     },
@@ -786,15 +786,15 @@
       "hora": "01:00",
       "timestamp": "2026-12-22T01:00",
       "condicion": "Principalmente despejado",
-      "temp": 22,
+      "temp": 21.9,
       "sensacion": 25.9,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 96,
-      "puntoRocio": 21.3,
-      "nubosidad": 40,
-      "visibilidadKm": 2.8,
-      "vientoMedio": 4.2,
+      "puntoRocio": 21.2,
+      "nubosidad": 39,
+      "visibilidadKm": 1.1,
+      "vientoMedio": 3.7,
       "rachas": 8.3,
       "presion": 1011.4,
       "uv": {
@@ -803,23 +803,23 @@
       "isDay": 0,
       "viento": {
         "dir": "SO",
-        "min": 4.2,
+        "min": 3.7,
         "max": 8.3
       }
     },
     {
       "hora": "02:00",
       "timestamp": "2026-12-22T02:00",
-      "condicion": "Principalmente despejado",
+      "condicion": "Niebla",
       "temp": 21.8,
       "sensacion": 25.7,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 96,
       "puntoRocio": 21.1,
-      "nubosidad": 34,
-      "visibilidadKm": 1.2,
-      "vientoMedio": 4,
+      "nubosidad": 50,
+      "visibilidadKm": 0.7,
+      "vientoMedio": 3.8,
       "rachas": 8.3,
       "presion": 1010.6,
       "uv": {
@@ -827,8 +827,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "OSO",
-        "min": 4,
+        "dir": "SO",
+        "min": 3.8,
         "max": 8.3
       }
     },
@@ -836,15 +836,15 @@
       "hora": "03:00",
       "timestamp": "2026-12-22T03:00",
       "condicion": "Niebla",
-      "temp": 21.7,
-      "sensacion": 25.7,
+      "temp": 21.6,
+      "sensacion": 25.3,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 96,
       "puntoRocio": 21,
-      "nubosidad": 41,
-      "visibilidadKm": 0.9,
-      "vientoMedio": 2.8,
+      "nubosidad": 65,
+      "visibilidadKm": 0.4,
+      "vientoMedio": 4,
       "rachas": 7.2,
       "presion": 1009.9,
       "uv": {
@@ -852,8 +852,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "SO",
-        "min": 2.8,
+        "dir": "SSO",
+        "min": 4,
         "max": 7.2
       }
     },
@@ -861,15 +861,15 @@
       "hora": "04:00",
       "timestamp": "2026-12-22T04:00",
       "condicion": "Niebla",
-      "temp": 21.4,
-      "sensacion": 25.1,
+      "temp": 21.3,
+      "sensacion": 24.9,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 97,
-      "puntoRocio": 20.9,
-      "nubosidad": 66,
-      "visibilidadKm": 0.5,
-      "vientoMedio": 4.4,
+      "puntoRocio": 20.8,
+      "nubosidad": 84,
+      "visibilidadKm": 0.2,
+      "vientoMedio": 4.6,
       "rachas": 7.6,
       "presion": 1009.7,
       "uv": {
@@ -878,7 +878,7 @@
       "isDay": 0,
       "viento": {
         "dir": "SO",
-        "min": 4.4,
+        "min": 4.6,
         "max": 7.6
       }
     },
@@ -887,14 +887,14 @@
       "timestamp": "2026-12-22T05:00",
       "condicion": "Niebla",
       "temp": 21.3,
-      "sensacion": 24.7,
+      "sensacion": 24.6,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 97,
       "puntoRocio": 20.8,
-      "nubosidad": 78,
+      "nubosidad": 85,
       "visibilidadKm": 0.2,
-      "vientoMedio": 5.9,
+      "vientoMedio": 6.4,
       "rachas": 10.1,
       "presion": 1009.7,
       "uv": {
@@ -902,8 +902,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "SO",
-        "min": 5.9,
+        "dir": "OSO",
+        "min": 6.4,
         "max": 10.1
       }
     },
@@ -911,15 +911,15 @@
       "hora": "06:00",
       "timestamp": "2026-12-22T06:00",
       "condicion": "Niebla",
-      "temp": 21.1,
+      "temp": 21.2,
       "sensacion": 24.3,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 98,
+      "humedad": 97,
       "puntoRocio": 20.8,
-      "nubosidad": 87,
+      "nubosidad": 98,
       "visibilidadKm": 0.2,
-      "vientoMedio": 7.5,
+      "vientoMedio": 8,
       "rachas": 13,
       "presion": 1009.8,
       "uv": {
@@ -928,7 +928,7 @@
       "isDay": 0,
       "viento": {
         "dir": "SO",
-        "min": 7.5,
+        "min": 8,
         "max": 13
       }
     },
@@ -936,15 +936,15 @@
       "hora": "07:00",
       "timestamp": "2026-12-22T07:00",
       "condicion": "Niebla",
-      "temp": 21.3,
-      "sensacion": 24.5,
+      "temp": 21.4,
+      "sensacion": 24.4,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 97,
       "puntoRocio": 20.8,
-      "nubosidad": 100,
-      "visibilidadKm": 0.2,
-      "vientoMedio": 7.4,
+      "nubosidad": 78,
+      "visibilidadKm": 0.3,
+      "vientoMedio": 8.8,
       "rachas": 13.7,
       "presion": 1010.2,
       "uv": {
@@ -953,7 +953,7 @@
       "isDay": 1,
       "viento": {
         "dir": "SO",
-        "min": 7.4,
+        "min": 8.8,
         "max": 13.7
       }
     },
@@ -961,15 +961,15 @@
       "hora": "08:00",
       "timestamp": "2026-12-22T08:00",
       "condicion": "Niebla",
-      "temp": 22.1,
-      "sensacion": 25.5,
+      "temp": 22.2,
+      "sensacion": 25.4,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 95,
-      "puntoRocio": 21.2,
-      "nubosidad": 100,
+      "humedad": 94,
+      "puntoRocio": 21.1,
+      "nubosidad": 87,
       "visibilidadKm": 0.8,
-      "vientoMedio": 7,
+      "vientoMedio": 8,
       "rachas": 14.8,
       "presion": 1010.9,
       "uv": {
@@ -978,7 +978,7 @@
       "isDay": 1,
       "viento": {
         "dir": "SO",
-        "min": 7,
+        "min": 8,
         "max": 14.8
       }
     },
@@ -986,15 +986,15 @@
       "hora": "09:00",
       "timestamp": "2026-12-22T09:00",
       "condicion": "Nublado",
-      "temp": 23.3,
-      "sensacion": 26.7,
+      "temp": 23.9,
+      "sensacion": 27.3,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 90,
-      "puntoRocio": 21.6,
-      "nubosidad": 100,
-      "visibilidadKm": 14.7,
-      "vientoMedio": 8.5,
+      "humedad": 87,
+      "puntoRocio": 21.7,
+      "nubosidad": 96,
+      "visibilidadKm": 20.3,
+      "vientoMedio": 9.5,
       "rachas": 18,
       "presion": 1011.3,
       "uv": {
@@ -1003,7 +1003,7 @@
       "isDay": 1,
       "viento": {
         "dir": "SSO",
-        "min": 8.5,
+        "min": 9.5,
         "max": 18
       }
     },
@@ -1011,15 +1011,15 @@
       "hora": "10:00",
       "timestamp": "2026-12-22T10:00",
       "condicion": "Nublado",
-      "temp": 24.8,
-      "sensacion": 27.9,
+      "temp": 25.1,
+      "sensacion": 28,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 83,
-      "puntoRocio": 21.8,
-      "nubosidad": 100,
-      "visibilidadKm": 16.4,
-      "vientoMedio": 11.1,
+      "humedad": 81,
+      "puntoRocio": 21.6,
+      "nubosidad": 86,
+      "visibilidadKm": 9.8,
+      "vientoMedio": 12.5,
       "rachas": 24.5,
       "presion": 1011.1,
       "uv": {
@@ -1027,8 +1027,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "S",
-        "min": 11.1,
+        "dir": "SSO",
+        "min": 12.5,
         "max": 24.5
       }
     },
@@ -1036,15 +1036,15 @@
       "hora": "11:00",
       "timestamp": "2026-12-22T11:00",
       "condicion": "Llovizna ligera",
-      "temp": 26.3,
-      "sensacion": 29.1,
+      "temp": 26.7,
+      "sensacion": 29.3,
       "probLluvia": 0,
       "lluviaMm": 0.1,
-      "humedad": 74,
-      "puntoRocio": 21.3,
+      "humedad": 71,
+      "puntoRocio": 21.1,
       "nubosidad": 100,
-      "visibilidadKm": 18.8,
-      "vientoMedio": 11.4,
+      "visibilidadKm": 30.8,
+      "vientoMedio": 12.7,
       "rachas": 26.3,
       "presion": 1010.2,
       "uv": {
@@ -1053,7 +1053,7 @@
       "isDay": 1,
       "viento": {
         "dir": "S",
-        "min": 11.4,
+        "min": 12.7,
         "max": 26.3
       }
     },
@@ -1061,13 +1061,13 @@
       "hora": "12:00",
       "timestamp": "2026-12-22T12:00",
       "condicion": "Nublado",
-      "temp": 27.2,
-      "sensacion": 30.2,
+      "temp": 27.4,
+      "sensacion": 30.4,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 71,
-      "puntoRocio": 21.4,
-      "nubosidad": 100,
+      "humedad": 70,
+      "puntoRocio": 21.5,
+      "nubosidad": 98,
       "visibilidadKm": 30.8,
       "vientoMedio": 10.9,
       "rachas": 26.6,
@@ -1086,15 +1086,15 @@
       "hora": "13:00",
       "timestamp": "2026-12-22T13:00",
       "condicion": "Nublado",
-      "temp": 27.8,
+      "temp": 27.6,
       "sensacion": 31,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 70,
+      "humedad": 71,
       "puntoRocio": 21.8,
-      "nubosidad": 100,
-      "visibilidadKm": 29.3,
-      "vientoMedio": 10.4,
+      "nubosidad": 98,
+      "visibilidadKm": 30.8,
+      "vientoMedio": 9.6,
       "rachas": 25.6,
       "presion": 1007.1,
       "uv": {
@@ -1102,24 +1102,24 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "SE",
-        "min": 10.4,
+        "dir": "ESE",
+        "min": 9.6,
         "max": 25.6
       }
     },
     {
       "hora": "14:00",
       "timestamp": "2026-12-22T14:00",
-      "condicion": "Principalmente despejado",
-      "temp": 27.4,
+      "condicion": "Nubes y claros",
+      "temp": 27.2,
       "sensacion": 30.8,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 74,
-      "puntoRocio": 22.4,
-      "nubosidad": 34,
-      "visibilidadKm": 19.1,
-      "vientoMedio": 12,
+      "humedad": 76,
+      "puntoRocio": 22.6,
+      "nubosidad": 56,
+      "visibilidadKm": 19,
+      "vientoMedio": 11.7,
       "rachas": 27,
       "presion": 1005.3,
       "uv": {
@@ -1127,24 +1127,24 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "ESE",
-        "min": 12,
+        "dir": "E",
+        "min": 11.7,
         "max": 27
       }
     },
     {
       "hora": "15:00",
       "timestamp": "2026-12-22T15:00",
-      "condicion": "Nublado",
-      "temp": 27.1,
-      "sensacion": 30.6,
+      "condicion": "Principalmente despejado",
+      "temp": 26.8,
+      "sensacion": 30.2,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 78,
+      "humedad": 79,
       "puntoRocio": 22.9,
-      "nubosidad": 88,
-      "visibilidadKm": 21.7,
-      "vientoMedio": 13,
+      "nubosidad": 48,
+      "visibilidadKm": 21.1,
+      "vientoMedio": 13.5,
       "rachas": 29.2,
       "presion": 1004.3,
       "uv": {
@@ -1153,23 +1153,23 @@
       "isDay": 1,
       "viento": {
         "dir": "E",
-        "min": 13,
+        "min": 13.5,
         "max": 29.2
       }
     },
     {
       "hora": "16:00",
       "timestamp": "2026-12-22T16:00",
-      "condicion": "Nubes y claros",
-      "temp": 26.5,
-      "sensacion": 30,
+      "condicion": "Principalmente despejado",
+      "temp": 26.3,
+      "sensacion": 29.7,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 81,
-      "puntoRocio": 23,
-      "nubosidad": 72,
-      "visibilidadKm": 18.6,
-      "vientoMedio": 13.7,
+      "puntoRocio": 22.8,
+      "nubosidad": 24,
+      "visibilidadKm": 17.8,
+      "vientoMedio": 13.1,
       "rachas": 29.5,
       "presion": 1004,
       "uv": {
@@ -1177,8 +1177,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "E",
-        "min": 13.7,
+        "dir": "ENE",
+        "min": 13.1,
         "max": 29.5
       }
     },
@@ -1186,15 +1186,15 @@
       "hora": "17:00",
       "timestamp": "2026-12-22T17:00",
       "condicion": "Principalmente despejado",
-      "temp": 25.8,
-      "sensacion": 29.4,
+      "temp": 25.5,
+      "sensacion": 28.9,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 85,
-      "puntoRocio": 23,
-      "nubosidad": 45,
-      "visibilidadKm": 18.1,
-      "vientoMedio": 13.1,
+      "puntoRocio": 22.7,
+      "nubosidad": 35,
+      "visibilidadKm": 15.8,
+      "vientoMedio": 12.8,
       "rachas": 28.4,
       "presion": 1004.1,
       "uv": {
@@ -1202,24 +1202,24 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "ESE",
-        "min": 13.1,
+        "dir": "E",
+        "min": 12.8,
         "max": 28.4
       }
     },
     {
       "hora": "18:00",
       "timestamp": "2026-12-22T18:00",
-      "condicion": "Principalmente despejado",
-      "temp": 24.6,
-      "sensacion": 28.2,
+      "condicion": "Despejado",
+      "temp": 24.5,
+      "sensacion": 28.1,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 91,
-      "puntoRocio": 22.9,
-      "nubosidad": 32,
-      "visibilidadKm": 13.6,
-      "vientoMedio": 12.8,
+      "humedad": 90,
+      "puntoRocio": 22.8,
+      "nubosidad": 19,
+      "visibilidadKm": 16.2,
+      "vientoMedio": 11.9,
       "rachas": 25.6,
       "presion": 1004.6,
       "uv": {
@@ -1228,23 +1228,23 @@
       "isDay": 0,
       "viento": {
         "dir": "ESE",
-        "min": 12.8,
+        "min": 11.9,
         "max": 25.6
       }
     },
     {
       "hora": "19:00",
       "timestamp": "2026-12-22T19:00",
-      "condicion": "Despejado",
+      "condicion": "Principalmente despejado",
       "temp": 24.2,
-      "sensacion": 27.9,
+      "sensacion": 28,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 91,
+      "humedad": 92,
       "puntoRocio": 22.7,
-      "nubosidad": 13,
-      "visibilidadKm": 15.5,
-      "vientoMedio": 11.5,
+      "nubosidad": 20,
+      "visibilidadKm": 15.4,
+      "vientoMedio": 10.4,
       "rachas": 23.4,
       "presion": 1005.1,
       "uv": {
@@ -1253,7 +1253,7 @@
       "isDay": 0,
       "viento": {
         "dir": "ESE",
-        "min": 11.5,
+        "min": 10.4,
         "max": 23.4
       }
     },
@@ -1261,15 +1261,15 @@
       "hora": "20:00",
       "timestamp": "2026-12-22T20:00",
       "condicion": "Despejado",
-      "temp": 24.1,
+      "temp": 24,
       "sensacion": 27.8,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 92,
+      "humedad": 93,
       "puntoRocio": 22.8,
-      "nubosidad": 10,
+      "nubosidad": 9,
       "visibilidadKm": 20.3,
-      "vientoMedio": 11.2,
+      "vientoMedio": 11,
       "rachas": 20.5,
       "presion": 1005.4,
       "uv": {
@@ -1278,23 +1278,23 @@
       "isDay": 0,
       "viento": {
         "dir": "ESE",
-        "min": 11.2,
+        "min": 11,
         "max": 20.5
       }
     },
     {
       "hora": "21:00",
       "timestamp": "2026-12-22T21:00",
-      "condicion": "Despejado",
-      "temp": 23.9,
-      "sensacion": 27.7,
+      "condicion": "Principalmente despejado",
+      "temp": 24,
+      "sensacion": 27.8,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 94,
-      "puntoRocio": 22.8,
-      "nubosidad": 5,
+      "puntoRocio": 23,
+      "nubosidad": 20,
       "visibilidadKm": 20.3,
-      "vientoMedio": 11,
+      "vientoMedio": 11.5,
       "rachas": 19.4,
       "presion": 1005.7,
       "uv": {
@@ -1302,24 +1302,24 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "SE",
-        "min": 11,
+        "dir": "ESE",
+        "min": 11.5,
         "max": 19.4
       }
     },
     {
       "hora": "22:00",
       "timestamp": "2026-12-22T22:00",
-      "condicion": "Despejado",
-      "temp": 23.8,
-      "sensacion": 27.9,
+      "condicion": "Principalmente despejado",
+      "temp": 23.9,
+      "sensacion": 28.1,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 94,
-      "puntoRocio": 22.8,
-      "nubosidad": 10,
+      "humedad": 95,
+      "puntoRocio": 23.1,
+      "nubosidad": 43,
       "visibilidadKm": 20.3,
-      "vientoMedio": 8.5,
+      "vientoMedio": 9.3,
       "rachas": 19.4,
       "presion": 1005.9,
       "uv": {
@@ -1328,21 +1328,21 @@
       "isDay": 0,
       "viento": {
         "dir": "SE",
-        "min": 8.5,
+        "min": 9.3,
         "max": 19.4
       }
     },
     {
       "hora": "23:00",
       "timestamp": "2026-12-22T23:00",
-      "condicion": "Despejado",
-      "temp": 23.7,
-      "sensacion": 28.4,
+      "condicion": "Principalmente despejado",
+      "temp": 23.8,
+      "sensacion": 28.7,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 94,
-      "puntoRocio": 22.7,
-      "nubosidad": 10,
+      "humedad": 95,
+      "puntoRocio": 23,
+      "nubosidad": 38,
       "visibilidadKm": 20.3,
       "vientoMedio": 4.5,
       "rachas": 14.4,
@@ -1352,7 +1352,7 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "SSE",
+        "dir": "SE",
         "min": 4.5,
         "max": 14.4
       }
@@ -1360,16 +1360,16 @@
     {
       "hora": "00:00",
       "timestamp": "2026-12-23T00:00",
-      "condicion": "Despejado",
-      "temp": 23.2,
-      "sensacion": 28.1,
+      "condicion": "Principalmente despejado",
+      "temp": 23.7,
+      "sensacion": 28.9,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 96,
-      "puntoRocio": 22.5,
-      "nubosidad": 9,
+      "humedad": 95,
+      "puntoRocio": 22.8,
+      "nubosidad": 24,
       "visibilidadKm": 20.3,
-      "vientoMedio": 2.2,
+      "vientoMedio": 0.6,
       "rachas": 7.2,
       "presion": 1005.5,
       "uv": {
@@ -1377,8 +1377,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "OSO",
-        "min": 2.2,
+        "dir": "SO",
+        "min": 0.6,
         "max": 7.2
       }
     },
@@ -1386,15 +1386,15 @@
       "hora": "01:00",
       "timestamp": "2026-12-23T01:00",
       "condicion": "Despejado",
-      "temp": 22.9,
-      "sensacion": 27.6,
+      "temp": 23.3,
+      "sensacion": 28.3,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 96,
-      "puntoRocio": 22.3,
-      "nubosidad": 8,
+      "puntoRocio": 22.6,
+      "nubosidad": 18,
       "visibilidadKm": 14.6,
-      "vientoMedio": 2.4,
+      "vientoMedio": 1.5,
       "rachas": 4.7,
       "presion": 1005,
       "uv": {
@@ -1403,23 +1403,23 @@
       "isDay": 0,
       "viento": {
         "dir": "ONO",
-        "min": 2.4,
+        "min": 1.5,
         "max": 4.7
       }
     },
     {
       "hora": "02:00",
       "timestamp": "2026-12-23T02:00",
-      "condicion": "Despejado",
-      "temp": 22.4,
-      "sensacion": 27,
+      "condicion": "Principalmente despejado",
+      "temp": 22.8,
+      "sensacion": 27.7,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 97,
-      "puntoRocio": 22,
-      "nubosidad": 12,
+      "puntoRocio": 22.3,
+      "nubosidad": 29,
       "visibilidadKm": 14.6,
-      "vientoMedio": 2.2,
+      "vientoMedio": 1.1,
       "rachas": 5.4,
       "presion": 1004.3,
       "uv": {
@@ -1427,24 +1427,24 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "O",
-        "min": 2.2,
+        "dir": "ONO",
+        "min": 1.1,
         "max": 5.4
       }
     },
     {
       "hora": "03:00",
       "timestamp": "2026-12-23T03:00",
-      "condicion": "Niebla",
-      "temp": 22.2,
-      "sensacion": 26.4,
+      "condicion": "Principalmente despejado",
+      "temp": 22.5,
+      "sensacion": 27.1,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 98,
-      "puntoRocio": 21.9,
-      "nubosidad": 43,
-      "visibilidadKm": 0.6,
-      "vientoMedio": 4,
+      "puntoRocio": 22.1,
+      "nubosidad": 40,
+      "visibilidadKm": 2.3,
+      "vientoMedio": 2.4,
       "rachas": 6.8,
       "presion": 1003.8,
       "uv": {
@@ -1452,8 +1452,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "O",
-        "min": 4,
+        "dir": "OSO",
+        "min": 2.4,
         "max": 6.8
       }
     },
@@ -1461,15 +1461,15 @@
       "hora": "04:00",
       "timestamp": "2026-12-23T04:00",
       "condicion": "Niebla",
-      "temp": 21.9,
-      "sensacion": 25.8,
+      "temp": 22.2,
+      "sensacion": 26.3,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 98,
-      "puntoRocio": 21.6,
-      "nubosidad": 59,
-      "visibilidadKm": 0.3,
-      "vientoMedio": 5.3,
+      "puntoRocio": 22,
+      "nubosidad": 88,
+      "visibilidadKm": 0.6,
+      "vientoMedio": 5.6,
       "rachas": 9,
       "presion": 1003.6,
       "uv": {
@@ -1478,7 +1478,7 @@
       "isDay": 0,
       "viento": {
         "dir": "O",
-        "min": 5.3,
+        "min": 5.6,
         "max": 9
       }
     },
@@ -1486,15 +1486,15 @@
       "hora": "05:00",
       "timestamp": "2026-12-23T05:00",
       "condicion": "Niebla",
-      "temp": 22.1,
-      "sensacion": 25.6,
+      "temp": 21.9,
+      "sensacion": 26.1,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 96,
-      "puntoRocio": 21.5,
-      "nubosidad": 50,
-      "visibilidadKm": 0.3,
-      "vientoMedio": 7.8,
+      "humedad": 98,
+      "puntoRocio": 21.7,
+      "nubosidad": 78,
+      "visibilidadKm": 0.5,
+      "vientoMedio": 3.9,
       "rachas": 11.5,
       "presion": 1003.8,
       "uv": {
@@ -1502,8 +1502,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "SSO",
-        "min": 7.8,
+        "dir": "SO",
+        "min": 3.9,
         "max": 11.5
       }
     },
@@ -1511,15 +1511,15 @@
       "hora": "06:00",
       "timestamp": "2026-12-23T06:00",
       "condicion": "Niebla",
-      "temp": 22.8,
-      "sensacion": 26,
+      "temp": 22.2,
+      "sensacion": 26.1,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 95,
-      "puntoRocio": 21.9,
-      "nubosidad": 13,
-      "visibilidadKm": 0.7,
-      "vientoMedio": 11.2,
+      "humedad": 97,
+      "puntoRocio": 21.7,
+      "nubosidad": 74,
+      "visibilidadKm": 0.3,
+      "vientoMedio": 6,
       "rachas": 18.7,
       "presion": 1004.4,
       "uv": {
@@ -1528,23 +1528,23 @@
       "isDay": 0,
       "viento": {
         "dir": "S",
-        "min": 11.2,
+        "min": 6,
         "max": 18.7
       }
     },
     {
       "hora": "07:00",
       "timestamp": "2026-12-23T07:00",
-      "condicion": "Despejado",
-      "temp": 22.7,
-      "sensacion": 26.2,
+      "condicion": "Niebla",
+      "temp": 22.5,
+      "sensacion": 25.9,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 96,
+      "humedad": 97,
       "puntoRocio": 22,
-      "nubosidad": 11,
-      "visibilidadKm": 2.7,
-      "vientoMedio": 10.1,
+      "nubosidad": 38,
+      "visibilidadKm": 0.4,
+      "vientoMedio": 10.3,
       "rachas": 19.1,
       "presion": 1005.3,
       "uv": {
@@ -1552,23 +1552,23 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "SSO",
-        "min": 10.1,
+        "dir": "S",
+        "min": 10.3,
         "max": 19.1
       }
     },
     {
       "hora": "08:00",
       "timestamp": "2026-12-23T08:00",
-      "condicion": "Principalmente despejado",
-      "temp": 23.5,
-      "sensacion": 27.3,
+      "condicion": "Niebla",
+      "temp": 23.3,
+      "sensacion": 27,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 94,
-      "puntoRocio": 22.4,
-      "nubosidad": 23,
-      "visibilidadKm": 20.3,
+      "puntoRocio": 22.3,
+      "nubosidad": 22,
+      "visibilidadKm": 0.6,
       "vientoMedio": 9.3,
       "rachas": 18,
       "presion": 1006.2,
@@ -1586,15 +1586,15 @@
       "hora": "09:00",
       "timestamp": "2026-12-23T09:00",
       "condicion": "Despejado",
-      "temp": 25.2,
-      "sensacion": 29.5,
+      "temp": 24.8,
+      "sensacion": 28.7,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 87,
-      "puntoRocio": 23,
+      "humedad": 88,
+      "puntoRocio": 22.7,
       "nubosidad": 11,
-      "visibilidadKm": 23.9,
-      "vientoMedio": 8.3,
+      "visibilidadKm": 6.5,
+      "vientoMedio": 9.7,
       "rachas": 19.8,
       "presion": 1007,
       "uv": {
@@ -1602,8 +1602,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "SSO",
-        "min": 8.3,
+        "dir": "SO",
+        "min": 9.7,
         "max": 19.8
       }
     },
@@ -1612,14 +1612,14 @@
       "timestamp": "2026-12-23T10:00",
       "condicion": "Despejado",
       "temp": 26.8,
-      "sensacion": 32,
+      "sensacion": 31.3,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 82,
-      "puntoRocio": 23.5,
+      "humedad": 81,
+      "puntoRocio": 23.3,
       "nubosidad": 9,
       "visibilidadKm": 26.7,
-      "vientoMedio": 4.3,
+      "vientoMedio": 8.1,
       "rachas": 19.1,
       "presion": 1007.3,
       "uv": {
@@ -1627,8 +1627,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "SO",
-        "min": 4.3,
+        "dir": "SSO",
+        "min": 8.1,
         "max": 19.1
       }
     },
@@ -1636,15 +1636,15 @@
       "hora": "11:00",
       "timestamp": "2026-12-23T11:00",
       "condicion": "Despejado",
-      "temp": 28.2,
-      "sensacion": 34.2,
+      "temp": 28.6,
+      "sensacion": 33.6,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 77,
-      "puntoRocio": 23.8,
-      "nubosidad": 1,
+      "humedad": 75,
+      "puntoRocio": 23.6,
+      "nubosidad": 6,
       "visibilidadKm": 30.8,
-      "vientoMedio": 1.8,
+      "vientoMedio": 8,
       "rachas": 15.1,
       "presion": 1006.9,
       "uv": {
@@ -1652,8 +1652,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "S",
-        "min": 1.8,
+        "dir": "SSO",
+        "min": 8,
         "max": 15.1
       }
     },
@@ -1661,15 +1661,15 @@
       "hora": "12:00",
       "timestamp": "2026-12-23T12:00",
       "condicion": "Despejado",
-      "temp": 28.9,
-      "sensacion": 35.5,
+      "temp": 29.9,
+      "sensacion": 36,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 76,
-      "puntoRocio": 24.2,
-      "nubosidad": 1,
-      "visibilidadKm": 30.8,
-      "vientoMedio": 4.3,
+      "humedad": 69,
+      "puntoRocio": 23.7,
+      "nubosidad": 2,
+      "visibilidadKm": 34.3,
+      "vientoMedio": 4.8,
       "rachas": 15.5,
       "presion": 1006.4,
       "uv": {
@@ -1677,8 +1677,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "ENE",
-        "min": 4.3,
+        "dir": "S",
+        "min": 4.8,
         "max": 15.5
       }
     },
@@ -1686,15 +1686,15 @@
       "hora": "13:00",
       "timestamp": "2026-12-23T13:00",
       "condicion": "Despejado",
-      "temp": 28.9,
-      "sensacion": 35.3,
+      "temp": 30.4,
+      "sensacion": 36.9,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 77,
-      "puntoRocio": 24.5,
-      "nubosidad": 2,
-      "visibilidadKm": 30.8,
-      "vientoMedio": 7.8,
+      "humedad": 67,
+      "puntoRocio": 23.7,
+      "nubosidad": 1,
+      "visibilidadKm": 21,
+      "vientoMedio": 4.3,
       "rachas": 21.6,
       "presion": 1005.3,
       "uv": {
@@ -1702,8 +1702,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "ENE",
-        "min": 7.8,
+        "dir": "E",
+        "min": 4.3,
         "max": 21.6
       }
     },
@@ -1711,15 +1711,15 @@
       "hora": "14:00",
       "timestamp": "2026-12-23T14:00",
       "condicion": "Despejado",
-      "temp": 28.7,
-      "sensacion": 34.4,
+      "temp": 29.8,
+      "sensacion": 35.8,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 76,
-      "puntoRocio": 24,
-      "nubosidad": 3,
+      "humedad": 72,
+      "puntoRocio": 24.2,
+      "nubosidad": 0,
       "visibilidadKm": 30.8,
-      "vientoMedio": 8.5,
+      "vientoMedio": 7.4,
       "rachas": 23,
       "presion": 1004.4,
       "uv": {
@@ -1728,7 +1728,7 @@
       "isDay": 1,
       "viento": {
         "dir": "ENE",
-        "min": 8.5,
+        "min": 7.4,
         "max": 23
       }
     },
@@ -1736,15 +1736,15 @@
       "hora": "15:00",
       "timestamp": "2026-12-23T15:00",
       "condicion": "Despejado",
-      "temp": 28.6,
-      "sensacion": 33.1,
+      "temp": 28.4,
+      "sensacion": 33.3,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 68,
-      "puntoRocio": 22,
-      "nubosidad": 5,
-      "visibilidadKm": 34.3,
-      "vientoMedio": 4.3,
+      "humedad": 80,
+      "puntoRocio": 24.5,
+      "nubosidad": 9,
+      "visibilidadKm": 30.8,
+      "vientoMedio": 11.8,
       "rachas": 22.3,
       "presion": 1003.9,
       "uv": {
@@ -1752,8 +1752,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "ENE",
-        "min": 4.3,
+        "dir": "NE",
+        "min": 11.8,
         "max": 22.3
       }
     },
@@ -1761,15 +1761,15 @@
       "hora": "16:00",
       "timestamp": "2026-12-23T16:00",
       "condicion": "Despejado",
-      "temp": 28.6,
-      "sensacion": 32.7,
+      "temp": 26.5,
+      "sensacion": 30.7,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 63,
-      "puntoRocio": 20.9,
-      "nubosidad": 2,
-      "visibilidadKm": 34.3,
-      "vientoMedio": 1.8,
+      "humedad": 84,
+      "puntoRocio": 23.6,
+      "nubosidad": 9,
+      "visibilidadKm": 26.8,
+      "vientoMedio": 11.9,
       "rachas": 15.1,
       "presion": 1004.1,
       "uv": {
@@ -1778,7 +1778,7 @@
       "isDay": 1,
       "viento": {
         "dir": "N",
-        "min": 1.8,
+        "min": 11.9,
         "max": 15.1
       }
     },
@@ -1786,15 +1786,15 @@
       "hora": "17:00",
       "timestamp": "2026-12-23T17:00",
       "condicion": "Despejado",
-      "temp": 27.1,
-      "sensacion": 31.1,
+      "temp": 26,
+      "sensacion": 29.9,
       "probLluvia": 0,
       "lluviaMm": 0,
-      "humedad": 75,
-      "puntoRocio": 22.3,
-      "nubosidad": 7,
-      "visibilidadKm": 1.6,
-      "vientoMedio": 7.8,
+      "humedad": 86,
+      "puntoRocio": 23.5,
+      "nubosidad": 2,
+      "visibilidadKm": 8.5,
+      "vientoMedio": 12.8,
       "rachas": 15.1,
       "presion": 1004.9,
       "uv": {
@@ -1802,8 +1802,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "NNO",
-        "min": 7.8,
+        "dir": "N",
+        "min": 12.8,
         "max": 15.1
       }
     },
@@ -1812,14 +1812,14 @@
       "timestamp": "2026-12-23T18:00",
       "condicion": "Niebla",
       "temp": 24.7,
-      "sensacion": 28.1,
+      "sensacion": 28.2,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 91,
       "puntoRocio": 23.1,
       "nubosidad": 16,
       "visibilidadKm": 0.8,
-      "vientoMedio": 14.2,
+      "vientoMedio": 13.7,
       "rachas": 24.1,
       "presion": 1005.8,
       "uv": {
@@ -1827,8 +1827,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "NNO",
-        "min": 14.2,
+        "dir": "N",
+        "min": 13.7,
         "max": 24.1
       }
     },
@@ -1844,7 +1844,7 @@
       "puntoRocio": 22.2,
       "nubosidad": 0,
       "visibilidadKm": 26.8,
-      "vientoMedio": 20.6,
+      "vientoMedio": 20.5,
       "rachas": 34.6,
       "presion": 1006.9,
       "uv": {
@@ -1853,7 +1853,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 20.6,
+        "min": 20.5,
         "max": 34.6
       }
     },
@@ -1869,7 +1869,7 @@
       "puntoRocio": 22.8,
       "nubosidad": 0,
       "visibilidadKm": 23.9,
-      "vientoMedio": 24.7,
+      "vientoMedio": 24.6,
       "rachas": 43.9,
       "presion": 1008.1,
       "uv": {
@@ -1878,7 +1878,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 24.7,
+        "min": 24.6,
         "max": 43.9
       }
     },
@@ -1894,7 +1894,7 @@
       "puntoRocio": 22.4,
       "nubosidad": 1,
       "visibilidadKm": 26.8,
-      "vientoMedio": 28.1,
+      "vientoMedio": 28,
       "rachas": 49.3,
       "presion": 1009.1,
       "uv": {
@@ -1903,7 +1903,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 28.1,
+        "min": 28,
         "max": 49.3
       }
     },
@@ -1944,7 +1944,7 @@
       "puntoRocio": 22.3,
       "nubosidad": 2,
       "visibilidadKm": 23.5,
-      "vientoMedio": 34.1,
+      "vientoMedio": 34,
       "rachas": 61.9,
       "presion": 1010.1,
       "uv": {
@@ -1953,7 +1953,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 34.1,
+        "min": 34,
         "max": 61.9
       }
     },
@@ -1969,7 +1969,7 @@
       "puntoRocio": 21.9,
       "nubosidad": 4,
       "visibilidadKm": 23.7,
-      "vientoMedio": 35.9,
+      "vientoMedio": 35.8,
       "rachas": 65.5,
       "presion": 1010.2,
       "uv": {
@@ -1978,7 +1978,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 35.9,
+        "min": 35.8,
         "max": 65.5
       }
     },
@@ -1994,7 +1994,7 @@
       "puntoRocio": 21.7,
       "nubosidad": 2,
       "visibilidadKm": 25.8,
-      "vientoMedio": 36.6,
+      "vientoMedio": 36.5,
       "rachas": 67,
       "presion": 1010.5,
       "uv": {
@@ -2003,7 +2003,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 36.6,
+        "min": 36.5,
         "max": 67
       }
     },
@@ -2019,7 +2019,7 @@
       "puntoRocio": 21.6,
       "nubosidad": 14,
       "visibilidadKm": 22.9,
-      "vientoMedio": 37.1,
+      "vientoMedio": 36.9,
       "rachas": 68,
       "presion": 1010.7,
       "uv": {
@@ -2028,7 +2028,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 37.1,
+        "min": 36.9,
         "max": 68
       }
     },
@@ -2044,7 +2044,7 @@
       "puntoRocio": 21.2,
       "nubosidad": 36,
       "visibilidadKm": 25.9,
-      "vientoMedio": 39.1,
+      "vientoMedio": 38.9,
       "rachas": 70.6,
       "presion": 1011.1,
       "uv": {
@@ -2053,7 +2053,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 39.1,
+        "min": 38.9,
         "max": 70.6
       }
     },
@@ -2062,14 +2062,14 @@
       "timestamp": "2026-12-24T04:00",
       "condicion": "Nubes y claros",
       "temp": 23.7,
-      "sensacion": 22.1,
+      "sensacion": 22.2,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 86,
       "puntoRocio": 21.1,
       "nubosidad": 52,
       "visibilidadKm": 13.1,
-      "vientoMedio": 41,
+      "vientoMedio": 40.8,
       "rachas": 75.2,
       "presion": 1011.9,
       "uv": {
@@ -2078,7 +2078,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 41,
+        "min": 40.8,
         "max": 75.2
       }
     },
@@ -2094,7 +2094,7 @@
       "puntoRocio": 20.7,
       "nubosidad": 73,
       "visibilidadKm": 26.8,
-      "vientoMedio": 40.5,
+      "vientoMedio": 40.7,
       "rachas": 74.2,
       "presion": 1013.3,
       "uv": {
@@ -2103,7 +2103,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 40.5,
+        "min": 40.7,
         "max": 74.2
       }
     },
@@ -2119,7 +2119,7 @@
       "puntoRocio": 19.7,
       "nubosidad": 85,
       "visibilidadKm": 30.8,
-      "vientoMedio": 40.8,
+      "vientoMedio": 40.9,
       "rachas": 74.2,
       "presion": 1014.8,
       "uv": {
@@ -2128,7 +2128,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 40.8,
+        "min": 40.9,
         "max": 74.2
       }
     },
@@ -2144,7 +2144,7 @@
       "puntoRocio": 19.8,
       "nubosidad": 84,
       "visibilidadKm": 10.5,
-      "vientoMedio": 42.8,
+      "vientoMedio": 43.1,
       "rachas": 78.1,
       "presion": 1016.5,
       "uv": {
@@ -2153,7 +2153,7 @@
       "isDay": 1,
       "viento": {
         "dir": "N",
-        "min": 42.8,
+        "min": 43.1,
         "max": 78.1
       }
     },
@@ -2169,7 +2169,7 @@
       "puntoRocio": 19.3,
       "nubosidad": 100,
       "visibilidadKm": 11.2,
-      "vientoMedio": 43.4,
+      "vientoMedio": 43.5,
       "rachas": 81.7,
       "presion": 1018.3,
       "uv": {
@@ -2178,7 +2178,7 @@
       "isDay": 1,
       "viento": {
         "dir": "N",
-        "min": 43.4,
+        "min": 43.5,
         "max": 81.7
       }
     },
@@ -2194,7 +2194,7 @@
       "puntoRocio": 18,
       "nubosidad": 100,
       "visibilidadKm": 22.1,
-      "vientoMedio": 43.9,
+      "vientoMedio": 44,
       "rachas": 84.6,
       "presion": 1019.9,
       "uv": {
@@ -2203,7 +2203,7 @@
       "isDay": 1,
       "viento": {
         "dir": "NNO",
-        "min": 43.9,
+        "min": 44,
         "max": 84.6
       }
     },
@@ -2219,7 +2219,7 @@
       "puntoRocio": 17.1,
       "nubosidad": 100,
       "visibilidadKm": 30.8,
-      "vientoMedio": 48.9,
+      "vientoMedio": 49.1,
       "rachas": 91.4,
       "presion": 1020.8,
       "uv": {
@@ -2228,7 +2228,7 @@
       "isDay": 1,
       "viento": {
         "dir": "N",
-        "min": 48.9,
+        "min": 49.1,
         "max": 91.4
       }
     },
@@ -2244,7 +2244,7 @@
       "puntoRocio": 16.4,
       "nubosidad": 100,
       "visibilidadKm": 34.3,
-      "vientoMedio": 51,
+      "vientoMedio": 50.8,
       "rachas": 95.8,
       "presion": 1021,
       "uv": {
@@ -2253,7 +2253,7 @@
       "isDay": 1,
       "viento": {
         "dir": "N",
-        "min": 51,
+        "min": 50.8,
         "max": 95.8
       }
     },
@@ -2269,7 +2269,7 @@
       "puntoRocio": 16.2,
       "nubosidad": 100,
       "visibilidadKm": 34.3,
-      "vientoMedio": 49.7,
+      "vientoMedio": 49.5,
       "rachas": 95.8,
       "presion": 1020.8,
       "uv": {
@@ -2278,7 +2278,7 @@
       "isDay": 1,
       "viento": {
         "dir": "N",
-        "min": 49.7,
+        "min": 49.5,
         "max": 95.8
       }
     },
@@ -2319,7 +2319,7 @@
       "puntoRocio": 15.2,
       "nubosidad": 100,
       "visibilidadKm": 34.3,
-      "vientoMedio": 49.7,
+      "vientoMedio": 49.8,
       "rachas": 95,
       "presion": 1020.1,
       "uv": {
@@ -2328,7 +2328,7 @@
       "isDay": 1,
       "viento": {
         "dir": "N",
-        "min": 49.7,
+        "min": 49.8,
         "max": 95
       }
     },
@@ -2344,7 +2344,7 @@
       "puntoRocio": 14.7,
       "nubosidad": 100,
       "visibilidadKm": 24.8,
-      "vientoMedio": 46.3,
+      "vientoMedio": 46,
       "rachas": 93.6,
       "presion": 1020.6,
       "uv": {
@@ -2353,7 +2353,7 @@
       "isDay": 1,
       "viento": {
         "dir": "N",
-        "min": 46.3,
+        "min": 46,
         "max": 93.6
       }
     },
@@ -2362,14 +2362,14 @@
       "timestamp": "2026-12-24T16:00",
       "condicion": "Nublado",
       "temp": 20.1,
-      "sensacion": 14.9,
+      "sensacion": 15,
       "probLluvia": 3,
       "lluviaMm": 0,
       "humedad": 68,
       "puntoRocio": 14,
       "nubosidad": 100,
       "visibilidadKm": 33.1,
-      "vientoMedio": 44.3,
+      "vientoMedio": 44.1,
       "rachas": 87.8,
       "presion": 1021.4,
       "uv": {
@@ -2378,7 +2378,7 @@
       "isDay": 1,
       "viento": {
         "dir": "N",
-        "min": 44.3,
+        "min": 44.1,
         "max": 87.8
       }
     },
@@ -2387,14 +2387,14 @@
       "timestamp": "2026-12-24T17:00",
       "condicion": "Nublado",
       "temp": 20.1,
-      "sensacion": 14.8,
+      "sensacion": 14.9,
       "probLluvia": 5,
       "lluviaMm": 0,
       "humedad": 65,
       "puntoRocio": 13.4,
       "nubosidad": 100,
       "visibilidadKm": 34.3,
-      "vientoMedio": 43.8,
+      "vientoMedio": 43.4,
       "rachas": 83.9,
       "presion": 1022.4,
       "uv": {
@@ -2402,8 +2402,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "NNO",
-        "min": 43.8,
+        "dir": "N",
+        "min": 43.4,
         "max": 83.9
       }
     },
@@ -2412,14 +2412,14 @@
       "timestamp": "2026-12-24T18:00",
       "condicion": "Nublado",
       "temp": 20,
-      "sensacion": 14.8,
+      "sensacion": 14.9,
       "probLluvia": 6,
       "lluviaMm": 0,
       "humedad": 65,
       "puntoRocio": 13.2,
       "nubosidad": 100,
       "visibilidadKm": 34.3,
-      "vientoMedio": 42.5,
+      "vientoMedio": 42.1,
       "rachas": 82.4,
       "presion": 1023.5,
       "uv": {
@@ -2427,8 +2427,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "NNO",
-        "min": 42.5,
+        "dir": "N",
+        "min": 42.1,
         "max": 82.4
       }
     },
@@ -2444,7 +2444,7 @@
       "puntoRocio": 13.5,
       "nubosidad": 100,
       "visibilidadKm": 34.3,
-      "vientoMedio": 40.8,
+      "vientoMedio": 41.1,
       "rachas": 77.8,
       "presion": 1024.7,
       "uv": {
@@ -2453,7 +2453,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 40.8,
+        "min": 41.1,
         "max": 77.8
       }
     },
@@ -2469,7 +2469,7 @@
       "puntoRocio": 13.1,
       "nubosidad": 100,
       "visibilidadKm": 34.3,
-      "vientoMedio": 38.7,
+      "vientoMedio": 39,
       "rachas": 76,
       "presion": 1025.8,
       "uv": {
@@ -2477,8 +2477,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "N",
-        "min": 38.7,
+        "dir": "NNO",
+        "min": 39,
         "max": 76
       }
     },
@@ -2487,14 +2487,14 @@
       "timestamp": "2026-12-24T21:00",
       "condicion": "Nublado",
       "temp": 20.5,
-      "sensacion": 16.5,
+      "sensacion": 16.3,
       "probLluvia": 2,
       "lluviaMm": 0,
       "humedad": 62,
       "puntoRocio": 12.9,
       "nubosidad": 100,
       "visibilidadKm": 34.3,
-      "vientoMedio": 34.2,
+      "vientoMedio": 35.1,
       "rachas": 70.9,
       "presion": 1026.9,
       "uv": {
@@ -2502,8 +2502,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "N",
-        "min": 34.2,
+        "dir": "NNO",
+        "min": 35.1,
         "max": 70.9
       }
     },
@@ -2519,7 +2519,7 @@
       "puntoRocio": 13,
       "nubosidad": 100,
       "visibilidadKm": 34.3,
-      "vientoMedio": 31.7,
+      "vientoMedio": 31.9,
       "rachas": 62.6,
       "presion": 1027.5,
       "uv": {
@@ -2527,8 +2527,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "N",
-        "min": 31.7,
+        "dir": "NNO",
+        "min": 31.9,
         "max": 62.6
       }
     },
@@ -2544,7 +2544,7 @@
       "puntoRocio": 12.8,
       "nubosidad": 100,
       "visibilidadKm": 34.3,
-      "vientoMedio": 29.3,
+      "vientoMedio": 29.5,
       "rachas": 58,
       "presion": 1027.7,
       "uv": {
@@ -2553,7 +2553,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 29.3,
+        "min": 29.5,
         "max": 58
       }
     },
@@ -2569,7 +2569,7 @@
       "puntoRocio": 13,
       "nubosidad": 100,
       "visibilidadKm": 34.3,
-      "vientoMedio": 28.1,
+      "vientoMedio": 28.4,
       "rachas": 53.6,
       "presion": 1027.7,
       "uv": {
@@ -2578,7 +2578,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 28.1,
+        "min": 28.4,
         "max": 53.6
       }
     },
@@ -2594,7 +2594,7 @@
       "puntoRocio": 13,
       "nubosidad": 100,
       "visibilidadKm": 34.3,
-      "vientoMedio": 27.6,
+      "vientoMedio": 27.7,
       "rachas": 51.8,
       "presion": 1027.6,
       "uv": {
@@ -2603,7 +2603,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 27.6,
+        "min": 27.7,
         "max": 51.8
       }
     },
@@ -2612,14 +2612,14 @@
       "timestamp": "2026-12-25T02:00",
       "condicion": "Nublado",
       "temp": 20.1,
-      "sensacion": 17.1,
+      "sensacion": 17,
       "probLluvia": 4,
       "lluviaMm": 0,
       "humedad": 64,
       "puntoRocio": 13,
       "nubosidad": 100,
       "visibilidadKm": 34.3,
-      "vientoMedio": 27.6,
+      "vientoMedio": 27.7,
       "rachas": 51.8,
       "presion": 1027.3,
       "uv": {
@@ -2628,7 +2628,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 27.6,
+        "min": 27.7,
         "max": 51.8
       }
     },
@@ -2644,7 +2644,7 @@
       "puntoRocio": 13.1,
       "nubosidad": 100,
       "visibilidadKm": 34.3,
-      "vientoMedio": 27.2,
+      "vientoMedio": 27.3,
       "rachas": 51.8,
       "presion": 1027.2,
       "uv": {
@@ -2653,7 +2653,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 27.2,
+        "min": 27.3,
         "max": 51.8
       }
     },
@@ -2669,7 +2669,7 @@
       "puntoRocio": 13.2,
       "nubosidad": 100,
       "visibilidadKm": 27.6,
-      "vientoMedio": 25.8,
+      "vientoMedio": 25.9,
       "rachas": 51.5,
       "presion": 1027.4,
       "uv": {
@@ -2678,7 +2678,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 25.8,
+        "min": 25.9,
         "max": 51.5
       }
     },
@@ -2694,7 +2694,7 @@
       "puntoRocio": 13.3,
       "nubosidad": 100,
       "visibilidadKm": 21,
-      "vientoMedio": 24.1,
+      "vientoMedio": 24.2,
       "rachas": 51.5,
       "presion": 1027.8,
       "uv": {
@@ -2703,7 +2703,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 24.1,
+        "min": 24.2,
         "max": 51.5
       }
     },
@@ -2719,7 +2719,7 @@
       "puntoRocio": 13.4,
       "nubosidad": 100,
       "visibilidadKm": 14.3,
-      "vientoMedio": 22.9,
+      "vientoMedio": 23,
       "rachas": 50.8,
       "presion": 1028.3,
       "uv": {
@@ -2728,7 +2728,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 22.9,
+        "min": 23,
         "max": 50.8
       }
     },
@@ -2744,7 +2744,7 @@
       "puntoRocio": 13.5,
       "nubosidad": 100,
       "visibilidadKm": 14.6,
-      "vientoMedio": 23.1,
+      "vientoMedio": 23.2,
       "rachas": 49.3,
       "presion": 1029.2,
       "uv": {
@@ -2753,7 +2753,7 @@
       "isDay": 1,
       "viento": {
         "dir": "N",
-        "min": 23.1,
+        "min": 23.2,
         "max": 49.3
       }
     },
@@ -2844,7 +2844,7 @@
       "puntoRocio": 13.6,
       "nubosidad": 90,
       "visibilidadKm": 27.9,
-      "vientoMedio": 21.2,
+      "vientoMedio": 21.1,
       "rachas": 46.1,
       "presion": 1030.3,
       "uv": {
@@ -2853,7 +2853,7 @@
       "isDay": 1,
       "viento": {
         "dir": "N",
-        "min": 21.2,
+        "min": 21.1,
         "max": 46.1
       }
     },
@@ -2869,7 +2869,7 @@
       "puntoRocio": 13.6,
       "nubosidad": 87,
       "visibilidadKm": 34.3,
-      "vientoMedio": 19.9,
+      "vientoMedio": 19.8,
       "rachas": 45.4,
       "presion": 1029.7,
       "uv": {
@@ -2878,7 +2878,7 @@
       "isDay": 1,
       "viento": {
         "dir": "N",
-        "min": 19.9,
+        "min": 19.8,
         "max": 45.4
       }
     },
@@ -2944,7 +2944,7 @@
       "puntoRocio": 14,
       "nubosidad": 100,
       "visibilidadKm": 21.1,
-      "vientoMedio": 18.5,
+      "vientoMedio": 18.6,
       "rachas": 39.6,
       "presion": 1027.2,
       "uv": {
@@ -2953,7 +2953,7 @@
       "isDay": 1,
       "viento": {
         "dir": "N",
-        "min": 18.5,
+        "min": 18.6,
         "max": 39.6
       }
     },
@@ -2969,7 +2969,7 @@
       "puntoRocio": 14.2,
       "nubosidad": 99,
       "visibilidadKm": 24.3,
-      "vientoMedio": 16.7,
+      "vientoMedio": 16.8,
       "rachas": 39.2,
       "presion": 1026.8,
       "uv": {
@@ -2978,7 +2978,7 @@
       "isDay": 1,
       "viento": {
         "dir": "N",
-        "min": 16.7,
+        "min": 16.8,
         "max": 39.2
       }
     },
@@ -3062,14 +3062,14 @@
       "timestamp": "2026-12-25T20:00",
       "condicion": "Llovizna ligera",
       "temp": 19.1,
-      "sensacion": 18.8,
+      "sensacion": 18.9,
       "probLluvia": 4,
       "lluviaMm": 0.1,
       "humedad": 79,
       "puntoRocio": 15.4,
       "nubosidad": 93,
       "visibilidadKm": 16.9,
-      "vientoMedio": 14.4,
+      "vientoMedio": 14.2,
       "rachas": 33.8,
       "presion": 1027.9,
       "uv": {
@@ -3078,7 +3078,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 14.4,
+        "min": 14.2,
         "max": 33.8
       }
     },
@@ -3087,14 +3087,14 @@
       "timestamp": "2026-12-25T21:00",
       "condicion": "Llovizna ligera",
       "temp": 18.8,
-      "sensacion": 18.5,
+      "sensacion": 18.6,
       "probLluvia": 4,
       "lluviaMm": 0.1,
       "humedad": 82,
       "puntoRocio": 15.6,
       "nubosidad": 94,
       "visibilidadKm": 9.9,
-      "vientoMedio": 14.8,
+      "vientoMedio": 14.4,
       "rachas": 31.7,
       "presion": 1028.3,
       "uv": {
@@ -3102,8 +3102,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "NNO",
-        "min": 14.8,
+        "dir": "N",
+        "min": 14.4,
         "max": 31.7
       }
     },
@@ -3112,14 +3112,14 @@
       "timestamp": "2026-12-25T22:00",
       "condicion": "Nublado",
       "temp": 18.8,
-      "sensacion": 18.7,
+      "sensacion": 18.8,
       "probLluvia": 3,
       "lluviaMm": 0,
       "humedad": 82,
       "puntoRocio": 15.7,
       "nubosidad": 96,
       "visibilidadKm": 13.5,
-      "vientoMedio": 13.4,
+      "vientoMedio": 12.8,
       "rachas": 30.2,
       "presion": 1028.2,
       "uv": {
@@ -3127,8 +3127,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "NNO",
-        "min": 13.4,
+        "dir": "N",
+        "min": 12.8,
         "max": 30.2
       }
     },
@@ -3137,14 +3137,14 @@
       "timestamp": "2026-12-25T23:00",
       "condicion": "Nublado",
       "temp": 19,
-      "sensacion": 19.2,
+      "sensacion": 19.3,
       "probLluvia": 3,
       "lluviaMm": 0,
       "humedad": 81,
       "puntoRocio": 15.6,
       "nubosidad": 99,
       "visibilidadKm": 17.1,
-      "vientoMedio": 11.2,
+      "vientoMedio": 10.6,
       "rachas": 28.8,
       "presion": 1027.9,
       "uv": {
@@ -3153,7 +3153,7 @@
       "isDay": 0,
       "viento": {
         "dir": "NNO",
-        "min": 11.2,
+        "min": 10.6,
         "max": 28.8
       }
     },
@@ -3169,7 +3169,7 @@
       "puntoRocio": 15.4,
       "nubosidad": 100,
       "visibilidadKm": 20.7,
-      "vientoMedio": 9.6,
+      "vientoMedio": 9.2,
       "rachas": 27,
       "presion": 1027.4,
       "uv": {
@@ -3178,7 +3178,7 @@
       "isDay": 0,
       "viento": {
         "dir": "NO",
-        "min": 9.6,
+        "min": 9.2,
         "max": 27
       }
     },
@@ -3187,14 +3187,14 @@
       "timestamp": "2026-12-26T01:00",
       "condicion": "Nublado",
       "temp": 18.7,
-      "sensacion": 18.9,
+      "sensacion": 19,
       "probLluvia": 2,
       "lluviaMm": 0,
       "humedad": 77,
       "puntoRocio": 14.6,
       "nubosidad": 100,
       "visibilidadKm": 24.1,
-      "vientoMedio": 8.7,
+      "vientoMedio": 8.5,
       "rachas": 23.8,
       "presion": 1026.6,
       "uv": {
@@ -3203,7 +3203,7 @@
       "isDay": 0,
       "viento": {
         "dir": "NO",
-        "min": 8.7,
+        "min": 8.5,
         "max": 23.8
       }
     },
@@ -3237,14 +3237,14 @@
       "timestamp": "2026-12-26T03:00",
       "condicion": "Nublado",
       "temp": 17.9,
-      "sensacion": 17.7,
+      "sensacion": 17.6,
       "probLluvia": 2,
       "lluviaMm": 0,
       "humedad": 73,
       "puntoRocio": 13,
       "nubosidad": 94,
       "visibilidadKm": 30.9,
-      "vientoMedio": 7.7,
+      "vientoMedio": 8.2,
       "rachas": 16.9,
       "presion": 1025,
       "uv": {
@@ -3253,7 +3253,7 @@
       "isDay": 0,
       "viento": {
         "dir": "O",
-        "min": 7.7,
+        "min": 8.2,
         "max": 16.9
       }
     },
@@ -3262,14 +3262,14 @@
       "timestamp": "2026-12-26T04:00",
       "condicion": "Nubes y claros",
       "temp": 17.6,
-      "sensacion": 17.5,
+      "sensacion": 17.3,
       "probLluvia": 1,
       "lluviaMm": 0,
       "humedad": 74,
       "puntoRocio": 13,
       "nubosidad": 75,
       "visibilidadKm": 30.9,
-      "vientoMedio": 6.9,
+      "vientoMedio": 8.3,
       "rachas": 15.1,
       "presion": 1024.7,
       "uv": {
@@ -3278,7 +3278,7 @@
       "isDay": 0,
       "viento": {
         "dir": "O",
-        "min": 6.9,
+        "min": 8.3,
         "max": 15.1
       }
     },
@@ -3287,14 +3287,14 @@
       "timestamp": "2026-12-26T05:00",
       "condicion": "Nubes y claros",
       "temp": 17.4,
-      "sensacion": 17.6,
+      "sensacion": 17.2,
       "probLluvia": 1,
       "lluviaMm": 0,
       "humedad": 77,
       "puntoRocio": 13.3,
       "nubosidad": 50,
       "visibilidadKm": 30.9,
-      "vientoMedio": 5.6,
+      "vientoMedio": 8.5,
       "rachas": 13.7,
       "presion": 1024.7,
       "uv": {
@@ -3303,7 +3303,7 @@
       "isDay": 0,
       "viento": {
         "dir": "O",
-        "min": 5.6,
+        "min": 8.5,
         "max": 13.7
       }
     },
@@ -3312,14 +3312,14 @@
       "timestamp": "2026-12-26T06:00",
       "condicion": "Principalmente despejado",
       "temp": 17.5,
-      "sensacion": 17.9,
+      "sensacion": 17.4,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 77,
       "puntoRocio": 13.5,
       "nubosidad": 33,
       "visibilidadKm": 30.9,
-      "vientoMedio": 4.9,
+      "vientoMedio": 8.5,
       "rachas": 13.3,
       "presion": 1024.9,
       "uv": {
@@ -3328,7 +3328,7 @@
       "isDay": 0,
       "viento": {
         "dir": "O",
-        "min": 4.9,
+        "min": 8.5,
         "max": 13.3
       }
     },
@@ -3337,14 +3337,14 @@
       "timestamp": "2026-12-26T07:00",
       "condicion": "Principalmente despejado",
       "temp": 18.3,
-      "sensacion": 18.5,
+      "sensacion": 18,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 73,
       "puntoRocio": 13.4,
       "nubosidad": 30,
       "visibilidadKm": 32,
-      "vientoMedio": 5.7,
+      "vientoMedio": 9.2,
       "rachas": 13.7,
       "presion": 1025.4,
       "uv": {
@@ -3353,7 +3353,7 @@
       "isDay": 1,
       "viento": {
         "dir": "O",
-        "min": 5.7,
+        "min": 9.2,
         "max": 13.7
       }
     },
@@ -3362,14 +3362,14 @@
       "timestamp": "2026-12-26T08:00",
       "condicion": "Principalmente despejado",
       "temp": 19.4,
-      "sensacion": 19.5,
+      "sensacion": 19,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 67,
       "puntoRocio": 13.2,
       "nubosidad": 34,
       "visibilidadKm": 33.2,
-      "vientoMedio": 6.8,
+      "vientoMedio": 10,
       "rachas": 15.1,
       "presion": 1026.1,
       "uv": {
@@ -3377,8 +3377,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "ONO",
-        "min": 6.8,
+        "dir": "O",
+        "min": 10,
         "max": 15.1
       }
     },
@@ -3387,14 +3387,14 @@
       "timestamp": "2026-12-26T09:00",
       "condicion": "Principalmente despejado",
       "temp": 20.6,
-      "sensacion": 20.7,
+      "sensacion": 20.3,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 63,
       "puntoRocio": 13.4,
       "nubosidad": 39,
       "visibilidadKm": 34.3,
-      "vientoMedio": 6.9,
+      "vientoMedio": 9.5,
       "rachas": 16.6,
       "presion": 1026.4,
       "uv": {
@@ -3403,7 +3403,7 @@
       "isDay": 1,
       "viento": {
         "dir": "ONO",
-        "min": 6.9,
+        "min": 9.5,
         "max": 16.6
       }
     },
@@ -3412,14 +3412,14 @@
       "timestamp": "2026-12-26T10:00",
       "condicion": "Principalmente despejado",
       "temp": 21.9,
-      "sensacion": 22.4,
+      "sensacion": 22.1,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 61,
       "puntoRocio": 14,
       "nubosidad": 46,
       "visibilidadKm": 34.3,
-      "vientoMedio": 5.5,
+      "vientoMedio": 7,
       "rachas": 18,
       "presion": 1026.2,
       "uv": {
@@ -3428,7 +3428,7 @@
       "isDay": 1,
       "viento": {
         "dir": "NO",
-        "min": 5.5,
+        "min": 7,
         "max": 18
       }
     },
@@ -3444,7 +3444,7 @@
       "puntoRocio": 14.9,
       "nubosidad": 54,
       "visibilidadKm": 34.3,
-      "vientoMedio": 6.1,
+      "vientoMedio": 6.2,
       "rachas": 19.8,
       "presion": 1025.6,
       "uv": {
@@ -3453,7 +3453,7 @@
       "isDay": 1,
       "viento": {
         "dir": "N",
-        "min": 6.1,
+        "min": 6.2,
         "max": 19.8
       }
     },
@@ -3487,14 +3487,14 @@
       "timestamp": "2026-12-26T13:00",
       "condicion": "Principalmente despejado",
       "temp": 24.2,
-      "sensacion": 25.7,
+      "sensacion": 25.5,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 62,
       "puntoRocio": 16.4,
       "nubosidad": 41,
       "visibilidadKm": 34,
-      "vientoMedio": 10.6,
+      "vientoMedio": 11.4,
       "rachas": 25.6,
       "presion": 1024,
       "uv": {
@@ -3502,8 +3502,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "NNE",
-        "min": 10.6,
+        "dir": "NE",
+        "min": 11.4,
         "max": 25.6
       }
     },
@@ -3512,14 +3512,14 @@
       "timestamp": "2026-12-26T14:00",
       "condicion": "Principalmente despejado",
       "temp": 23.9,
-      "sensacion": 25.3,
+      "sensacion": 25,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 66,
       "puntoRocio": 17.1,
       "nubosidad": 20,
       "visibilidadKm": 33.7,
-      "vientoMedio": 12.3,
+      "vientoMedio": 13.8,
       "rachas": 29.9,
       "presion": 1022.9,
       "uv": {
@@ -3527,8 +3527,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "NNE",
-        "min": 12.3,
+        "dir": "NE",
+        "min": 13.8,
         "max": 29.9
       }
     },
@@ -3537,14 +3537,14 @@
       "timestamp": "2026-12-26T15:00",
       "condicion": "Despejado",
       "temp": 23.6,
-      "sensacion": 24.4,
+      "sensacion": 24.1,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 69,
       "puntoRocio": 17.5,
       "nubosidad": 5,
       "visibilidadKm": 33.4,
-      "vientoMedio": 13.2,
+      "vientoMedio": 15.2,
       "rachas": 32.8,
       "presion": 1022.2,
       "uv": {
@@ -3552,8 +3552,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "NNE",
-        "min": 13.2,
+        "dir": "NE",
+        "min": 15.2,
         "max": 32.8
       }
     },
@@ -3562,14 +3562,14 @@
       "timestamp": "2026-12-26T16:00",
       "condicion": "Despejado",
       "temp": 23.1,
-      "sensacion": 24,
+      "sensacion": 23.8,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 71,
       "puntoRocio": 17.6,
       "nubosidad": 1,
       "visibilidadKm": 32.5,
-      "vientoMedio": 12.9,
+      "vientoMedio": 14.4,
       "rachas": 33.1,
       "presion": 1022,
       "uv": {
@@ -3577,8 +3577,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "NNE",
-        "min": 12.9,
+        "dir": "NE",
+        "min": 14.4,
         "max": 33.1
       }
     },
@@ -3587,14 +3587,14 @@
       "timestamp": "2026-12-26T17:00",
       "condicion": "Despejado",
       "temp": 22.6,
-      "sensacion": 23.6,
+      "sensacion": 23.5,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 73,
       "puntoRocio": 17.5,
       "nubosidad": 3,
       "visibilidadKm": 31.5,
-      "vientoMedio": 12.1,
+      "vientoMedio": 12.6,
       "rachas": 32,
       "presion": 1022.2,
       "uv": {
@@ -3602,8 +3602,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "NNE",
-        "min": 12.1,
+        "dir": "NE",
+        "min": 12.6,
         "max": 32
       }
     },
@@ -3637,14 +3637,14 @@
       "timestamp": "2026-12-26T19:00",
       "condicion": "Despejado",
       "temp": 22.1,
-      "sensacion": 23.4,
+      "sensacion": 23.3,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 76,
       "puntoRocio": 17.7,
       "nubosidad": 13,
       "visibilidadKm": 30.5,
-      "vientoMedio": 10.5,
+      "vientoMedio": 10.7,
       "rachas": 26.6,
       "presion": 1023.4,
       "uv": {
@@ -3653,7 +3653,7 @@
       "isDay": 0,
       "viento": {
         "dir": "NNE",
-        "min": 10.5,
+        "min": 10.7,
         "max": 26.6
       }
     },
@@ -3662,14 +3662,14 @@
       "timestamp": "2026-12-26T20:00",
       "condicion": "Principalmente despejado",
       "temp": 22.2,
-      "sensacion": 23.6,
+      "sensacion": 23.5,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 77,
       "puntoRocio": 17.9,
       "nubosidad": 21,
       "visibilidadKm": 30.6,
-      "vientoMedio": 10,
+      "vientoMedio": 10.6,
       "rachas": 23,
       "presion": 1024.4,
       "uv": {
@@ -3678,7 +3678,7 @@
       "isDay": 0,
       "viento": {
         "dir": "NNE",
-        "min": 10,
+        "min": 10.6,
         "max": 23
       }
     },
@@ -3687,14 +3687,14 @@
       "timestamp": "2026-12-26T21:00",
       "condicion": "Principalmente despejado",
       "temp": 22.1,
-      "sensacion": 23.7,
+      "sensacion": 23.6,
       "probLluvia": 0,
       "lluviaMm": 0,
       "humedad": 78,
       "puntoRocio": 18.1,
       "nubosidad": 33,
       "visibilidadKm": 30.6,
-      "vientoMedio": 9.7,
+      "vientoMedio": 10,
       "rachas": 19.8,
       "presion": 1025.1,
       "uv": {
@@ -3702,8 +3702,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "N",
-        "min": 9.7,
+        "dir": "NNE",
+        "min": 10,
         "max": 19.8
       }
     },
@@ -3712,14 +3712,14 @@
       "timestamp": "2026-12-26T22:00",
       "condicion": "Nubes y claros",
       "temp": 21.8,
-      "sensacion": 23.5,
+      "sensacion": 23.4,
       "probLluvia": 2,
       "lluviaMm": 0,
       "humedad": 81,
       "puntoRocio": 18.3,
       "nubosidad": 55,
       "visibilidadKm": 24,
-      "vientoMedio": 9.4,
+      "vientoMedio": 9.5,
       "rachas": 18,
       "presion": 1025.3,
       "uv": {
@@ -3728,7 +3728,7 @@
       "isDay": 0,
       "viento": {
         "dir": "N",
-        "min": 9.4,
+        "min": 9.5,
         "max": 18
       }
     },
@@ -3737,14 +3737,14 @@
       "timestamp": "2026-12-26T23:00",
       "condicion": "Nublado",
       "temp": 21.4,
-      "sensacion": 23.1,
+      "sensacion": 22.8,
       "probLluvia": 4,
       "lluviaMm": 0,
       "humedad": 84,
       "puntoRocio": 18.5,
       "nubosidad": 83,
       "visibilidadKm": 17.4,
-      "vientoMedio": 9.5,
+      "vientoMedio": 11.5,
       "rachas": 17.3,
       "presion": 1025.3,
       "uv": {
@@ -3752,8 +3752,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "NNO",
-        "min": 9.5,
+        "dir": "NO",
+        "min": 11.5,
         "max": 17.3
       }
     },
@@ -3762,14 +3762,14 @@
       "timestamp": "2026-12-27T00:00",
       "condicion": "Nublado",
       "temp": 21.1,
-      "sensacion": 22.8,
+      "sensacion": 22.2,
       "probLluvia": 6,
       "lluviaMm": 0,
       "humedad": 86,
       "puntoRocio": 18.6,
       "nubosidad": 100,
       "visibilidadKm": 10.8,
-      "vientoMedio": 9.9,
+      "vientoMedio": 14.1,
       "rachas": 17.3,
       "presion": 1025,
       "uv": {
@@ -3777,8 +3777,8 @@
       },
       "isDay": 0,
       "viento": {
-        "dir": "NNO",
-        "min": 9.9,
+        "dir": "NO",
+        "min": 14.1,
         "max": 17.3
       }
     },
@@ -3787,14 +3787,14 @@
       "timestamp": "2026-12-27T01:00",
       "condicion": "Nublado",
       "temp": 21.1,
-      "sensacion": 22.7,
+      "sensacion": 22.1,
       "probLluvia": 8,
       "lluviaMm": 0,
       "humedad": 85,
       "puntoRocio": 18.5,
       "nubosidad": 99,
       "visibilidadKm": 16.2,
-      "vientoMedio": 10.9,
+      "vientoMedio": 14.9,
       "rachas": 18.7,
       "presion": 1024.4,
       "uv": {
@@ -3803,7 +3803,7 @@
       "isDay": 0,
       "viento": {
         "dir": "NO",
-        "min": 10.9,
+        "min": 14.9,
         "max": 18.7
       }
     },
@@ -3812,14 +3812,14 @@
       "timestamp": "2026-12-27T02:00",
       "condicion": "Nublado",
       "temp": 21.3,
-      "sensacion": 22.6,
+      "sensacion": 22.2,
       "probLluvia": 9,
       "lluviaMm": 0,
       "humedad": 83,
       "puntoRocio": 18.3,
       "nubosidad": 87,
       "visibilidadKm": 21.5,
-      "vientoMedio": 11.9,
+      "vientoMedio": 14.7,
       "rachas": 21.2,
       "presion": 1023.6,
       "uv": {
@@ -3828,7 +3828,7 @@
       "isDay": 0,
       "viento": {
         "dir": "NO",
-        "min": 11.9,
+        "min": 14.7,
         "max": 21.2
       }
     },
@@ -3837,14 +3837,14 @@
       "timestamp": "2026-12-27T03:00",
       "condicion": "Nubes y claros",
       "temp": 21.5,
-      "sensacion": 22.5,
+      "sensacion": 22.3,
       "probLluvia": 10,
       "lluviaMm": 0,
       "humedad": 81,
       "puntoRocio": 18.1,
       "nubosidad": 79,
       "visibilidadKm": 26.8,
-      "vientoMedio": 12.9,
+      "vientoMedio": 14.3,
       "rachas": 23.4,
       "presion": 1023.1,
       "uv": {
@@ -3853,7 +3853,7 @@
       "isDay": 0,
       "viento": {
         "dir": "NO",
-        "min": 12.9,
+        "min": 14.3,
         "max": 23.4
       }
     },
@@ -3862,14 +3862,14 @@
       "timestamp": "2026-12-27T04:00",
       "condicion": "Llovizna ligera",
       "temp": 21.3,
-      "sensacion": 22.3,
+      "sensacion": 22.1,
       "probLluvia": 11,
       "lluviaMm": 0.1,
       "humedad": 83,
       "puntoRocio": 18.3,
       "nubosidad": 91,
       "visibilidadKm": 20.5,
-      "vientoMedio": 13.7,
+      "vientoMedio": 15,
       "rachas": 23,
       "presion": 1024.1,
       "uv": {
@@ -3878,7 +3878,7 @@
       "isDay": 0,
       "viento": {
         "dir": "NNO",
-        "min": 13.7,
+        "min": 15,
         "max": 23
       }
     },
@@ -3887,14 +3887,14 @@
       "timestamp": "2026-12-27T05:00",
       "condicion": "Llovizna ligera",
       "temp": 21.4,
-      "sensacion": 22.3,
+      "sensacion": 22.2,
       "probLluvia": 11,
       "lluviaMm": 0.1,
       "humedad": 82,
       "puntoRocio": 18.2,
       "nubosidad": 86,
       "visibilidadKm": 14.1,
-      "vientoMedio": 14.8,
+      "vientoMedio": 14.9,
       "rachas": 25.6,
       "presion": 1023.8,
       "uv": {
@@ -3903,7 +3903,7 @@
       "isDay": 0,
       "viento": {
         "dir": "NNO",
-        "min": 14.8,
+        "min": 14.9,
         "max": 25.6
       }
     },
@@ -3912,14 +3912,14 @@
       "timestamp": "2026-12-27T06:00",
       "condicion": "Llovizna ligera",
       "temp": 21.6,
-      "sensacion": 22.2,
+      "sensacion": 22.3,
       "probLluvia": 12,
       "lluviaMm": 0.1,
       "humedad": 80,
       "puntoRocio": 18.1,
       "nubosidad": 84,
       "visibilidadKm": 7.7,
-      "vientoMedio": 15.8,
+      "vientoMedio": 15.4,
       "rachas": 27.7,
       "presion": 1023.7,
       "uv": {
@@ -3928,7 +3928,7 @@
       "isDay": 0,
       "viento": {
         "dir": "NNO",
-        "min": 15.8,
+        "min": 15.4,
         "max": 27.7
       }
     },
@@ -3937,14 +3937,14 @@
       "timestamp": "2026-12-27T07:00",
       "condicion": "Llovizna ligera",
       "temp": 21.8,
-      "sensacion": 22.2,
+      "sensacion": 22.3,
       "probLluvia": 14,
       "lluviaMm": 0.2,
       "humedad": 79,
       "puntoRocio": 18,
       "nubosidad": 85,
       "visibilidadKm": 12.1,
-      "vientoMedio": 16.8,
+      "vientoMedio": 16.4,
       "rachas": 29.9,
       "presion": 1023.8,
       "uv": {
@@ -3953,7 +3953,7 @@
       "isDay": 1,
       "viento": {
         "dir": "NNO",
-        "min": 16.8,
+        "min": 16.4,
         "max": 29.9
       }
     },
@@ -3969,7 +3969,7 @@
       "puntoRocio": 17.9,
       "nubosidad": 88,
       "visibilidadKm": 16.6,
-      "vientoMedio": 17.9,
+      "vientoMedio": 17.7,
       "rachas": 32.4,
       "presion": 1024,
       "uv": {
@@ -3978,7 +3978,7 @@
       "isDay": 1,
       "viento": {
         "dir": "NNO",
-        "min": 17.9,
+        "min": 17.7,
         "max": 32.4
       }
     },
@@ -3987,14 +3987,14 @@
       "timestamp": "2026-12-27T09:00",
       "condicion": "Llovizna ligera",
       "temp": 22.4,
-      "sensacion": 22.4,
+      "sensacion": 22.5,
       "probLluvia": 18,
       "lluviaMm": 0.2,
       "humedad": 75,
       "puntoRocio": 17.8,
       "nubosidad": 92,
       "visibilidadKm": 21,
-      "vientoMedio": 18.7,
+      "vientoMedio": 18.6,
       "rachas": 35.3,
       "presion": 1024.3,
       "uv": {
@@ -4003,7 +4003,7 @@
       "isDay": 1,
       "viento": {
         "dir": "NNO",
-        "min": 18.7,
+        "min": 18.6,
         "max": 35.3
       }
     },
@@ -4019,7 +4019,7 @@
       "puntoRocio": 17.7,
       "nubosidad": 96,
       "visibilidadKm": 25.5,
-      "vientoMedio": 19.8,
+      "vientoMedio": 19.3,
       "rachas": 37.8,
       "presion": 1024.6,
       "uv": {
@@ -4027,8 +4027,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "NNO",
-        "min": 19.8,
+        "dir": "N",
+        "min": 19.3,
         "max": 37.8
       }
     },
@@ -4037,14 +4037,14 @@
       "timestamp": "2026-12-27T11:00",
       "condicion": "Llovizna ligera",
       "temp": 22.9,
-      "sensacion": 22.6,
+      "sensacion": 22.7,
       "probLluvia": 21,
       "lluviaMm": 0.2,
       "humedad": 72,
       "puntoRocio": 17.6,
       "nubosidad": 99,
       "visibilidadKm": 29.9,
-      "vientoMedio": 20.8,
+      "vientoMedio": 20.2,
       "rachas": 40.3,
       "presion": 1024.7,
       "uv": {
@@ -4052,8 +4052,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "NNO",
-        "min": 20.8,
+        "dir": "N",
+        "min": 20.2,
         "max": 40.3
       }
     },
@@ -4062,14 +4062,14 @@
       "timestamp": "2026-12-27T12:00",
       "condicion": "Llovizna ligera",
       "temp": 23,
-      "sensacion": 22.6,
+      "sensacion": 22.7,
       "probLluvia": 22,
       "lluviaMm": 0.2,
       "humedad": 71,
       "puntoRocio": 17.6,
       "nubosidad": 100,
       "visibilidadKm": 34.4,
-      "vientoMedio": 21.6,
+      "vientoMedio": 21.1,
       "rachas": 42.1,
       "presion": 1024.7,
       "uv": {
@@ -4077,8 +4077,8 @@
       },
       "isDay": 1,
       "viento": {
-        "dir": "NNO",
-        "min": 21.6,
+        "dir": "N",
+        "min": 21.1,
         "max": 42.1
       }
     },
@@ -4378,7 +4378,7 @@
   },
   "climaMes": null,
   "resumen": {
-    "hoy": "En Veracruz: nubes y claros, 24°C; sensación térmica de 27°C. Viento N a 7 km/h, con rachas de 14 km/h."
+    "hoy": "En Veracruz: principalmente despejado, 24°C; sensación térmica de 27°C. Viento N a 8 km/h, con rachas de 14 km/h."
   },
   "luna": [],
   "ciudades": []
