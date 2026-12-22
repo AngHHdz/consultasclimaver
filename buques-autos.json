@@ -1,8 +1,8 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-22T00:00:49.759Z",
-  "actualizado": "2026-12-22T00:00:49.759Z",
+  "consultado": "2026-12-22T00:10:37.973Z",
+  "actualizado": "2026-12-22T00:10:37.973Z",
   "disponible": true,
   "total": 3,
   "totalBuquesAtracados": 32,
@@ -84,11 +84,11 @@
       "fecha": "12/12/2026 20:59"
     },
     {
-      "buque": "SAAM RARAMURI",
+      "buque": "SAAM HUASTECA",
       "muelle": "4 E",
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
-      "fecha": "19/11/2026 13:36"
+      "fecha": "21/12/2026 18:00"
     },
     {
       "buque": "SAAM ZAPOTECA",
@@ -96,6 +96,13 @@
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
       "fecha": "13/11/2026 13:10"
+    },
+    {
+      "buque": "SAAM RARAMURI",
+      "muelle": "4 E",
+      "carga": "15",
+      "descripcionCarga": "ABANDERAMIENTO",
+      "fecha": "19/11/2026 13:36"
     },
     {
       "buque": "OCEAN PEARL",
@@ -175,13 +182,6 @@
       "fecha": "09/11/2026 15:42"
     },
     {
-      "buque": "DON PEDRO",
-      "muelle": "2 ESTE",
-      "carga": "36",
-      "descripcionCarga": "REMOLCADOR",
-      "fecha": "09/11/2026 15:41"
-    },
-    {
       "buque": "TOMY",
       "muelle": "2 ESTE",
       "carga": "48",
@@ -194,6 +194,13 @@
       "carga": "48",
       "descripcionCarga": "PRESTADOR DE SERVICIO DE REMOL",
       "fecha": "09/11/2026 15:42"
+    },
+    {
+      "buque": "DON PEDRO",
+      "muelle": "2 ESTE",
+      "carga": "36",
+      "descripcionCarga": "REMOLCADOR",
+      "fecha": "09/11/2026 15:41"
     },
     {
       "buque": "MARTY J.",
@@ -224,11 +231,11 @@
       "fecha": "11/12/2026 17:54"
     },
     {
-      "buque": "SAAM HUASTECA",
+      "buque": "NALUHU",
       "muelle": "16 BAHIA NORTE",
-      "carga": "15",
-      "descripcionCarga": "ABANDERAMIENTO",
-      "fecha": "08/10/2026 10:00"
+      "carga": "1",
+      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
+      "fecha": "16/12/2026 15:21"
     },
     {
       "buque": "SAAM KANAN",
@@ -236,13 +243,6 @@
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
       "fecha": "21/09/2026 9:55"
-    },
-    {
-      "buque": "NALUHU",
-      "muelle": "16 BAHIA NORTE",
-      "carga": "1",
-      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
-      "fecha": "16/12/2026 15:21"
     },
     {
       "buque": "MSC MARTA",
