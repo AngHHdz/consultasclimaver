@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-22T19:30:41.972Z",
-  "actualizado": "2026-12-22T19:30:41.972Z",
+  "consultado": "2026-12-22T19:40:41.448Z",
+  "actualizado": "2026-12-22T19:40:41.448Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 28,
+  "totalBuquesAtracados": 30,
   "buques": [
     {
       "viaje": "261767",
@@ -41,9 +41,9 @@
   "cargas": {
     "AUTOMOVILES": 2,
     "CARGA GENERAL": 2,
-    "ABANDERAMIENTO": 3,
+    "ABANDERAMIENTO": 4,
     "CONTENEDORES CONVENCIONAL": 1,
-    "GRANEL AGRICOLA CONVENCIONAL": 3,
+    "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
     "REPARACION BUQUE": 3,
@@ -76,6 +76,13 @@
       "fecha": "21/12/2026 18:00"
     },
     {
+      "buque": "SAAM KANAN",
+      "muelle": "4 E",
+      "carga": "15",
+      "descripcionCarga": "ABANDERAMIENTO",
+      "fecha": "22/12/2026 13:30"
+    },
+    {
       "buque": "SAAM ZAPOTECA",
       "muelle": "4 E",
       "carga": "15",
@@ -95,6 +102,13 @@
       "carga": "19",
       "descripcionCarga": "CONTENEDORES CONVENCIONAL",
       "fecha": "22/12/2026 8:35"
+    },
+    {
+      "buque": "QI XIAN LING",
+      "muelle": "4 SP",
+      "carga": "1",
+      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
+      "fecha": "22/12/2026 13:20"
     },
     {
       "buque": "NAVIOS CELESTIA",
