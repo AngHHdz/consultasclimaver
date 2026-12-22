@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-22T23:20:40.731Z",
-  "actualizado": "2026-12-22T23:20:40.731Z",
+  "consultado": "2026-12-22T23:27:20.291Z",
+  "actualizado": "2026-12-22T23:27:20.291Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 30,
+  "totalBuquesAtracados": 31,
   "buques": [
     {
       "viaje": "261767",
@@ -43,7 +43,7 @@
     "CARGA GENERAL": 3,
     "ABANDERAMIENTO": 4,
     "CONTENEDORES CONVENCIONAL": 1,
-    "GRANEL AGRICOLA CONVENCIONAL": 4,
+    "GRANEL AGRICOLA CONVENCIONAL": 5,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
     "REPARACION BUQUE": 3,
@@ -235,6 +235,13 @@
       "carga": "20",
       "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
       "fecha": "22/12/2026 1:42"
+    },
+    {
+      "buque": "CAPE",
+      "muelle": "9 NORTE",
+      "carga": "1",
+      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
+      "fecha": "22/12/2026 16:50"
     },
     {
       "buque": "LMZ VEGA",
