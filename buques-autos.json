@@ -1,32 +1,15 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-23T20:40:39.357Z",
-  "actualizado": "2026-12-23T20:40:39.357Z",
+  "consultado": "2026-12-23T20:50:40.577Z",
+  "actualizado": "2026-12-23T20:50:40.577Z",
   "disponible": true,
-  "total": 1,
-  "totalBuquesAtracados": 24,
-  "buques": [
-    {
-      "viaje": "261871",
-      "buque": "HOEGH TRIGGER",
-      "muelle": "6 N",
-      "agencia": "TIERRAMARAIRE",
-      "fecha": "21/12/2026 19:45",
-      "maniobrista": "SSA",
-      "descripcionCarga": "AUTOMOVILES",
-      "eta": "22/12/2026 05:00",
-      "etf": "23/12/2026 05:00",
-      "eslora": "199.9",
-      "calado": "7.5",
-      "imo": "9684988",
-      "nidBuque": "10637"
-    }
-  ],
+  "total": 0,
+  "totalBuquesAtracados": 23,
+  "buques": [],
   "cargas": {
     "CARGA GENERAL": 3,
     "ABANDERAMIENTO": 4,
-    "AUTOMOVILES": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 3,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
