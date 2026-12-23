@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-23T11:40:35.265Z",
-  "actualizado": "2026-12-23T11:40:35.265Z",
+  "consultado": "2026-12-23T11:50:37.659Z",
+  "actualizado": "2026-12-23T11:50:37.659Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 28,
+  "totalBuquesAtracados": 27,
   "buques": [
     {
       "viaje": "261871",
@@ -34,8 +34,7 @@
     "COMBUSTIBLE (FLUIDO)": 1,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "GRANEL AGRICOLA ESPECIALIZADO": 2,
-    "CONTENEDORES ESPECIALIZADA": 1
+    "GRANEL AGRICOLA ESPECIALIZADO": 2
   },
   "otros": [
     {
@@ -205,13 +204,6 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "16/12/2026 15:21"
-    },
-    {
-      "buque": "ADAMS",
-      "muelle": "14 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "22/12/2026 1:42"
     },
     {
       "buque": "CAPE",
