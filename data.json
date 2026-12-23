@@ -1,8 +1,8 @@
 {
   "fuente": "Open-Meteo",
   "fuenteUrl": "https://open-meteo.com/",
-  "actualizado": "2026-12-23T10:10:26.536Z",
-  "consultado": "2026-12-23T10:10:26.536Z",
+  "actualizado": "2026-12-23T10:20:26.031Z",
+  "consultado": "2026-12-23T10:20:26.031Z",
   "ubicacion": "Veracruz, Veracruz, México",
   "coordenadas": {
     "latitud": 19.2,
@@ -11,19 +11,19 @@
   "zonaHoraria": "America/Mexico_City",
   "unidades": "°C · km/h · mm",
   "actual": {
-    "hora": "04:00",
-    "observacion": "2026-12-23T04:00",
+    "hora": "04:15",
+    "observacion": "2026-12-23T04:15",
     "condicion": "Niebla",
-    "temp": 22.4,
-    "sensacion": 26.6,
+    "temp": 22.3,
+    "sensacion": 26.5,
     "humedad": 97,
     "presion": 1003.4,
     "viento": {
-      "dir": "O",
+      "dir": "OSO",
       "min": 4.6,
-      "max": 9
+      "max": 8.6
     },
-    "rachas": 9,
+    "rachas": 8.6,
     "codigo": 45,
     "isDay": 0,
     "precipitacion": 0
@@ -4368,17 +4368,17 @@
     "restante": null
   },
   "aire": {
-    "indice": 45,
+    "indice": 44,
     "nivel": "Moderado",
     "escala": "European AQI",
-    "pm10": 30.2,
-    "pm25": 22.9,
-    "ozono": 61,
-    "dioxidoNitrogeno": 12.3
+    "pm10": 28.9,
+    "pm25": 22,
+    "ozono": 54,
+    "dioxidoNitrogeno": 12.5
   },
   "climaMes": null,
   "resumen": {
-    "hoy": "En Veracruz: niebla, 22°C; sensación térmica de 27°C. Viento O a 5 km/h, con rachas de 9 km/h."
+    "hoy": "En Veracruz: niebla, 22°C; sensación térmica de 27°C. Viento OSO a 5 km/h, con rachas de 9 km/h."
   },
   "luna": [],
   "ciudades": []
