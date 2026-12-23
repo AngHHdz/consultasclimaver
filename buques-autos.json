@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-23T19:10:39.672Z",
-  "actualizado": "2026-12-23T19:10:39.672Z",
+  "consultado": "2026-12-23T19:20:48.938Z",
+  "actualizado": "2026-12-23T19:20:48.938Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 25,
+  "totalBuquesAtracados": 24,
   "buques": [
     {
       "viaje": "261871",
@@ -27,7 +27,7 @@
     "CARGA GENERAL": 3,
     "ABANDERAMIENTO": 4,
     "AUTOMOVILES": 1,
-    "GRANEL AGRICOLA CONVENCIONAL": 4,
+    "GRANEL AGRICOLA CONVENCIONAL": 3,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
     "REPARACION BUQUE": 3,
@@ -182,13 +182,6 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "09/12/2026 18:18"
-    },
-    {
-      "buque": "DESERT GRACE",
-      "muelle": "5 N",
-      "carga": "1",
-      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
-      "fecha": "11/12/2026 17:54"
     },
     {
       "buque": "CAPE",
