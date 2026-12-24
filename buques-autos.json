@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-24T00:00:41.201Z",
-  "actualizado": "2026-12-24T00:00:41.201Z",
+  "consultado": "2026-12-24T00:10:39.895Z",
+  "actualizado": "2026-12-24T00:10:39.895Z",
   "disponible": true,
-  "total": 1,
-  "totalBuquesAtracados": 24,
+  "total": 2,
+  "totalBuquesAtracados": 26,
   "buques": [
     {
       "viaje": "261899",
@@ -21,13 +21,28 @@
       "calado": "7.9",
       "imo": "9941790",
       "nidBuque": "13467"
+    },
+    {
+      "viaje": "261766",
+      "buque": "MICHIGAN HIGHWA",
+      "muelle": "7 E",
+      "agencia": "ROVESA",
+      "fecha": "23/12/2026 17:30",
+      "maniobrista": "CICE/CICE,SSA",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "23/12/2026 17:00",
+      "etf": "24/12/2026 17:00",
+      "eslora": "199.94",
+      "calado": "8.25",
+      "imo": "9339832",
+      "nidBuque": "7140"
     }
   ],
   "cargas": {
     "CARGA GENERAL": 3,
     "ABANDERAMIENTO": 4,
-    "AUTOMOVILES": 1,
-    "GRANEL AGRICOLA CONVENCIONAL": 3,
+    "AUTOMOVILES": 2,
+    "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
     "REPARACION BUQUE": 3,
@@ -182,6 +197,13 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "09/12/2026 18:18"
+    },
+    {
+      "buque": "MARIBELLA",
+      "muelle": "5 N",
+      "carga": "1",
+      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
+      "fecha": "23/12/2026 16:57"
     },
     {
       "buque": "CAPE",
