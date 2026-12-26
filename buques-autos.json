@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-26T19:20:37.397Z",
-  "actualizado": "2026-12-26T19:20:37.397Z",
+  "consultado": "2026-12-26T19:30:38.348Z",
+  "actualizado": "2026-12-26T19:30:38.348Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 35,
+  "totalBuquesAtracados": 34,
   "buques": [
     {
       "viaje": "261894",
@@ -60,7 +60,7 @@
     "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
-    "(sin descripción)": 3,
+    "(sin descripción)": 2,
     "REPARACION BUQUE": 3,
     "COMBUSTIBLE (FLUIDO)": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
@@ -152,13 +152,6 @@
       "carga": "44",
       "descripcionCarga": "TRAE A LA BARCAZA",
       "fecha": "16/08/2025 8:30"
-    },
-    {
-      "buque": "CLEAN ENERGY",
-      "muelle": "DIQUE N? 2 NORTE",
-      "carga": "6",
-      "descripcionCarga": "",
-      "fecha": "09/12/2026 10:09"
     },
     {
       "buque": "CREST BAZAN 1",
