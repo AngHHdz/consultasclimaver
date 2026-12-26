@@ -1,27 +1,12 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-26T20:20:38.031Z",
-  "actualizado": "2026-12-26T20:20:38.031Z",
+  "consultado": "2026-12-26T20:30:39.614Z",
+  "actualizado": "2026-12-26T20:30:39.614Z",
   "disponible": true,
-  "total": 3,
-  "totalBuquesAtracados": 34,
+  "total": 2,
+  "totalBuquesAtracados": 33,
   "buques": [
-    {
-      "viaje": "261894",
-      "buque": "RCC AMERICA",
-      "muelle": "1 N",
-      "agencia": "TIERRAMARAIRE",
-      "fecha": "25/12/2026 18:46",
-      "maniobrista": "CPV",
-      "descripcionCarga": "AUTOMOVILES",
-      "eta": "23/12/2026 11:43",
-      "etf": "27/12/2026 10:00",
-      "eslora": "199.81",
-      "calado": "6.4",
-      "imo": "9277802",
-      "nidBuque": "12052"
-    },
     {
       "viaje": "261867",
       "buque": "HOEGH YOKOHAMA",
@@ -54,9 +39,9 @@
     }
   ],
   "cargas": {
-    "AUTOMOVILES": 3,
     "CARGA GENERAL": 4,
     "ABANDERAMIENTO": 4,
+    "AUTOMOVILES": 2,
     "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
