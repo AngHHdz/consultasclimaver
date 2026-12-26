@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-26T16:51:00.444Z",
-  "actualizado": "2026-12-26T16:51:00.444Z",
+  "consultado": "2026-12-26T17:00:41.656Z",
+  "actualizado": "2026-12-26T17:00:41.656Z",
   "disponible": true,
-  "total": 3,
-  "totalBuquesAtracados": 33,
+  "total": 2,
+  "totalBuquesAtracados": 32,
   "buques": [
     {
       "viaje": "261894",
@@ -21,21 +21,6 @@
       "calado": "6.4",
       "imo": "9277802",
       "nidBuque": "12052"
-    },
-    {
-      "viaje": "261899",
-      "buque": "WOLFSBURG",
-      "muelle": "6 N",
-      "agencia": "MERITUS",
-      "fecha": "23/12/2026 15:46",
-      "maniobrista": "SSA/SSA",
-      "descripcionCarga": "AUTOMOVILES",
-      "eta": "18/12/2026 17:00",
-      "etf": "24/12/2026 10:00",
-      "eslora": "199.9",
-      "calado": "7.9",
-      "imo": "9941790",
-      "nidBuque": "13467"
     },
     {
       "viaje": "261766",
@@ -54,7 +39,7 @@
     }
   ],
   "cargas": {
-    "AUTOMOVILES": 3,
+    "AUTOMOVILES": 2,
     "CARGA GENERAL": 4,
     "ABANDERAMIENTO": 4,
     "LIQUIDOS": 1,
