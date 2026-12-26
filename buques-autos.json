@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-26T18:50:39.661Z",
-  "actualizado": "2026-12-26T18:50:39.661Z",
+  "consultado": "2026-12-26T19:00:58.987Z",
+  "actualizado": "2026-12-26T19:00:58.987Z",
   "disponible": true,
-  "total": 2,
-  "totalBuquesAtracados": 33,
+  "total": 3,
+  "totalBuquesAtracados": 35,
   "buques": [
     {
       "viaje": "261894",
@@ -21,6 +21,21 @@
       "calado": "6.4",
       "imo": "9277802",
       "nidBuque": "12052"
+    },
+    {
+      "viaje": "261867",
+      "buque": "HOEGH YOKOHAMA",
+      "muelle": "6 N",
+      "agencia": "TIERRAMARAIRE",
+      "fecha": "26/12/2026 12:33",
+      "maniobrista": "SSA/CICE",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "25/12/2026 08:00",
+      "etf": "26/12/2026 08:00",
+      "eslora": "179.9",
+      "calado": "7.1",
+      "imo": "9185451",
+      "nidBuque": "10438"
     },
     {
       "viaje": "261766",
@@ -39,7 +54,7 @@
     }
   ],
   "cargas": {
-    "AUTOMOVILES": 2,
+    "AUTOMOVILES": 3,
     "CARGA GENERAL": 4,
     "ABANDERAMIENTO": 4,
     "LIQUIDOS": 1,
@@ -47,7 +62,7 @@
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
     "REPARACION BUQUE": 3,
-    "COMBUSTIBLE (FLUIDO)": 2,
+    "COMBUSTIBLE (FLUIDO)": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 3,
@@ -214,6 +229,13 @@
       "carga": "28",
       "descripcionCarga": "REPARACION BUQUE",
       "fecha": "01/12/2026 12:10"
+    },
+    {
+      "buque": "MONT BLANC I",
+      "muelle": "PEMEX PTE",
+      "carga": "35",
+      "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
+      "fecha": "26/12/2026 12:34"
     },
     {
       "buque": "CAPE GULL",
