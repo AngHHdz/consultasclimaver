@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-26T08:00:47.279Z",
-  "actualizado": "2026-12-26T08:00:47.279Z",
+  "consultado": "2026-12-26T08:10:39.817Z",
+  "actualizado": "2026-12-26T08:10:39.817Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 30,
+  "totalBuquesAtracados": 32,
   "buques": [
     {
       "viaje": "261894",
@@ -55,7 +55,7 @@
   ],
   "cargas": {
     "AUTOMOVILES": 3,
-    "CARGA GENERAL": 3,
+    "CARGA GENERAL": 4,
     "ABANDERAMIENTO": 4,
     "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
@@ -64,7 +64,8 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 3,
-    "CONTENEDORES ESPECIALIZADA": 2
+    "CONTENEDORES ESPECIALIZADA": 2,
+    "COMBUSTIBLE (FLUIDO)": 1
   },
   "otros": [
     {
@@ -122,6 +123,13 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "22/12/2026 13:20"
+    },
+    {
+      "buque": "BBC KHERSON",
+      "muelle": "4 SR",
+      "carga": "14",
+      "descripcionCarga": "CARGA GENERAL",
+      "fecha": "26/12/2026 1:52"
     },
     {
       "buque": "NAVIOS CELESTIA",
@@ -255,6 +263,13 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "28/11/2026 23:55"
+    },
+    {
+      "buque": "LARGO CALIFORNI",
+      "muelle": "10 BAHIA NORTE",
+      "carga": "35",
+      "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
+      "fecha": "26/12/2026 1:08"
     }
   ]
 }
