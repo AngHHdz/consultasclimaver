@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-26T13:00:45.455Z",
-  "actualizado": "2026-12-26T13:00:45.455Z",
+  "consultado": "2026-12-26T13:10:36.828Z",
+  "actualizado": "2026-12-26T13:10:36.828Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 32,
+  "totalBuquesAtracados": 33,
   "buques": [
     {
       "viaje": "261894",
@@ -57,6 +57,7 @@
     "AUTOMOVILES": 3,
     "CARGA GENERAL": 4,
     "ABANDERAMIENTO": 4,
+    "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 3,
@@ -116,6 +117,13 @@
       "carga": "14",
       "descripcionCarga": "CARGA GENERAL",
       "fecha": "22/12/2026 16:35"
+    },
+    {
+      "buque": "SCOT DRESDEN",
+      "muelle": "CEM",
+      "carga": "13",
+      "descripcionCarga": "LIQUIDOS",
+      "fecha": "26/12/2026 6:27"
     },
     {
       "buque": "QI XIAN LING",
