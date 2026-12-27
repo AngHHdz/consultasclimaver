@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-27T06:00:53.597Z",
-  "actualizado": "2026-12-27T06:00:53.597Z",
+  "consultado": "2026-12-27T06:10:41.455Z",
+  "actualizado": "2026-12-27T06:10:41.455Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 33,
+  "totalBuquesAtracados": 32,
   "buques": [
     {
       "viaje": "261867",
@@ -47,7 +47,7 @@
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 2,
     "REPARACION BUQUE": 3,
-    "COMBUSTIBLE (FLUIDO)": 3,
+    "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 3,
@@ -263,13 +263,6 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "28/11/2026 23:55"
-    },
-    {
-      "buque": "LARGO CALIFORNI",
-      "muelle": "10 BAHIA NORTE",
-      "carga": "35",
-      "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
-      "fecha": "26/12/2026 1:08"
     }
   ]
 }
