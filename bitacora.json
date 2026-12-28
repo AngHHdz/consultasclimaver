@@ -1,10 +1,10 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/bitacoraBahiaPublica.aspx",
-  "actualizado": "2026-12-28T10:00:30.786Z",
-  "consultado": "2026-12-28T10:00:30.786Z",
+  "actualizado": "2026-12-28T10:10:24.643Z",
+  "consultado": "2026-12-28T10:10:24.643Z",
   "disponible": true,
   "obsoleta": false,
-  "totalRegistros": 116,
+  "totalRegistros": 118,
   "bahiaNorte": [
     {
       "folio": "3367",
@@ -79,6 +79,20 @@
   ],
   "bahiaSur": [
     {
+      "folio": "3369",
+      "fecha": "28/12/2026",
+      "hora": "04:00",
+      "evento": "APERTURA DEL PUERTO A LA NAVEGACION MENOR",
+      "motivo": "N/A"
+    },
+    {
+      "folio": "3368",
+      "fecha": "28/12/2026",
+      "hora": "04:00",
+      "evento": "APERTURA DEL PUERTO A LA NAVEGACION MAYOR",
+      "motivo": "N/A"
+    },
+    {
       "folio": "3365",
       "fecha": "27/12/2026",
       "hora": "04:00",
@@ -133,25 +147,11 @@
       "hora": "05:00",
       "evento": "APERTURA DEL PUERTO A LA NAVEGACION MAYOR",
       "motivo": "N/A"
-    },
-    {
-      "folio": "3350",
-      "fecha": "14/12/2026",
-      "hora": "09:30",
-      "evento": "CIERRE DEL PUERTO A LA NAVEGACION MAYOR",
-      "motivo": "MAL TIEMPO"
-    },
-    {
-      "folio": "3348",
-      "fecha": "14/12/2026",
-      "hora": "09:30",
-      "evento": "CIERRE DEL PUERTO A LA NAVEGACION MENOR",
-      "motivo": "MAL TIEMPO"
     }
   ],
   "calt": {
     "fuente": "https://calt.puertodeveracruz.com.mx/Calt/",
-    "consultado": "2026-12-28T10:00:40.496Z",
+    "consultado": "2026-12-28T10:10:34.247Z",
     "disponible": false,
     "error": "CALT estado de navegación: no respondió después de 3 intentos. Último error: fetch failed",
     "estados": {
