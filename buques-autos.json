@@ -1,8 +1,8 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-28T20:40:46.582Z",
-  "actualizado": "2026-12-28T20:40:46.582Z",
+  "consultado": "2026-12-28T20:50:40.533Z",
+  "actualizado": "2026-12-28T20:50:40.533Z",
   "disponible": true,
   "total": 2,
   "totalBuquesAtracados": 31,
@@ -75,18 +75,11 @@
       "fecha": "12/12/2026 20:59"
     },
     {
-      "buque": "SAAM HUASTECA",
+      "buque": "SAAM RARAMURI",
       "muelle": "4 E",
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
-      "fecha": "21/12/2026 18:00"
-    },
-    {
-      "buque": "SAAM KANAN",
-      "muelle": "4 E",
-      "carga": "15",
-      "descripcionCarga": "ABANDERAMIENTO",
-      "fecha": "22/12/2026 13:30"
+      "fecha": "19/11/2026 13:36"
     },
     {
       "buque": "SAAM ZAPOTECA",
@@ -96,11 +89,11 @@
       "fecha": "13/11/2026 13:10"
     },
     {
-      "buque": "SAAM RARAMURI",
+      "buque": "SAAM MAYA",
       "muelle": "4 E",
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
-      "fecha": "19/11/2026 13:36"
+      "fecha": "28/12/2026 14:49"
     },
     {
       "buque": "TRINIDAD PEARL",
@@ -173,6 +166,13 @@
       "fecha": "09/11/2026 15:42"
     },
     {
+      "buque": "DON PEDRO",
+      "muelle": "2 ESTE",
+      "carga": "36",
+      "descripcionCarga": "REMOLCADOR",
+      "fecha": "09/11/2026 15:41"
+    },
+    {
       "buque": "TOMY",
       "muelle": "2 ESTE",
       "carga": "48",
@@ -185,13 +185,6 @@
       "carga": "48",
       "descripcionCarga": "PRESTADOR DE SERVICIO DE REMOL",
       "fecha": "09/11/2026 15:42"
-    },
-    {
-      "buque": "DON PEDRO",
-      "muelle": "2 ESTE",
-      "carga": "36",
-      "descripcionCarga": "REMOLCADOR",
-      "fecha": "09/11/2026 15:41"
     },
     {
       "buque": "MARTY J.",
@@ -222,6 +215,20 @@
       "fecha": "28/12/2026 14:15"
     },
     {
+      "buque": "SAAM HUASTECA",
+      "muelle": "16 BAHIA NORTE",
+      "carga": "15",
+      "descripcionCarga": "ABANDERAMIENTO",
+      "fecha": "28/12/2026 14:49"
+    },
+    {
+      "buque": "SAAM KANAN",
+      "muelle": "16 BAHIA NORTE",
+      "carga": "15",
+      "descripcionCarga": "ABANDERAMIENTO",
+      "fecha": "28/12/2026 14:49"
+    },
+    {
       "buque": "AETERNO",
       "muelle": "16 BAHIA NORTE",
       "carga": "5",
@@ -248,13 +255,6 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "28/11/2026 23:55"
-    },
-    {
-      "buque": "SAAM MAYA",
-      "muelle": "",
-      "carga": "15",
-      "descripcionCarga": "ABANDERAMIENTO",
-      "fecha": "26/12/2026 15:30"
     }
   ]
 }
