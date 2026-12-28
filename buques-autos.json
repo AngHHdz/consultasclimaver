@@ -1,12 +1,27 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-28T22:50:39.711Z",
-  "actualizado": "2026-12-28T22:50:39.711Z",
+  "consultado": "2026-12-28T23:00:40.078Z",
+  "actualizado": "2026-12-28T23:00:40.078Z",
   "disponible": true,
-  "total": 2,
-  "totalBuquesAtracados": 35,
+  "total": 3,
+  "totalBuquesAtracados": 36,
   "buques": [
+    {
+      "viaje": "261936",
+      "buque": "SANDERLING ACE",
+      "muelle": "1 N",
+      "agencia": "MERITUS",
+      "fecha": "28/12/2026 16:20",
+      "maniobrista": "SSA/SSA",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "28/12/2026 17:00",
+      "etf": "30/12/2026 17:00",
+      "eslora": "199.95",
+      "calado": "8",
+      "imo": "9409481",
+      "nidBuque": "7911"
+    },
     {
       "viaje": "261867",
       "buque": "HOEGH YOKOHAMA",
@@ -40,9 +55,9 @@
   ],
   "cargas": {
     "CARGA GENERAL": 5,
+    "AUTOMOVILES": 3,
     "ABANDERAMIENTO": 5,
     "GRANEL MINERAL": 1,
-    "AUTOMOVILES": 2,
     "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 2,
