@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-28T13:40:42.883Z",
-  "actualizado": "2026-12-28T13:40:42.883Z",
+  "consultado": "2026-12-28T13:50:56.030Z",
+  "actualizado": "2026-12-28T13:50:56.030Z",
   "disponible": true,
-  "total": 1,
-  "totalBuquesAtracados": 29,
+  "total": 2,
+  "totalBuquesAtracados": 30,
   "buques": [
     {
       "viaje": "261867",
@@ -21,12 +21,27 @@
       "calado": "7.1",
       "imo": "9185451",
       "nidBuque": "10438"
+    },
+    {
+      "viaje": "261884",
+      "buque": "FRONTIER ACE",
+      "muelle": "7 E",
+      "agencia": "MARITIMEX",
+      "fecha": "28/12/2026 7:25",
+      "maniobrista": "CPV/CPV",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "27/12/2026 11:00",
+      "etf": "30/12/2026 11:00",
+      "eslora": "189.45",
+      "calado": "7.9",
+      "imo": "9209271",
+      "nidBuque": "4684"
     }
   ],
   "cargas": {
     "CARGA GENERAL": 4,
     "ABANDERAMIENTO": 4,
-    "AUTOMOVILES": 1,
+    "AUTOMOVILES": 2,
     "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
