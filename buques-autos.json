@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-28T12:40:35.250Z",
-  "actualizado": "2026-12-28T12:40:35.250Z",
+  "consultado": "2026-12-28T12:50:41.294Z",
+  "actualizado": "2026-12-28T12:50:41.294Z",
   "disponible": true,
-  "total": 2,
-  "totalBuquesAtracados": 30,
+  "total": 1,
+  "totalBuquesAtracados": 29,
   "buques": [
     {
       "viaje": "261867",
@@ -21,27 +21,12 @@
       "calado": "7.1",
       "imo": "9185451",
       "nidBuque": "10438"
-    },
-    {
-      "viaje": "261766",
-      "buque": "MICHIGAN HIGHWA",
-      "muelle": "7 E",
-      "agencia": "ROVESA",
-      "fecha": "23/12/2026 17:30",
-      "maniobrista": "CICE/CICE,SSA",
-      "descripcionCarga": "AUTOMOVILES",
-      "eta": "23/12/2026 17:00",
-      "etf": "24/12/2026 17:00",
-      "eslora": "199.94",
-      "calado": "8.25",
-      "imo": "9339832",
-      "nidBuque": "7140"
     }
   ],
   "cargas": {
     "CARGA GENERAL": 4,
     "ABANDERAMIENTO": 4,
-    "AUTOMOVILES": 2,
+    "AUTOMOVILES": 1,
     "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
