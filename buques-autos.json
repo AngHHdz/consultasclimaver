@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-28T17:30:42.667Z",
-  "actualizado": "2026-12-28T17:30:42.667Z",
+  "consultado": "2026-12-28T17:40:39.149Z",
+  "actualizado": "2026-12-28T17:40:39.149Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 28,
+  "totalBuquesAtracados": 29,
   "buques": [
     {
       "viaje": "261867",
@@ -41,6 +41,7 @@
   "cargas": {
     "CARGA GENERAL": 3,
     "ABANDERAMIENTO": 4,
+    "GRANEL MINERAL": 1,
     "AUTOMOVILES": 2,
     "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 4,
@@ -94,6 +95,13 @@
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
       "fecha": "19/11/2026 13:36"
+    },
+    {
+      "buque": "TRINIDAD PEARL",
+      "muelle": "6 S",
+      "carga": "9",
+      "descripcionCarga": "GRANEL MINERAL",
+      "fecha": "28/12/2026 11:28"
     },
     {
       "buque": "SCOT DRESDEN",
