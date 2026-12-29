@@ -1,8 +1,8 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-29T16:30:38.949Z",
-  "actualizado": "2026-12-29T16:30:38.949Z",
+  "consultado": "2026-12-29T16:40:39.690Z",
+  "actualizado": "2026-12-29T16:40:39.690Z",
   "disponible": true,
   "total": 3,
   "totalBuquesAtracados": 35,
@@ -54,10 +54,10 @@
     }
   ],
   "cargas": {
-    "CARGA GENERAL": 4,
+    "CARGA GENERAL": 3,
     "AUTOMOVILES": 3,
     "ABANDERAMIENTO": 5,
-    "GRANEL MINERAL": 1,
+    "GRANEL MINERAL": 2,
     "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 2,
@@ -282,8 +282,8 @@
     {
       "buque": "IGUAZU",
       "muelle": "17 BAHIA NORTE",
-      "carga": "14",
-      "descripcionCarga": "CARGA GENERAL",
+      "carga": "9",
+      "descripcionCarga": "GRANEL MINERAL",
       "fecha": "28/12/2026 14:45"
     },
     {
