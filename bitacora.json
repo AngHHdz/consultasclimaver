@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/bitacoraBahiaPublica.aspx",
-  "actualizado": "2026-12-29T13:00:28.286Z",
-  "consultado": "2026-12-29T13:00:28.287Z",
+  "actualizado": "2026-12-29T13:10:26.681Z",
+  "consultado": "2026-12-29T13:10:26.681Z",
   "disponible": true,
   "obsoleta": false,
   "totalRegistros": 116,
@@ -151,7 +151,7 @@
   ],
   "calt": {
     "fuente": "https://calt.puertodeveracruz.com.mx/Calt/",
-    "consultado": "2026-12-29T13:00:38.170Z",
+    "consultado": "2026-12-29T13:10:36.410Z",
     "disponible": false,
     "error": "CALT estado de navegación: no respondió después de 3 intentos. Último error: fetch failed",
     "estados": {
