@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-29T13:50:39.234Z",
-  "actualizado": "2026-12-29T13:50:39.234Z",
+  "consultado": "2026-12-29T14:00:41.036Z",
+  "actualizado": "2026-12-29T14:00:41.036Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 36,
+  "totalBuquesAtracados": 35,
   "buques": [
     {
       "viaje": "261936",
@@ -66,7 +66,7 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 3,
-    "CONTENEDORES ESPECIALIZADA": 2
+    "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
     {
@@ -236,13 +236,6 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "23/12/2026 16:57"
-    },
-    {
-      "buque": "MSC NIOVI VIII",
-      "muelle": "13 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "28/12/2026 14:15"
     },
     {
       "buque": "SAAM HUASTECA",
