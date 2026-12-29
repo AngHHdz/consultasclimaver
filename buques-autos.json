@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-29T16:10:36.072Z",
-  "actualizado": "2026-12-29T16:10:36.072Z",
+  "consultado": "2026-12-29T16:20:36.791Z",
+  "actualizado": "2026-12-29T16:20:36.791Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 35,
+  "totalBuquesAtracados": 34,
   "buques": [
     {
       "viaje": "261936",
@@ -54,7 +54,7 @@
     }
   ],
   "cargas": {
-    "CARGA GENERAL": 5,
+    "CARGA GENERAL": 4,
     "AUTOMOVILES": 3,
     "ABANDERAMIENTO": 5,
     "GRANEL MINERAL": 1,
@@ -124,13 +124,6 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "22/12/2026 13:20"
-    },
-    {
-      "buque": "BBC KHERSON",
-      "muelle": "4 SR",
-      "carga": "14",
-      "descripcionCarga": "CARGA GENERAL",
-      "fecha": "26/12/2026 1:52"
     },
     {
       "buque": "NAVIOS CELESTIA",
