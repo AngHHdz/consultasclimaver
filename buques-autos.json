@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-29T10:50:38.390Z",
-  "actualizado": "2026-12-29T10:50:38.390Z",
+  "consultado": "2026-12-29T11:00:39.665Z",
+  "actualizado": "2026-12-29T11:00:39.665Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 36,
+  "totalBuquesAtracados": 35,
   "buques": [
     {
       "viaje": "261936",
@@ -66,8 +66,7 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 3,
-    "CONTENEDORES ESPECIALIZADA": 1,
-    "CONTENEDORES CONVENCIONAL": 1
+    "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
     {
@@ -293,13 +292,6 @@
       "carga": "35",
       "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
       "fecha": "28/12/2026 16:13"
-    },
-    {
-      "buque": "BERNARDA",
-      "muelle": "11 BAHIA NORTE",
-      "carga": "19",
-      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
-      "fecha": "28/12/2026 17:23"
     }
   ]
 }
