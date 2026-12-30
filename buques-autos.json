@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-30T21:40:37.321Z",
-  "actualizado": "2026-12-30T21:40:37.321Z",
+  "consultado": "2026-12-30T21:50:39.748Z",
+  "actualizado": "2026-12-30T21:50:39.748Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 36,
+  "totalBuquesAtracados": 35,
   "buques": [
     {
       "viaje": "261891",
@@ -67,7 +67,6 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
-    "CONTENEDORES CONVENCIONAL": 1,
     "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
@@ -245,13 +244,6 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "23/12/2026 16:57"
-    },
-    {
-      "buque": "CMA CGM CALLAO",
-      "muelle": "12 BAHIA NORTE",
-      "carga": "19",
-      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
-      "fecha": "29/12/2026 21:00"
     },
     {
       "buque": "MSC JAVELIN IX",
