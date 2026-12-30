@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-30T22:30:50.443Z",
-  "actualizado": "2026-12-30T22:30:50.443Z",
+  "consultado": "2026-12-30T22:40:36.811Z",
+  "actualizado": "2026-12-30T22:40:36.811Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 35,
+  "totalBuquesAtracados": 34,
   "buques": [
     {
       "viaje": "261891",
@@ -62,7 +62,7 @@
     "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 2,
-    "REPARACION BUQUE": 3,
+    "REPARACION BUQUE": 2,
     "COMBUSTIBLE (FLUIDO)": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
@@ -216,13 +216,6 @@
       "carga": "48",
       "descripcionCarga": "PRESTADOR DE SERVICIO DE REMOL",
       "fecha": "09/11/2026 15:42"
-    },
-    {
-      "buque": "MARTY J.",
-      "muelle": "DIQUE N5 SUR",
-      "carga": "28",
-      "descripcionCarga": "REPARACION BUQUE",
-      "fecha": "01/12/2026 12:10"
     },
     {
       "buque": "RELIABILITY",
