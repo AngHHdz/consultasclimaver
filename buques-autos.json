@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-30T17:50:54.563Z",
-  "actualizado": "2026-12-30T17:50:54.563Z",
+  "consultado": "2026-12-30T18:00:40.693Z",
+  "actualizado": "2026-12-30T18:00:40.693Z",
   "disponible": true,
   "total": 4,
-  "totalBuquesAtracados": 37,
+  "totalBuquesAtracados": 38,
   "buques": [
     {
       "viaje": "261936",
@@ -78,9 +78,9 @@
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 2,
     "REPARACION BUQUE": 3,
+    "COMBUSTIBLE (FLUIDO)": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "COMBUSTIBLE (FLUIDO)": 2,
     "GRANEL AGRICOLA ESPECIALIZADO": 3,
     "CONTENEDORES CONVENCIONAL": 1,
     "CONTENEDORES ESPECIALIZADA": 1
@@ -197,6 +197,13 @@
       "carga": "28",
       "descripcionCarga": "REPARACION BUQUE",
       "fecha": "01/12/2026 9:50"
+    },
+    {
+      "buque": "MONT BLANC I",
+      "muelle": "PEMEX OTE",
+      "carga": "35",
+      "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
+      "fecha": "30/12/2026 11:27"
     },
     {
       "buque": "JESUS",
