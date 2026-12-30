@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-30T02:50:35.096Z",
-  "actualizado": "2026-12-30T02:50:35.096Z",
+  "consultado": "2026-12-30T03:00:41.820Z",
+  "actualizado": "2026-12-30T03:00:41.820Z",
   "disponible": true,
   "total": 4,
-  "totalBuquesAtracados": 35,
+  "totalBuquesAtracados": 36,
   "buques": [
     {
       "viaje": "261936",
@@ -69,7 +69,7 @@
     }
   ],
   "cargas": {
-    "CARGA GENERAL": 2,
+    "CARGA GENERAL": 3,
     "AUTOMOVILES": 4,
     "ABANDERAMIENTO": 5,
     "GRANEL MINERAL": 3,
@@ -90,6 +90,13 @@
       "carga": "14",
       "descripcionCarga": "CARGA GENERAL",
       "fecha": "28/12/2026 12:50"
+    },
+    {
+      "buque": "NORSE LOLLAND",
+      "muelle": "2 S",
+      "carga": "14",
+      "descripcionCarga": "CARGA GENERAL",
+      "fecha": "29/12/2026 20:07"
     },
     {
       "buque": "OCEAN VOYAGER",
