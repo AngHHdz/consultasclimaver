@@ -1,9 +1,9 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-30T23:10:52.017Z",
+  "consultado": "2026-12-30T23:21:02.290Z",
   "actualizado": "2026-12-30T23:10:52.017Z",
-  "disponible": true,
+  "disponible": false,
   "total": 3,
   "totalBuquesAtracados": 34,
   "buques": [
@@ -287,5 +287,6 @@
       "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
       "fecha": "30/12/2026 9:36"
     }
-  ]
+  ],
+  "error": "fetch failed"
 }
