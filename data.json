@@ -1,8 +1,8 @@
 {
   "fuente": "Open-Meteo",
   "fuenteUrl": "https://open-meteo.com/",
-  "actualizado": "2026-12-30T18:10:25.262Z",
-  "consultado": "2026-12-30T18:10:25.262Z",
+  "actualizado": "2026-12-30T18:20:25.747Z",
+  "consultado": "2026-12-30T18:20:25.747Z",
   "ubicacion": "Veracruz, Veracruz, México",
   "coordenadas": {
     "latitud": 19.2,
@@ -11,19 +11,19 @@
   "zonaHoraria": "America/Mexico_City",
   "unidades": "°C · km/h · mm",
   "actual": {
-    "hora": "12:00",
-    "observacion": "2026-12-30T12:00",
+    "hora": "12:15",
+    "observacion": "2026-12-30T12:15",
     "condicion": "Nubes y claros",
-    "temp": 24.9,
-    "sensacion": 27.4,
+    "temp": 24.8,
+    "sensacion": 26.8,
     "humedad": 61,
-    "presion": 1018.4,
+    "presion": 1018.2,
     "viento": {
       "dir": "ENE",
-      "min": 5.2,
-      "max": 16.2
+      "min": 7.2,
+      "max": 19.4
     },
-    "rachas": 16.2,
+    "rachas": 19.4,
     "codigo": 2,
     "isDay": 1,
     "precipitacion": 0
@@ -4368,17 +4368,17 @@
     "restante": null
   },
   "aire": {
-    "indice": 46,
+    "indice": 49,
     "nivel": "Moderado",
     "escala": "European AQI",
-    "pm10": 22,
-    "pm25": 15.2,
-    "ozono": 106,
-    "dioxidoNitrogeno": 2.7
+    "pm10": 21.4,
+    "pm25": 14.7,
+    "ozono": 109,
+    "dioxidoNitrogeno": 1.9
   },
   "climaMes": null,
   "resumen": {
-    "hoy": "En Veracruz: nubes y claros, 25°C; sensación térmica de 27°C. Viento ENE a 5 km/h, con rachas de 16 km/h."
+    "hoy": "En Veracruz: nubes y claros, 25°C; sensación térmica de 27°C. Viento ENE a 7 km/h, con rachas de 19 km/h."
   },
   "luna": [],
   "ciudades": []
