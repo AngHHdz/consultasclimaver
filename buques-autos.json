@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-30T16:37:55.352Z",
-  "actualizado": "2026-12-30T16:37:55.352Z",
+  "consultado": "2026-12-30T16:40:56.435Z",
+  "actualizado": "2026-12-30T16:40:56.435Z",
   "disponible": true,
   "total": 4,
-  "totalBuquesAtracados": 37,
+  "totalBuquesAtracados": 38,
   "buques": [
     {
       "viaje": "261936",
@@ -74,7 +74,7 @@
     "ABANDERAMIENTO": 5,
     "GRANEL MINERAL": 3,
     "LIQUIDOS": 1,
-    "GRANEL AGRICOLA CONVENCIONAL": 3,
+    "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 2,
     "REPARACION BUQUE": 3,
@@ -295,6 +295,13 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "25/12/2026 20:43"
+    },
+    {
+      "buque": "PORT PIRIE",
+      "muelle": "9 NORTE",
+      "carga": "1",
+      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
+      "fecha": "30/12/2026 10:00"
     },
     {
       "buque": "LMZ VEGA",
