@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-30T14:50:38.270Z",
-  "actualizado": "2026-12-30T14:50:38.270Z",
+  "consultado": "2026-12-30T15:00:39.812Z",
+  "actualizado": "2026-12-30T15:00:39.812Z",
   "disponible": true,
   "total": 4,
-  "totalBuquesAtracados": 35,
+  "totalBuquesAtracados": 36,
   "buques": [
     {
       "viaje": "261936",
@@ -61,7 +61,7 @@
       "maniobrista": "CPV/CPV",
       "descripcionCarga": "AUTOMOVILES",
       "eta": "27/12/2026 11:00",
-      "etf": "30/12/2026 11:00",
+      "etf": "31/12/2026 07:00",
       "eslora": "189.45",
       "calado": "7.9",
       "imo": "9209271",
@@ -82,7 +82,8 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 3,
-    "CONTENEDORES CONVENCIONAL": 1
+    "CONTENEDORES CONVENCIONAL": 1,
+    "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
     {
@@ -266,6 +267,13 @@
       "carga": "19",
       "descripcionCarga": "CONTENEDORES CONVENCIONAL",
       "fecha": "29/12/2026 21:00"
+    },
+    {
+      "buque": "MSC JAVELIN IX",
+      "muelle": "13 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "30/12/2026 8:15"
     },
     {
       "buque": "SAAM HUASTECA",
