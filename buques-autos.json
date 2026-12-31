@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-31T03:40:35.174Z",
-  "actualizado": "2026-12-31T03:40:35.174Z",
+  "consultado": "2026-12-31T03:50:35.889Z",
+  "actualizado": "2026-12-31T03:50:35.889Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 37,
+  "totalBuquesAtracados": 36,
   "buques": [
     {
       "viaje": "261891",
@@ -67,7 +67,7 @@
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
-    "CONTENEDORES ESPECIALIZADA": 2
+    "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
     {
@@ -251,13 +251,6 @@
       "carga": "28",
       "descripcionCarga": "REPARACION BUQUE",
       "fecha": "30/12/2026 18:00"
-    },
-    {
-      "buque": "MSC JAVELIN IX",
-      "muelle": "13 BAHIA NORTE",
-      "carga": "20",
-      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
-      "fecha": "30/12/2026 8:15"
     },
     {
       "buque": "SAAM HUASTECA",
