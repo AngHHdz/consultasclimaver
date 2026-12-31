@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-31T04:40:35.875Z",
-  "actualizado": "2026-12-31T04:40:35.875Z",
+  "consultado": "2026-12-31T04:50:36.844Z",
+  "actualizado": "2026-12-31T04:50:36.844Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 35,
+  "totalBuquesAtracados": 34,
   "buques": [
     {
       "viaje": "261891",
@@ -66,8 +66,8 @@
     "COMBUSTIBLE (FLUIDO)": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "GRANEL AGRICOLA ESPECIALIZADO": 2,
-    "CONTENEDORES ESPECIALIZADA": 1
+    "CONTENEDORES ESPECIALIZADA": 1,
+    "GRANEL AGRICOLA ESPECIALIZADO": 1
   },
   "otros": [
     {
@@ -216,13 +216,6 @@
       "carga": "35",
       "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
       "fecha": "29/12/2026 15:15"
-    },
-    {
-      "buque": "CAPE GULL",
-      "muelle": "5 S",
-      "carga": "5",
-      "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
-      "fecha": "09/12/2026 18:18"
     },
     {
       "buque": "MARIBELLA",
