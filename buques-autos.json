@@ -1,27 +1,12 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-31T21:00:41.018Z",
-  "actualizado": "2026-12-31T21:00:41.018Z",
+  "consultado": "2026-12-31T21:10:32.748Z",
+  "actualizado": "2026-12-31T21:10:32.748Z",
   "disponible": true,
-  "total": 2,
-  "totalBuquesAtracados": 34,
+  "total": 1,
+  "totalBuquesAtracados": 33,
   "buques": [
-    {
-      "viaje": "261891",
-      "buque": "HOEGH OSLO",
-      "muelle": "1 N",
-      "agencia": "TIERRAMARAIRE",
-      "fecha": "30/12/2026 15:16",
-      "maniobrista": "SSA/SSA",
-      "descripcionCarga": "AUTOMOVILES",
-      "eta": "29/12/2026 07:00",
-      "etf": "30/12/2026 07:00",
-      "eslora": "179.9",
-      "calado": "7.1",
-      "imo": "9382396",
-      "nidBuque": "8740"
-    },
     {
       "viaje": "261867",
       "buque": "HOEGH YOKOHAMA",
@@ -40,9 +25,9 @@
   ],
   "cargas": {
     "CARGA GENERAL": 3,
-    "AUTOMOVILES": 2,
     "ABANDERAMIENTO": 5,
     "GRANEL MINERAL": 2,
+    "AUTOMOVILES": 1,
     "LIQUIDOS": 2,
     "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
