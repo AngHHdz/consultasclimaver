@@ -1,8 +1,8 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-31T02:30:37.418Z",
-  "actualizado": "2026-12-31T02:30:37.418Z",
+  "consultado": "2026-12-31T02:40:37.849Z",
+  "actualizado": "2026-12-31T02:40:37.849Z",
   "disponible": true,
   "total": 3,
   "totalBuquesAtracados": 37,
@@ -169,18 +169,18 @@
       "fecha": "01/09/2026 9:30"
     },
     {
+      "buque": "EBANO",
+      "muelle": "REP. NAV. PTE SUR",
+      "carga": "28",
+      "descripcionCarga": "REPARACION BUQUE",
+      "fecha": "30/12/2026 19:23"
+    },
+    {
       "buque": "TULA",
       "muelle": "REP. NAV. OTE NORTE",
       "carga": "6",
       "descripcionCarga": "",
       "fecha": "30/11/2023 11:44"
-    },
-    {
-      "buque": "EBANO",
-      "muelle": "DIQUE N?5 NORTE",
-      "carga": "28",
-      "descripcionCarga": "REPARACION BUQUE",
-      "fecha": "01/12/2026 9:50"
     },
     {
       "buque": "MONT BLANC I",
