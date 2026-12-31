@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-31T20:30:35.850Z",
-  "actualizado": "2026-12-31T20:30:35.850Z",
+  "consultado": "2026-12-31T20:40:36.367Z",
+  "actualizado": "2026-12-31T20:40:36.367Z",
   "disponible": true,
   "total": 2,
-  "totalBuquesAtracados": 33,
+  "totalBuquesAtracados": 34,
   "buques": [
     {
       "viaje": "261891",
@@ -39,8 +39,8 @@
     }
   ],
   "cargas": {
+    "CARGA GENERAL": 3,
     "AUTOMOVILES": 2,
-    "CARGA GENERAL": 2,
     "ABANDERAMIENTO": 5,
     "GRANEL MINERAL": 2,
     "LIQUIDOS": 2,
@@ -54,6 +54,13 @@
     "GRANEL AGRICOLA ESPECIALIZADO": 2
   },
   "otros": [
+    {
+      "buque": "TEMA",
+      "muelle": "1 S",
+      "carga": "14",
+      "descripcionCarga": "CARGA GENERAL",
+      "fecha": "31/12/2026 14:01"
+    },
     {
       "buque": "NORSE LOLLAND",
       "muelle": "2 S",
