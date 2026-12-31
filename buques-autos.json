@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-31T13:30:39.570Z",
-  "actualizado": "2026-12-31T13:30:39.570Z",
+  "consultado": "2026-12-31T13:40:54.533Z",
+  "actualizado": "2026-12-31T13:40:54.533Z",
   "disponible": true,
-  "total": 3,
-  "totalBuquesAtracados": 35,
+  "total": 2,
+  "totalBuquesAtracados": 34,
   "buques": [
     {
       "viaje": "261891",
@@ -36,26 +36,11 @@
       "calado": "7.1",
       "imo": "9185451",
       "nidBuque": "10438"
-    },
-    {
-      "viaje": "261884",
-      "buque": "FRONTIER ACE",
-      "muelle": "7 E",
-      "agencia": "MARITIMEX",
-      "fecha": "28/12/2026 7:25",
-      "maniobrista": "CPV/CPV",
-      "descripcionCarga": "AUTOMOVILES",
-      "eta": "27/12/2026 11:00",
-      "etf": "31/12/2026 07:00",
-      "eslora": "189.45",
-      "calado": "8",
-      "imo": "9209271",
-      "nidBuque": "4684"
     }
   ],
   "cargas": {
     "CARGA GENERAL": 3,
-    "AUTOMOVILES": 3,
+    "AUTOMOVILES": 2,
     "ABANDERAMIENTO": 5,
     "GRANEL MINERAL": 2,
     "LIQUIDOS": 1,
