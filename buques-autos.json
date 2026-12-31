@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2026-12-31T00:10:42.256Z",
-  "actualizado": "2026-12-31T00:10:42.256Z",
+  "consultado": "2026-12-31T00:20:35.900Z",
+  "actualizado": "2026-12-31T00:20:35.900Z",
   "disponible": true,
   "total": 3,
-  "totalBuquesAtracados": 34,
+  "totalBuquesAtracados": 36,
   "buques": [
     {
       "viaje": "261891",
@@ -62,7 +62,7 @@
     "GRANEL AGRICOLA CONVENCIONAL": 4,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 2,
-    "REPARACION BUQUE": 2,
+    "REPARACION BUQUE": 4,
     "COMBUSTIBLE (FLUIDO)": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
@@ -237,6 +237,20 @@
       "carga": "1",
       "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
       "fecha": "23/12/2026 16:57"
+    },
+    {
+      "buque": "MARTY J.",
+      "muelle": "ALIST. OTE NORTE",
+      "carga": "28",
+      "descripcionCarga": "REPARACION BUQUE",
+      "fecha": "30/12/2026 16:30"
+    },
+    {
+      "buque": "MONTANA",
+      "muelle": "ALIST. OTE CENTRO",
+      "carga": "28",
+      "descripcionCarga": "REPARACION BUQUE",
+      "fecha": "30/12/2026 18:00"
     },
     {
       "buque": "MSC JAVELIN IX",
