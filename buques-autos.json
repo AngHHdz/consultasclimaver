@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2027-01-01T21:10:33.467Z",
-  "actualizado": "2027-01-01T21:10:33.467Z",
+  "consultado": "2027-01-01T21:20:32.668Z",
+  "actualizado": "2027-01-01T21:20:32.668Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 33,
+  "totalBuquesAtracados": 32,
   "buques": [
     {
       "viaje": "261845",
@@ -33,7 +33,7 @@
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 4,
     "REPARACION BUQUE": 2,
-    "COMBUSTIBLE (FLUIDO)": 3,
+    "COMBUSTIBLE (FLUIDO)": 2,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
@@ -257,13 +257,6 @@
       "carga": "9",
       "descripcionCarga": "GRANEL MINERAL",
       "fecha": "28/12/2026 14:45"
-    },
-    {
-      "buque": "NORD VISION",
-      "muelle": "10 BAHIA NORTE",
-      "carga": "35",
-      "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
-      "fecha": "30/12/2026 9:36"
     }
   ]
 }
