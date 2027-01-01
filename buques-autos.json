@@ -1,18 +1,18 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2027-01-01T18:30:34.645Z",
-  "actualizado": "2027-01-01T18:30:34.645Z",
+  "consultado": "2027-01-01T18:40:33.176Z",
+  "actualizado": "2027-01-01T18:40:33.176Z",
   "disponible": true,
   "total": 0,
-  "totalBuquesAtracados": 32,
+  "totalBuquesAtracados": 31,
   "buques": [],
   "cargas": {
     "CARGA GENERAL": 3,
     "ABANDERAMIENTO": 5,
     "GRANEL MINERAL": 2,
     "LIQUIDOS": 2,
-    "GRANEL AGRICOLA CONVENCIONAL": 4,
+    "GRANEL AGRICOLA CONVENCIONAL": 3,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 4,
     "REPARACION BUQUE": 2,
@@ -182,13 +182,6 @@
       "carga": "5",
       "descripcionCarga": "GRANEL AGRICOLA ESPECIALIZADO",
       "fecha": "31/12/2026 6:02"
-    },
-    {
-      "buque": "MARIBELLA",
-      "muelle": "5 N",
-      "carga": "1",
-      "descripcionCarga": "GRANEL AGRICOLA CONVENCIONAL",
-      "fecha": "23/12/2026 16:57"
     },
     {
       "buque": "MARTY J.",
