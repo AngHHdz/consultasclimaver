@@ -1,17 +1,17 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2027-01-01T18:40:33.176Z",
-  "actualizado": "2027-01-01T18:40:33.176Z",
+  "consultado": "2027-01-01T18:50:38.449Z",
+  "actualizado": "2027-01-01T18:50:38.449Z",
   "disponible": true,
   "total": 0,
-  "totalBuquesAtracados": 31,
+  "totalBuquesAtracados": 30,
   "buques": [],
   "cargas": {
     "CARGA GENERAL": 3,
     "ABANDERAMIENTO": 5,
     "GRANEL MINERAL": 2,
-    "LIQUIDOS": 2,
+    "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 3,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 4,
@@ -77,13 +77,6 @@
       "carga": "13",
       "descripcionCarga": "LIQUIDOS",
       "fecha": "31/12/2026 10:45"
-    },
-    {
-      "buque": "BONITA AQUA",
-      "muelle": "CEM",
-      "carga": "13",
-      "descripcionCarga": "LIQUIDOS",
-      "fecha": "30/12/2026 2:47"
     },
     {
       "buque": "QI XIAN LING",
