@@ -1,14 +1,31 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2027-01-01T20:20:33.676Z",
-  "actualizado": "2027-01-01T20:20:33.676Z",
+  "consultado": "2027-01-01T20:30:45.823Z",
+  "actualizado": "2027-01-01T20:30:45.823Z",
   "disponible": true,
-  "total": 0,
-  "totalBuquesAtracados": 30,
-  "buques": [],
+  "total": 1,
+  "totalBuquesAtracados": 33,
+  "buques": [
+    {
+      "viaje": "261845",
+      "buque": "POLARIS LEADER",
+      "muelle": "1 N",
+      "agencia": "MERITUS",
+      "fecha": "01/01/2027 12:45",
+      "maniobrista": "SSA/SSA",
+      "descripcionCarga": "AUTOMOVILES",
+      "eta": "31/12/2026 23:00",
+      "etf": "01/01/2027 16:00",
+      "eslora": "179.9",
+      "calado": "7.5",
+      "imo": "9372810",
+      "nidBuque": "8284"
+    }
+  ],
   "cargas": {
     "CARGA GENERAL": 3,
+    "AUTOMOVILES": 1,
     "ABANDERAMIENTO": 5,
     "GRANEL MINERAL": 2,
     "LIQUIDOS": 1,
@@ -19,7 +36,9 @@
     "COMBUSTIBLE (FLUIDO)": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
-    "GRANEL AGRICOLA ESPECIALIZADO": 2
+    "GRANEL AGRICOLA ESPECIALIZADO": 2,
+    "CONTENEDORES CONVENCIONAL": 1,
+    "CONTENEDORES ESPECIALIZADA": 1
   },
   "otros": [
     {
@@ -189,6 +208,20 @@
       "carga": "6",
       "descripcionCarga": "",
       "fecha": "30/12/2026 18:00"
+    },
+    {
+      "buque": "MSC PASSION III",
+      "muelle": "12 BAHIA NORTE",
+      "carga": "19",
+      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
+      "fecha": "01/01/2027 12:40"
+    },
+    {
+      "buque": "GSL MARIA",
+      "muelle": "13 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "01/01/2027 13:44"
     },
     {
       "buque": "SAAM HUASTECA",
