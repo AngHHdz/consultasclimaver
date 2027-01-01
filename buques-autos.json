@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2027-01-01T21:40:31.505Z",
-  "actualizado": "2027-01-01T21:40:31.505Z",
+  "consultado": "2027-01-01T21:50:33.012Z",
+  "actualizado": "2027-01-01T21:50:33.012Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 32,
+  "totalBuquesAtracados": 33,
   "buques": [
     {
       "viaje": "261845",
@@ -38,7 +38,7 @@
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
     "CONTENEDORES CONVENCIONAL": 1,
-    "CONTENEDORES ESPECIALIZADA": 1
+    "CONTENEDORES ESPECIALIZADA": 2
   },
   "otros": [
     {
@@ -236,6 +236,13 @@
       "carga": "15",
       "descripcionCarga": "ABANDERAMIENTO",
       "fecha": "28/12/2026 14:49"
+    },
+    {
+      "buque": "MSC UNIFIC VI",
+      "muelle": "14 BAHIA NORTE",
+      "carga": "20",
+      "descripcionCarga": "CONTENEDORES ESPECIALIZADA",
+      "fecha": "01/01/2027 15:08"
     },
     {
       "buque": "PORT PIRIE",
