@@ -1,8 +1,8 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2027-01-02T11:00:34.178Z",
-  "actualizado": "2027-01-02T11:00:34.178Z",
+  "consultado": "2027-01-02T11:10:31.917Z",
+  "actualizado": "2027-01-02T11:10:31.917Z",
   "disponible": true,
   "total": 0,
   "totalBuquesAtracados": 31,
@@ -15,11 +15,10 @@
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 4,
     "REPARACION BUQUE": 2,
-    "COMBUSTIBLE (FLUIDO)": 2,
+    "COMBUSTIBLE (FLUIDO)": 3,
     "PRESTADOR DE SERVICIO DE REMOL": 3,
     "REMOLCADOR": 1,
     "GRANEL AGRICOLA ESPECIALIZADO": 2,
-    "CONTENEDORES CONVENCIONAL": 1,
     "CONTENEDORES ESPECIALIZADA": 2
   },
   "otros": [
@@ -185,13 +184,6 @@
       "fecha": "30/12/2026 18:00"
     },
     {
-      "buque": "MSC PASSION III",
-      "muelle": "12 BAHIA NORTE",
-      "carga": "19",
-      "descripcionCarga": "CONTENEDORES CONVENCIONAL",
-      "fecha": "01/01/2027 12:40"
-    },
-    {
       "buque": "GSL MARIA",
       "muelle": "13 BAHIA NORTE",
       "carga": "20",
@@ -239,6 +231,13 @@
       "carga": "9",
       "descripcionCarga": "GRANEL MINERAL",
       "fecha": "28/12/2026 14:45"
+    },
+    {
+      "buque": "SILVER PHILIPPA",
+      "muelle": "10 BAHIA NORTE",
+      "carga": "35",
+      "descripcionCarga": "COMBUSTIBLE (FLUIDO)",
+      "fecha": "02/01/2027 4:03"
     }
   ]
 }
