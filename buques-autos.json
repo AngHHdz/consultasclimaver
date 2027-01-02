@@ -1,11 +1,11 @@
 {
   "fuente": "https://www.mediport.com.mx/tableroOperativo/TablerosPublicos/atracados.aspx",
   "endpoint": "https://www.mediport.com.mx/tableroOperativo/Tableros/buquesAtracados.aspx/consultaBuquesAtracados",
-  "consultado": "2027-01-02T17:50:33.918Z",
-  "actualizado": "2027-01-02T17:50:33.918Z",
+  "consultado": "2027-01-02T18:00:48.317Z",
+  "actualizado": "2027-01-02T18:00:48.317Z",
   "disponible": true,
   "total": 1,
-  "totalBuquesAtracados": 32,
+  "totalBuquesAtracados": 33,
   "buques": [
     {
       "viaje": "261947",
@@ -28,6 +28,7 @@
     "ABANDERAMIENTO": 5,
     "GRANEL MINERAL": 2,
     "AUTOMOVILES": 1,
+    "LIQUIDOS": 1,
     "GRANEL AGRICOLA CONVENCIONAL": 3,
     "TRAE A LA BARCAZA": 1,
     "(sin descripción)": 4,
@@ -87,6 +88,13 @@
       "carga": "9",
       "descripcionCarga": "GRANEL MINERAL",
       "fecha": "28/12/2026 11:28"
+    },
+    {
+      "buque": "STOLT QUETZAL",
+      "muelle": "CEM",
+      "carga": "13",
+      "descripcionCarga": "LIQUIDOS",
+      "fecha": "02/01/2027 11:35"
     },
     {
       "buque": "QI XIAN LING",
